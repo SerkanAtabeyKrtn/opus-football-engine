@@ -1,80 +1,81 @@
 {
-  "updatedAt": "2026-12-03T04:53:14Z",
+  "updatedAt": "2026-12-04T05:54:32Z",
   "funnel": {
     "E0": {
-      "fixtureRows": 10,
+      "fixtureRows": 16,
+      "eligible": 6,
+      "modelOk": 6,
+      "approved": 0,
+      "monitoring": 11,
+      "pas": 6,
+      "skippedReasons": {
+        "Sonucu mevcut; yeni tahmin üretilmez": 9,
+        "Başlama saati geçti; sonuç kaynağı bekleniyor": 1
+      }
+    },
+    "E1": {
+      "fixtureRows": 1,
       "eligible": 1,
       "modelOk": 1,
       "approved": 0,
       "monitoring": 2,
       "pas": 1,
-      "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 9
-      }
-    },
-    "E1": {
-      "fixtureRows": 0,
-      "eligible": 0,
-      "modelOk": 0,
-      "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
       "skippedReasons": {}
     },
     "D1": {
-      "fixtureRows": 0,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 1,
+      "eligible": 1,
+      "modelOk": 1,
       "approved": 0,
       "monitoring": 0,
-      "pas": 0,
+      "pas": 1,
       "skippedReasons": {}
     },
     "D2": {
-      "fixtureRows": 0,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 1,
+      "eligible": 1,
+      "modelOk": 1,
       "approved": 0,
       "monitoring": 0,
-      "pas": 0,
+      "pas": 1,
       "skippedReasons": {}
     },
     "I1": {
-      "fixtureRows": 0,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 1,
+      "eligible": 1,
+      "modelOk": 1,
       "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
+      "monitoring": 2,
+      "pas": 1,
       "skippedReasons": {}
     },
     "I2": {
-      "fixtureRows": 0,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 1,
+      "eligible": 1,
+      "modelOk": 1,
       "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
+      "monitoring": 1,
+      "pas": 1,
       "skippedReasons": {}
     },
     "SP1": {
-      "fixtureRows": 2,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 3,
+      "eligible": 1,
+      "modelOk": 1,
       "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
+      "monitoring": 1,
+      "pas": 1,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 2
+        "Sonucu mevcut; yeni tahmin üretilmez": 2
       }
     },
     "SP2": {
-      "fixtureRows": 0,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 1,
+      "eligible": 1,
+      "modelOk": 1,
       "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
+      "monitoring": 1,
+      "pas": 1,
       "skippedReasons": {}
     },
     "F1": {
@@ -87,12 +88,12 @@
       "skippedReasons": {}
     },
     "F2": {
-      "fixtureRows": 0,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 3,
+      "eligible": 3,
+      "modelOk": 3,
       "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
+      "monitoring": 1,
+      "pas": 3,
       "skippedReasons": {}
     },
     "N1": {
@@ -132,14 +133,14 @@
       "skippedReasons": {}
     },
     "SC0": {
-      "fixtureRows": 6,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 11,
+      "eligible": 5,
+      "modelOk": 5,
       "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
+      "monitoring": 9,
+      "pas": 5,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 6
+        "Sonucu mevcut; yeni tahmin üretilmez": 6
       }
     },
     "SC1": {
@@ -150,28 +151,321 @@
       "monitoring": 0,
       "pas": 0,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 2
+        "Sonucu mevcut; yeni tahmin üretilmez": 1,
+        "Başlama saati geçti; sonuç kaynağı bekleniyor": 1
       }
     }
   },
   "freshness": {
-    "checkedAt": "2026-12-03T04:53:14Z",
-    "futureFixtureCount": 1,
-    "fixtureLastDate": "2026-12-03T20:00:00Z",
-    "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
+    "checkedAt": "2026-12-04T05:54:32Z",
+    "futureFixtureCount": 21,
+    "fixtureLastDate": "2026-12-05T20:00:00Z",
+    "fixtureSource": "football-data.co.uk + ESPN (future fixture fallback)",
     "fixtureStale": false,
     "warning": null,
-    "analysisReadyCount": 1,
+    "analysisReadyCount": 21,
     "analysisCoverageWarning": null
   },
-  "backupUsed": false,
+  "backupUsed": true,
   "backupDiagnostics": {
-    "matched": 0,
-    "unmatched": 0,
+    "matched": 21,
+    "unmatched": 13,
     "failedLeagues": 0,
-    "attemptedLeagues": 0,
-    "leagueDiagnostics": {}
+    "emptyLeagues": 6,
+    "noHistoryLeagues": 0,
+    "eventsSeen": 38,
+    "attemptedLeagues": 16,
+    "leagueDiagnostics": {
+      "E0": {
+        "status": "matched",
+        "events": 7,
+        "matched": 6,
+        "unmatched": 1,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "E1": {
+        "status": "matched",
+        "events": 1,
+        "matched": 1,
+        "unmatched": 0,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "D1": {
+        "status": "matched",
+        "events": 1,
+        "matched": 1,
+        "unmatched": 0,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "D2": {
+        "status": "matched",
+        "events": 2,
+        "matched": 1,
+        "unmatched": 1,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "I1": {
+        "status": "matched",
+        "events": 1,
+        "matched": 1,
+        "unmatched": 0,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "I2": {
+        "status": "matched",
+        "events": 1,
+        "matched": 1,
+        "unmatched": 0,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "SP1": {
+        "status": "matched",
+        "events": 1,
+        "matched": 1,
+        "unmatched": 0,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "SP2": {
+        "status": "matched",
+        "events": 4,
+        "matched": 1,
+        "unmatched": 3,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "F1": {
+        "status": "no_matching_future_events",
+        "events": 1,
+        "matched": 0,
+        "unmatched": 1,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "F2": {
+        "status": "matched",
+        "events": 6,
+        "matched": 3,
+        "unmatched": 3,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "N1": {
+        "status": "no_matching_future_events",
+        "events": 1,
+        "matched": 0,
+        "unmatched": 1,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "B1": {
+        "status": "no_matching_future_events",
+        "events": 4,
+        "matched": 0,
+        "unmatched": 0,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "P1": {
+        "status": "no_matching_future_events",
+        "events": 1,
+        "matched": 0,
+        "unmatched": 1,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "T1": {
+        "status": "no_matching_future_events",
+        "events": 1,
+        "matched": 0,
+        "unmatched": 1,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "SC0": {
+        "status": "matched",
+        "events": 5,
+        "matched": 5,
+        "unmatched": 0,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      },
+      "SC1": {
+        "status": "no_matching_future_events",
+        "events": 1,
+        "matched": 0,
+        "unmatched": 1,
+        "attempts": [
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard?dates=20261204-20261218&limit=500",
+            "ok": false,
+            "error": "HTTP Error 400: Bad Request"
+          },
+          {
+            "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard?limit=500",
+            "ok": true
+          }
+        ],
+        "error": null
+      }
+    }
   },
-  "fixtureRows": 43,
-  "recognizedFixtures": 20
+  "fixtureRows": 64,
+  "recognizedFixtures": 41
 }
