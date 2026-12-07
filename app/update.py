@@ -8,6 +8,7 @@ import forecast_audit
 import external_data
 from quality_model import ensure_model, predict as calibrated_predict
 import adaptive
+import decision_history
 VERSION=adaptive.VERSION
 
 ROOT=Path(__file__).resolve().parents[1]; DATA=ROOT/'data'; RAW=ROOT/'raw'; DATA.mkdir(exist_ok=True); RAW.mkdir(exist_ok=True)
@@ -326,6 +327,11 @@ def main():
     selection_path=DATA/'selection-ledger.json'
     selections=load_ledger(selection_path)['predictions']
     adaptive.settle(selections,histories,datetime.now(timezone.utc))
+    history_path=DATA/'decision-history.json'
+    decision_events=load_ledger(history_path)['predictions']
+    previous_path=DATA/'dashboard.json'
+    previous=json.loads(previous_path.read_text(encoding='utf-8')) if previous_path.exists() else {}
+    if not history_path.exists(): decision_history.migrate(decision_events,forecasts,selections,previous)
     # Match form can only contain completed results from days before prediction creation.
     from engine import parse_date
     today=datetime.now(timezone.utc).date()
@@ -392,8 +398,9 @@ def main():
         observed=forecast_audit.register(forecasts,rec,created) if not (fixture_stale or code in stale_leagues) else None
         if observed:
             adaptive.register(selections,rec,created)
+        rec['sourceReliable']=not (fixture_stale or code in stale_leagues)
+        if rec['sourceReliable']: decision_history.observe(decision_events,rec,created)
         rec['selectionLocked']=[r for r in selections if r['id']==mid]
-        if fixture_stale or code in stale_leagues:rec['selectionLocked']=[]
         if observed:
             rec['firstAnalysisAt']=observed['createdAt']
         locked=register_prediction(records,rec,created)
@@ -406,6 +413,7 @@ def main():
     atomic_json(ledger_path,ledger)
     adaptive.settle(selections,histories,datetime.now(timezone.utc))
     atomic_json(selection_path,{'updatedAt':nowiso(),'predictions':selections})
+    atomic_json(history_path,{'updatedAt':nowiso(),'predictions':decision_events})
     atomic_json(policy_path,policy)
     forecast_audit.settle(forecasts,histories,datetime.now(timezone.utc))
     atomic_json(forecast_path,{'updatedAt':nowiso(),'predictions':forecasts})
@@ -464,7 +472,7 @@ def main():
     freshness['analysisReadyCount']=len(predictions)
     freshness['analysisCoverageWarning']=('Gelecek fikstür var ancak analiz üretilemedi; skipped ve funnel alanlarını inceleyin.' if future_fixtures and not predictions else None)
     dashboard={'version':VERSION,'updatedAt':iso(finished),'dataMode':'validated cache-first server-side','refreshIntervalMinutes':30,'sourceTimezone':'Europe/London','staleSources':stale_sources,'health':health,'leagues':LEAGUES,'predictions':predictions,'monitoring':monitoring,'funnel':funnel,'freshness':freshness,'skipped':skipped,'matrix':{},'ledger':ledger['predictions'],'liveSummary':live_summary,'log':log,
-               'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'observationEvidence':forecast_audit.evidence(forecasts,finished),'interfaceVersion':'2.0','adaptivePolicy':{k:v for k,v in policy.items() if k!='families'} | {'families':{f:{k:v for k,v in m.items() if k!='ridge'} for f,m in policy.get('families',{}).items()}},'selectionLedger':selections,'enrichment':enrichment}
+               'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'observationEvidence':forecast_audit.evidence(forecasts,finished),'interfaceVersion':'2.0.1','decisionHistory':decision_events,'adaptivePolicy':{k:v for k,v in policy.items() if k!='families'} | {'families':{f:{k:v for k,v in m.items() if k!='ridge'} for f,m in policy.get('families',{}).items()}},'selectionLedger':selections,'enrichment':enrichment}
     atomic_json(DATA/'dashboard.json',dashboard)
     atomic_json(DATA/'coverage-audit.json',{
         'updatedAt':iso(finished),
