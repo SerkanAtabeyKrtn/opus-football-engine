@@ -58,3 +58,30 @@ def summary(records, version):
             'observed':sum(y for p,y in chosen)/len(chosen) if chosen else None}
     result['monitoringMarkets']=shadow
     return result
+
+
+def evidence(records, now):
+    """Descriptive evidence only: no promotion or profit inference from retrospective slices."""
+    from datetime import timedelta
+    from math import sqrt
+    groups = {}
+    for r in records:
+        start = kickoff(r)
+        settled = engine.parse_date(r.get('settledAt'))
+        created = engine.parse_date(r.get('createdAt'))
+        if r.get('modelVersion') != '1.7' or r.get('status') != 'SETTLED' or not r.get('forwardTestEligible') or not (created and start and settled and created < start <= settled <= now):
+            continue
+        for c in r.get('candidates', []):
+            k = c.get('market')
+            if c.get('tier') != 'İZLEME' or k not in engine.MARKETS: continue
+            for days in (30,60,90):
+                if start < now-timedelta(days=days): continue
+                for league in ('ALL',r['league']):
+                    g = groups.setdefault((league,k,days),[])
+                    g.append((r['model'][k],r['outcomes'][k]))
+    result = {}
+    for (league,k,days), pairs in groups.items():
+        n=len(pairs); wins=sum(y for p,y in pairs); rate=wins/n; z=1.96
+        lower=(rate+z*z/(2*n)-z*sqrt(rate*(1-rate)/n+z*z/(4*n*n)))/(1+z*z/n)
+        result.setdefault(league,{}).setdefault(k,{})[str(days)]={'n':n,'wins':wins,'hitRate':rate,'lower95':max(0,lower),'brier':sum((p-y)**2 for p,y in pairs)/n,'meanProbability':sum(p for p,y in pairs)/n}
+    return result

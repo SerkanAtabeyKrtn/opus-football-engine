@@ -136,10 +136,10 @@ def backup_fixtures(histories, log, now=None):
                 if key in seen:
                     continue
                 seen.add(key)
-                rows.append({'Div': code, 'Date': start.strftime('%d/%m/%Y'),
-                             'Time': start.strftime('%H:%M'), 'HomeTeam': home,
+                rows.append({'Div': code, 'Date': start.astimezone(__import__('zoneinfo').ZoneInfo('Europe/London')).strftime('%d/%m/%Y'),
+                             'Time': start.astimezone(__import__('zoneinfo').ZoneInfo('Europe/London')).strftime('%H:%M'), 'HomeTeam': home,
                              'AwayTeam': away, 'FTHG': '', 'FTAG': '',
-                             'fixtureProvider': 'ESPN'})
+                             'fixtureProvider': 'ESPN', 'kickoffAt': iso(start)})
                 diag['matched'] += 1
             except (TypeError, ValueError, AttributeError, KeyError) as exc:
                 diag['error'] = ('Bazı etkinlikler ayrıştırılamadı: ' + str(exc))[:250]
@@ -325,6 +325,7 @@ def main():
         if code not in LEAGUES:continue
         funnel[code]['fixtureRows']+=1
         f=normalize_match(row); f['date']=row.get('Date') or f['date']; f['time']=row.get('Time') or ''
+        if row.get('kickoffAt'): f['kickoffAt']=row['kickoffAt']
         if not f['home'] or not f['away'] or not f['date']:
             funnel[code]['skippedReasons']['Fikstür alanı eksik']=funnel[code]['skippedReasons'].get('Fikstür alanı eksik',0)+1
             skipped.append({'league':code,'date':f.get('date'),'home':f.get('home'),'away':f.get('away'),'reason':'Fikstür satırında tarih/takım alanı eksik'})
@@ -342,7 +343,7 @@ def main():
         funnel[code]['modelOk']+=1
         if fixture_stale or code in stale_leagues:
             for candidate in pr['decision']['candidates']:
-                candidate.update(tier='PAS',score=0,reason='Kaynak kontrolü başarısız; eski veriyle aday oluşturulmaz. '+candidate['reason'])
+                candidate.update(tier='PAS',score=0,isApproved=False,isMonitoring=False,reason='Kaynak kontrolü başarısız; eski veriyle aday oluşturulmaz. '+candidate['reason'])
             pr['decision']['best']={'market':None,'tier':'PAS','p':None,'marketP':None,'edge':None,'score':0,
                                    'reason':'Kaynak kontrolü başarısız; yalnız analiz gösteriliyor'}
         # Recheck after computation in case kickoff occurred while the model ran.
@@ -437,7 +438,7 @@ def main():
     freshness['analysisReadyCount']=len(predictions)
     freshness['analysisCoverageWarning']=('Gelecek fikstür var ancak analiz üretilemedi; skipped ve funnel alanlarını inceleyin.' if future_fixtures and not predictions else None)
     dashboard={'version':VERSION,'updatedAt':iso(finished),'dataMode':'validated cache-first server-side','refreshIntervalMinutes':30,'sourceTimezone':'Europe/London','staleSources':stale_sources,'health':health,'leagues':LEAGUES,'predictions':predictions,'monitoring':monitoring,'funnel':funnel,'freshness':freshness,'skipped':skipped,'matrix':{},'ledger':ledger['predictions'],'liveSummary':live_summary,'log':log,
-               'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'enrichment':enrichment}
+               'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'observationEvidence':forecast_audit.evidence(forecasts,finished),'interfaceVersion':'1.8','enrichment':enrichment}
     atomic_json(DATA/'dashboard.json',dashboard)
     atomic_json(DATA/'coverage-audit.json',{
         'updatedAt':iso(finished),
