@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "updatedAt": "2026-12-07T12:09:49Z",
+  "version": "2.0",
+  "updatedAt": "2026-12-07T13:14:16Z",
   "dataMode": "validated cache-first server-side",
   "refreshIntervalMinutes": 30,
   "sourceTimezone": "Europe/London",
@@ -198,7 +198,7 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T19:45:00Z",
       "candidates": [
@@ -212,7 +212,7 @@
           "expectedValue": -0.12274703939264597,
           "referenceOdds": 2.3,
           "minimumOdds": 2.752911769403443,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 54,
@@ -224,7 +224,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
@@ -236,7 +242,7 @@
           "expectedValue": -0.010262929118159403,
           "referenceOdds": 1.6,
           "minimumOdds": 1.6974205063402807,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 54,
@@ -248,7 +254,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
@@ -260,7 +272,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.0887075500335652,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 54,
@@ -272,7 +284,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
@@ -284,7 +302,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.1114152173673655,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 54,
@@ -296,7 +314,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -308,7 +332,7 @@
           "expectedValue": -0.2361154229721516,
           "referenceOdds": 2.88,
           "minimumOdds": 3.9587132545153563,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 54,
@@ -320,7 +344,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -332,7 +362,7 @@
           "expectedValue": -0.17067636634347416,
           "referenceOdds": 3.4,
           "minimumOdds": 4.304712726272743,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 54,
@@ -344,7 +374,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
@@ -356,7 +392,7 @@
           "expectedValue": 0.05531370530282076,
           "referenceOdds": 2.15,
           "minimumOdds": 2.139174340915258,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 54,
@@ -368,11 +404,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -442,6 +484,40 @@
       },
       "sampleHome": 21.79737924844176,
       "sampleAway": 17.042674511856625,
+      "baselineModel": {
+        "U25": 0.3814143306988496,
+        "O25": 0.6185856693011503,
+        "BTTS_NO": 0.5027032147143465,
+        "BTTS_YES": 0.49729678528565346,
+        "HOME": 0.2652377003568918,
+        "DRAW": 0.24391871578133112,
+        "AWAY": 0.49084358386177707
+      },
+      "opusModel": {
+        "HOME": 0.2948510201596814,
+        "DRAW": 0.25523122347750477,
+        "AWAY": 0.449917756362814,
+        "O25": 0.5005270468194138,
+        "U25": 0.4994729531805862,
+        "BTTS_YES": 0.536682507561936,
+        "BTTS_NO": 0.46331749243806397
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": null,
       "enrichment": {
         "home": {
           "squad": {
@@ -473,13 +549,14 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:10Z"
+      "selectionLocked": [],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     },
     {
       "id": "9c88deb27a2fd528",
@@ -518,8 +595,8 @@
         "HOME": 0.3442260561456423,
         "DRAW": 0.2780344642470522,
         "AWAY": 0.37773947960730564,
-        "U25": 0.4542573727354152,
-        "O25": 0.5457426272645848,
+        "U25": 0.45425737273541517,
+        "O25": 0.5457426272645849,
         "BTTS_YES": 0.46477319675458456,
         "BTTS_NO": 0.5352268032454154
       },
@@ -537,21 +614,21 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T17:30:00Z",
       "candidates": [
         {
           "market": "U25",
-          "p": 0.4542573727354152,
+          "p": 0.45425737273541517,
           "marketP": 0.4516971279373368,
-          "edge": 0.002560244798078426,
+          "edge": 0.0025602447980783705,
           "tier": "PAS",
           "score": 0,
-          "expectedValue": -0.04605951725562796,
+          "expectedValue": -0.04605951725562807,
           "referenceOdds": 2.1,
-          "minimumOdds": 2.3114649602210826,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "minimumOdds": 2.311464960221083,
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -563,19 +640,25 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
-          "p": 0.5457426272645848,
+          "p": 0.5457426272645849,
           "marketP": 0.5483028720626633,
-          "edge": -0.0025602447980784815,
+          "edge": -0.0025602447980783705,
           "tier": "PAS",
           "score": 0,
-          "expectedValue": -0.05586525483226834,
+          "expectedValue": -0.05586525483226812,
           "referenceOdds": 1.73,
-          "minimumOdds": 1.9239838479594213,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "minimumOdds": 1.923983847959421,
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -587,7 +670,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
@@ -599,7 +688,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 1.9617851602968914,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -611,7 +700,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
@@ -623,7 +718,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.2591664220999266,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -635,7 +730,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -647,7 +748,7 @@
           "expectedValue": -0.24270267647958688,
           "referenceOdds": 2.2,
           "minimumOdds": 3.050321093519267,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -659,7 +760,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -671,7 +778,7 @@
           "expectedValue": -0.054682821560022576,
           "referenceOdds": 3.4,
           "minimumOdds": 3.7765102353174638,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -683,7 +790,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
@@ -695,7 +808,7 @@
           "expectedValue": 0.22765330872374334,
           "referenceOdds": 3.25,
           "minimumOdds": 2.7796935631180784,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık ile gerçekleşen sonuç farkı yüksek; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -707,11 +820,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -781,6 +900,40 @@
       },
       "sampleHome": 10.481725356020943,
       "sampleAway": 19.216554856842485,
+      "baselineModel": {
+        "U25": 0.45425737273541517,
+        "O25": 0.5457426272645849,
+        "BTTS_NO": 0.5352268032454154,
+        "BTTS_YES": 0.46477319675458456,
+        "HOME": 0.3442260561456423,
+        "DRAW": 0.2780344642470522,
+        "AWAY": 0.37773947960730564
+      },
+      "opusModel": {
+        "HOME": 0.4036876073713617,
+        "DRAW": 0.27843765018843153,
+        "AWAY": 0.31787474244020675,
+        "O25": 0.41823718689793765,
+        "U25": 0.5817628131020623,
+        "BTTS_YES": 0.47621255026922515,
+        "BTTS_NO": 0.5237874497307748
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": null,
       "enrichment": {
         "home": {
           "squad": {
@@ -812,13 +965,14 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:10Z"
+      "selectionLocked": [],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     },
     {
       "id": "4ed7ea39c7b414f1",
@@ -876,7 +1030,7 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T19:45:00Z",
       "candidates": [
@@ -890,7 +1044,7 @@
           "expectedValue": -0.10741421411413032,
           "referenceOdds": 2.1,
           "minimumOdds": 2.470350788536915,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -902,7 +1056,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
@@ -914,7 +1074,7 @@
           "expectedValue": -0.005320671229787632,
           "referenceOdds": 1.73,
           "minimumOdds": 1.8262166986478536,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -926,7 +1086,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
@@ -938,7 +1104,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.1007171551051695,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -950,7 +1116,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
@@ -962,7 +1134,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.099283334380933,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -974,7 +1146,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -986,7 +1164,7 @@
           "expectedValue": -0.10491044222335955,
           "referenceOdds": 1.67,
           "minimumOdds": 1.9590218484456572,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -998,7 +1176,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -1010,7 +1194,7 @@
           "expectedValue": -0.09236452845199561,
           "referenceOdds": 3.8,
           "minimumOdds": 4.396037974579061,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -1022,7 +1206,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
@@ -1034,7 +1224,7 @@
           "expectedValue": 0.1821256422248494,
           "referenceOdds": 5.25,
           "minimumOdds": 4.663209901804566,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık ile gerçekleşen sonuç farkı yüksek; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 80,
@@ -1046,11 +1236,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -1120,6 +1316,40 @@
       },
       "sampleHome": 24.22224982109719,
       "sampleAway": 24.43756247624759,
+      "baselineModel": {
+        "U25": 0.4250408504218427,
+        "O25": 0.5749591495781574,
+        "BTTS_NO": 0.49982930707653184,
+        "BTTS_YES": 0.5001706929234682,
+        "HOME": 0.5359817711237368,
+        "DRAW": 0.23885143988105378,
+        "AWAY": 0.22516678899520942
+      },
+      "opusModel": {
+        "HOME": 0.459091764671098,
+        "DRAW": 0.260046166347559,
+        "AWAY": 0.2808620689813429,
+        "O25": 0.47365684180950807,
+        "U25": 0.5263431581904919,
+        "BTTS_YES": 0.5128906106617933,
+        "BTTS_NO": 0.4871093893382067
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": null,
       "enrichment": {
         "home": {
           "squad": {
@@ -1151,13 +1381,14 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:10Z"
+      "selectionLocked": [],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     },
     {
       "id": "4cf248b00ba6c529",
@@ -1215,7 +1446,7 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T20:15:00Z",
       "candidates": [
@@ -1229,7 +1460,7 @@
           "expectedValue": -0.1693284886898151,
           "referenceOdds": 1.75,
           "minimumOdds": 2.212065750397272,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -1241,7 +1472,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
@@ -1253,7 +1490,7 @@
           "expectedValue": 0.07692765817949776,
           "referenceOdds": 2.05,
           "minimumOdds": 1.9987414973060618,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -1265,7 +1502,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
@@ -1277,7 +1520,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.0268427972115926,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -1289,7 +1532,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
@@ -1301,7 +1550,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.1786360539762355,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -1313,7 +1562,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -1325,7 +1580,7 @@
           "expectedValue": -0.07905190119452432,
           "referenceOdds": 1.9,
           "minimumOdds": 2.166245853145941,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -1337,7 +1592,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -1349,7 +1610,7 @@
           "expectedValue": -0.09627778699097267,
           "referenceOdds": 3.3,
           "minimumOdds": 3.83414278206459,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -1361,7 +1622,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
@@ -1373,7 +1640,7 @@
           "expectedValue": -0.03425896700173636,
           "referenceOdds": 4.0,
           "minimumOdds": 4.348991972475868,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -1385,11 +1652,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -1459,6 +1732,40 @@
       },
       "sampleHome": 17.60048420611504,
       "sampleAway": 21.96104882151317,
+      "baselineModel": {
+        "U25": 0.47466943503439135,
+        "O25": 0.5253305649656087,
+        "BTTS_NO": 0.5180470835945079,
+        "BTTS_YES": 0.4819529164054922,
+        "HOME": 0.48470952568709247,
+        "DRAW": 0.2738552160633416,
+        "AWAY": 0.2414352582495659
+      },
+      "opusModel": {
+        "HOME": 0.42823397819405623,
+        "DRAW": 0.27920918888611623,
+        "AWAY": 0.29255683291982737,
+        "O25": 0.4077084574317875,
+        "U25": 0.5922915425682125,
+        "BTTS_YES": 0.46402940652116453,
+        "BTTS_NO": 0.5359705934788355
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": null,
       "enrichment": {
         "home": {
           "squad": {
@@ -1490,13 +1797,14 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:11Z"
+      "selectionLocked": [],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     },
     {
       "id": "0ed9e901b0838851",
@@ -1554,7 +1862,7 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T20:00:00Z",
       "candidates": [
@@ -1568,7 +1876,7 @@
           "expectedValue": -0.07493337217777285,
           "referenceOdds": 2.3,
           "minimumOdds": 2.610622767449025,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 42,
@@ -1580,7 +1888,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
@@ -1592,7 +1906,7 @@
           "expectedValue": -0.031568668292177526,
           "referenceOdds": 1.62,
           "minimumOdds": 1.7564487478944921,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 42,
@@ -1604,7 +1918,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
@@ -1616,7 +1936,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.4733307962825695,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 42,
@@ -1628,7 +1948,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
@@ -1640,7 +1966,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 1.824591544621595,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem.",
           "evidence": {
             "eligible": false,
             "n": 42,
@@ -1652,7 +1978,13 @@
           },
           "isApproved": false,
           "isMonitoring": true,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -1664,7 +1996,7 @@
           "expectedValue": -0.12231187453947623,
           "referenceOdds": 4.33,
           "minimumOdds": 5.180086032968086,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 42,
@@ -1676,7 +2008,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -1688,7 +2026,7 @@
           "expectedValue": -0.021966974020059427,
           "referenceOdds": 4.2,
           "minimumOdds": 4.509050188342463,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 42,
@@ -1700,7 +2038,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
@@ -1712,7 +2056,7 @@
           "expectedValue": -0.05739245167401641,
           "referenceOdds": 1.67,
           "minimumOdds": 1.8602651794101526,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 42,
@@ -1724,11 +2068,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -1798,6 +2148,47 @@
       },
       "sampleHome": 24.663165194932226,
       "sampleAway": 25.025127188683417,
+      "baselineModel": {
+        "U25": 0.40220288166183793,
+        "O25": 0.597797118338162,
+        "BTTS_NO": 0.42452873735213914,
+        "BTTS_YES": 0.5754712626478609,
+        "HOME": 0.20269933613407015,
+        "DRAW": 0.23286500618570014,
+        "AWAY": 0.5644356576802297
+      },
+      "opusModel": {
+        "HOME": 0.18652975503998162,
+        "DRAW": 0.21150666063013882,
+        "AWAY": 0.6019635843298794,
+        "O25": 0.5841215271403506,
+        "U25": 0.4158784728596494,
+        "BTTS_YES": 0.5548303685648774,
+        "BTTS_NO": 0.44516963143512256
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": {
+        "market": "AWAY",
+        "p": 0.6019635843298794,
+        "tier": "OPUS",
+        "referenceOdds": 1.67,
+        "threshold": 0.6,
+        "reason": "Bağımsız poisson modeli; 27 geçmiş gözlem."
+      },
       "enrichment": {
         "home": {
           "squad": {
@@ -1829,13 +2220,65 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:11Z"
+      "selectionLocked": [
+        {
+          "id": "0ed9e901b0838851",
+          "league": "SC0",
+          "leagueName": "Scotland Premiership",
+          "date": "07/12/2026",
+          "time": "20:00",
+          "home": "Hibernian",
+          "away": "Rangers",
+          "source": "system",
+          "modelVersion": "2.0",
+          "modelId": "fd8989c85bd0aee9",
+          "adaptiveId": "6c66be70363bad29",
+          "createdAt": "2026-12-07T13:14:14Z",
+          "kickoffAt": "2026-12-07T20:00:00Z",
+          "status": "PENDING",
+          "forwardTestEligible": true,
+          "won": null,
+          "hg": null,
+          "ag": null,
+          "market": "BTTS_YES",
+          "tier": "İZLEME",
+          "p": 0.5754712626478609,
+          "referenceOdds": null,
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem."
+        },
+        {
+          "id": "0ed9e901b0838851",
+          "league": "SC0",
+          "leagueName": "Scotland Premiership",
+          "date": "07/12/2026",
+          "time": "20:00",
+          "home": "Hibernian",
+          "away": "Rangers",
+          "source": "opus",
+          "modelVersion": "2.0",
+          "modelId": "fd8989c85bd0aee9",
+          "adaptiveId": "6c66be70363bad29",
+          "createdAt": "2026-12-07T13:14:14Z",
+          "kickoffAt": "2026-12-07T20:00:00Z",
+          "status": "PENDING",
+          "forwardTestEligible": true,
+          "won": null,
+          "hg": null,
+          "ag": null,
+          "market": "AWAY",
+          "tier": "OPUS",
+          "p": 0.6019635843298794,
+          "referenceOdds": 1.67,
+          "reason": "Bağımsız poisson modeli; 27 geçmiş gözlem."
+        }
+      ],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     },
     {
       "id": "71546efc89a8e520",
@@ -1877,7 +2320,7 @@
         "U25": 0.44859436865607577,
         "O25": 0.5514056313439242,
         "BTTS_YES": 0.5373036244779055,
-        "BTTS_NO": 0.4626963755220945
+        "BTTS_NO": 0.4626963755220946
       },
       "market": {
         "HOME": 0.6645008860011814,
@@ -1893,7 +2336,7 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T20:00:00Z",
       "candidates": [
@@ -1907,7 +2350,7 @@
           "expectedValue": -0.10281126268784846,
           "referenceOdds": 2.0,
           "minimumOdds": 2.3406446299039576,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Takım geçmişi yetersiz; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 90,
@@ -1919,7 +2362,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
@@ -1931,7 +2380,7 @@
           "expectedValue": -0.007469863580936487,
           "referenceOdds": 1.8,
           "minimumOdds": 1.9042242957165072,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Takım geçmişi yetersiz; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 90,
@@ -1943,19 +2392,25 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
-          "p": 0.4626963755220945,
+          "p": 0.4626963755220946,
           "marketP": null,
           "edge": null,
           "tier": "PAS",
           "score": 0,
           "expectedValue": null,
           "referenceOdds": null,
-          "minimumOdds": 2.2693067323365295,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Takım geçmişi yetersiz; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "minimumOdds": 2.269306732336529,
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 90,
@@ -1967,7 +2422,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
@@ -1979,7 +2440,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 1.9542023395436396,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Takım geçmişi yetersiz; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 90,
@@ -1991,7 +2452,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -2003,7 +2470,7 @@
           "expectedValue": -0.06956796137066057,
           "referenceOdds": 1.42,
           "minimumOdds": 1.6024813614505988,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık ile gerçekleşen sonuç farkı yüksek; Takım geçmişi yetersiz; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 90,
@@ -2015,7 +2482,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -2027,7 +2500,7 @@
           "expectedValue": -0.022318632364670132,
           "referenceOdds": 4.5,
           "minimumOdds": 4.832862890113296,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Takım geçmişi yetersiz; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 90,
@@ -2039,7 +2512,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
@@ -2051,7 +2530,7 @@
           "expectedValue": -0.04372267121384488,
           "referenceOdds": 7.5,
           "minimumOdds": 8.235058766891488,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık ile gerçekleşen sonuç farkı yüksek; Takım geçmişi yetersiz; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 90,
@@ -2063,11 +2542,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -2137,6 +2622,40 @@
       },
       "sampleHome": 24.59986789052904,
       "sampleAway": 6.889125269370916,
+      "baselineModel": {
+        "U25": 0.44859436865607577,
+        "O25": 0.5514056313439242,
+        "BTTS_NO": 0.4626963755220946,
+        "BTTS_YES": 0.5373036244779055,
+        "HOME": 0.6552338300206616,
+        "DRAW": 0.2172625261411844,
+        "AWAY": 0.12750364383815402
+      },
+      "opusModel": {
+        "HOME": 0.49351156406544755,
+        "DRAW": 0.2768960651987006,
+        "AWAY": 0.22959237073585206,
+        "O25": 0.3808473216584711,
+        "U25": 0.6191526783415289,
+        "BTTS_YES": 0.42442074384840156,
+        "BTTS_NO": 0.5755792561515984
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": null,
       "enrichment": {
         "home": {
           "squad": {
@@ -2168,13 +2687,14 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:11Z"
+      "selectionLocked": [],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     },
     {
       "id": "c703d74e873342b7",
@@ -2213,9 +2733,9 @@
         "HOME": 0.5269073888466539,
         "DRAW": 0.23241423374268935,
         "AWAY": 0.24067837741065673,
-        "U25": 0.4608123686702646,
+        "U25": 0.46081236867026465,
         "O25": 0.5391876313297354,
-        "BTTS_YES": 0.5247335749325557,
+        "BTTS_YES": 0.5247335749325558,
         "BTTS_NO": 0.47526642506744426
       },
       "market": {
@@ -2232,21 +2752,21 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T15:15:00Z",
       "candidates": [
         {
           "market": "U25",
-          "p": 0.4608123686702646,
+          "p": 0.46081236867026465,
           "marketP": 0.5394736842105263,
-          "edge": -0.07866131554026173,
+          "edge": -0.07866131554026168,
           "tier": "PAS",
           "score": 0,
-          "expectedValue": -0.193578354827037,
+          "expectedValue": -0.1935783548270369,
           "referenceOdds": 1.75,
           "minimumOdds": 2.2785846721734373,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2258,7 +2778,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
@@ -2270,7 +2796,7 @@
           "expectedValue": 0.10533464422595729,
           "referenceOdds": 2.05,
           "minimumOdds": 1.9473740475287016,
-          "reason": "Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": true,
             "n": 107,
@@ -2282,7 +2808,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
@@ -2294,7 +2826,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.2092871379479337,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2306,19 +2838,25 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
-          "p": 0.5247335749325557,
+          "p": 0.5247335749325558,
           "marketP": null,
           "edge": null,
           "tier": "PAS",
           "score": 0,
           "expectedValue": null,
           "referenceOdds": null,
-          "minimumOdds": 2.0010154679638275,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "minimumOdds": 2.001015467963827,
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2330,7 +2868,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -2342,7 +2886,7 @@
           "expectedValue": -0.07264299562988918,
           "referenceOdds": 1.76,
           "minimumOdds": 1.9927600603558475,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2354,7 +2898,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -2366,7 +2916,7 @@
           "expectedValue": -0.20979160527485619,
           "referenceOdds": 3.4,
           "minimumOdds": 4.5177955888987285,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2378,7 +2928,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
@@ -2390,7 +2946,7 @@
           "expectedValue": 0.04213737418814367,
           "referenceOdds": 4.33,
           "minimumOdds": 4.362668600712896,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2402,11 +2958,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -2476,6 +3038,40 @@
       },
       "sampleHome": 27.7488076632931,
       "sampleAway": 26.445654397646262,
+      "baselineModel": {
+        "U25": 0.46081236867026465,
+        "O25": 0.5391876313297354,
+        "BTTS_NO": 0.47526642506744426,
+        "BTTS_YES": 0.5247335749325558,
+        "HOME": 0.5269073888466539,
+        "DRAW": 0.23241423374268935,
+        "AWAY": 0.24067837741065673
+      },
+      "opusModel": {
+        "HOME": 0.5071842754387765,
+        "DRAW": 0.26872561214701146,
+        "AWAY": 0.22409011241421198,
+        "O25": 0.40304245042167264,
+        "U25": 0.5969575495783274,
+        "BTTS_YES": 0.4392259782202309,
+        "BTTS_NO": 0.5607740217797691
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": null,
       "enrichment": {
         "home": {
           "squad": {
@@ -2507,13 +3103,14 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:11Z"
+      "selectionLocked": [],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     },
     {
       "id": "ecf485d197f0b3f6",
@@ -2551,9 +3148,9 @@
       "model": {
         "HOME": 0.5425300250358432,
         "DRAW": 0.2146312388256268,
-        "AWAY": 0.2428387361385299,
+        "AWAY": 0.24283873613852994,
         "U25": 0.30391346811255016,
-        "O25": 0.6960865318874498,
+        "O25": 0.69608653188745,
         "BTTS_YES": 0.5836360614543473,
         "BTTS_NO": 0.41636393854565257
       },
@@ -2571,7 +3168,7 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T17:30:00Z",
       "candidates": [
@@ -2585,7 +3182,7 @@
           "expectedValue": -0.2402163297186246,
           "referenceOdds": 2.5,
           "minimumOdds": 3.454930795008884,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2597,19 +3194,25 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
-          "p": 0.6960865318874498,
+          "p": 0.69608653188745,
           "marketP": 0.625,
-          "edge": 0.07108653188744984,
+          "edge": 0.07108653188744996,
           "tier": "PAS",
           "score": 0,
-          "expectedValue": 0.044129797831174766,
+          "expectedValue": 0.04412979783117499,
           "referenceOdds": 1.5,
-          "minimumOdds": 1.5084331500466015,
-          "reason": "Referans oranda yeterli beklenen değer yok",
+          "minimumOdds": 1.5084331500466013,
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": true,
             "n": 107,
@@ -2621,7 +3224,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
@@ -2633,7 +3242,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.52183223087864,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2645,7 +3254,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
@@ -2657,7 +3272,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 1.7990663520405725,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2669,7 +3284,13 @@
           },
           "isApproved": false,
           "isMonitoring": true,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -2681,7 +3302,7 @@
           "expectedValue": -0.07227365718870804,
           "referenceOdds": 1.71,
           "minimumOdds": 1.935376756209262,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2693,7 +3314,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -2705,7 +3332,7 @@
           "expectedValue": -0.18440129246261827,
           "referenceOdds": 3.8,
           "minimumOdds": 4.892111724952831,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2717,19 +3344,25 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
-          "p": 0.2428387361385299,
+          "p": 0.24283873613852994,
           "marketP": 0.22769640479360853,
-          "edge": 0.015142331344921378,
+          "edge": 0.015142331344921406,
           "tier": "PAS",
           "score": 0,
-          "expectedValue": -0.028645055445880363,
+          "expectedValue": -0.028645055445880252,
           "referenceOdds": 4.0,
           "minimumOdds": 4.323857127147196,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -2741,11 +3374,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -2815,6 +3454,47 @@
       },
       "sampleHome": 26.82387026479077,
       "sampleAway": 22.185323311856283,
+      "baselineModel": {
+        "U25": 0.30391346811255016,
+        "O25": 0.69608653188745,
+        "BTTS_NO": 0.41636393854565257,
+        "BTTS_YES": 0.5836360614543473,
+        "HOME": 0.5425300250358432,
+        "DRAW": 0.2146312388256268,
+        "AWAY": 0.24283873613852994
+      },
+      "opusModel": {
+        "HOME": 0.4651956929940058,
+        "DRAW": 0.23017587396135547,
+        "AWAY": 0.30462843304463866,
+        "O25": 0.6191706490759759,
+        "U25": 0.38082935092402415,
+        "BTTS_YES": 0.6290229958941519,
+        "BTTS_NO": 0.3709770041058481
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": {
+        "market": "BTTS_YES",
+        "p": 0.6290229958941519,
+        "tier": "OPUS",
+        "referenceOdds": null,
+        "threshold": 0.6,
+        "reason": "Bağımsız poisson modeli; 138 geçmiş gözlem."
+      },
       "enrichment": {
         "home": {
           "squad": {
@@ -2846,13 +3526,65 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:11Z"
+      "selectionLocked": [
+        {
+          "id": "ecf485d197f0b3f6",
+          "league": "SP2",
+          "leagueName": "La Liga 2",
+          "date": "07/12/2026",
+          "time": "17:30",
+          "home": "Cordoba",
+          "away": "Las Palmas",
+          "source": "system",
+          "modelVersion": "2.0",
+          "modelId": "fd8989c85bd0aee9",
+          "adaptiveId": "6c66be70363bad29",
+          "createdAt": "2026-12-07T13:14:14Z",
+          "kickoffAt": "2026-12-07T17:30:00Z",
+          "status": "PENDING",
+          "forwardTestEligible": true,
+          "won": null,
+          "hg": null,
+          "ag": null,
+          "market": "BTTS_YES",
+          "tier": "İZLEME",
+          "p": 0.5836360614543473,
+          "referenceOdds": null,
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem."
+        },
+        {
+          "id": "ecf485d197f0b3f6",
+          "league": "SP2",
+          "leagueName": "La Liga 2",
+          "date": "07/12/2026",
+          "time": "17:30",
+          "home": "Cordoba",
+          "away": "Las Palmas",
+          "source": "opus",
+          "modelVersion": "2.0",
+          "modelId": "fd8989c85bd0aee9",
+          "adaptiveId": "6c66be70363bad29",
+          "createdAt": "2026-12-07T13:14:14Z",
+          "kickoffAt": "2026-12-07T17:30:00Z",
+          "status": "PENDING",
+          "forwardTestEligible": true,
+          "won": null,
+          "hg": null,
+          "ag": null,
+          "market": "BTTS_YES",
+          "tier": "OPUS",
+          "p": 0.6290229958941519,
+          "referenceOdds": null,
+          "reason": "Bağımsız poisson modeli; 138 geçmiş gözlem."
+        }
+      ],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     },
     {
       "id": "ea04f3e3c31ea74e",
@@ -2910,7 +3642,7 @@
         "marketP": null,
         "edge": null,
         "score": 0,
-        "reason": "Bağımsız test ve veri koşullarını karşılayan aday yok"
+        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
       },
       "kickoffAt": "2026-12-07T17:00:00Z",
       "candidates": [
@@ -2924,7 +3656,7 @@
           "expectedValue": -0.08307345289951096,
           "referenceOdds": 2.0,
           "minimumOdds": 2.2902597886827833,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 11 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -2936,7 +3668,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 11,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "O25",
@@ -2948,7 +3686,7 @@
           "expectedValue": -0.02523389239044016,
           "referenceOdds": 1.8,
           "minimumOdds": 1.9389266668646166,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 184 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -2960,7 +3698,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 184,
+            "scope": "market",
+            "gap": -0.0113
+          }
         },
         {
           "market": "BTTS_NO",
@@ -2972,7 +3716,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 2.5241597375127305,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok; Olasılık aday eşiğinin altında",
+          "reason": "Dinamik eşik %55.0; 3 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -2984,7 +3728,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 3,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "BTTS_YES",
@@ -2996,7 +3746,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 1.797883673624263,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -3008,7 +3758,13 @@
           },
           "isApproved": false,
           "isMonitoring": true,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         },
         {
           "market": "HOME",
@@ -3020,7 +3776,7 @@
           "expectedValue": -0.12806195982611057,
           "referenceOdds": 2.45,
           "minimumOdds": 2.950324313740194,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 79 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -3032,7 +3788,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 79,
+            "scope": "market",
+            "gap": -0.0697
+          }
         },
         {
           "market": "DRAW",
@@ -3044,7 +3806,7 @@
           "expectedValue": -0.05304981012685073,
           "referenceOdds": 3.3,
           "minimumOdds": 3.6591153759250648,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -3056,7 +3818,13 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 0,
+            "scope": "market",
+            "gap": 0
+          }
         },
         {
           "market": "AWAY",
@@ -3068,7 +3836,7 @@
           "expectedValue": -0.07140396959603379,
           "referenceOdds": 2.6,
           "minimumOdds": 2.9399221088769583,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık aday eşiğinin altında; Referans oranda yeterli beklenen değer yok",
+          "reason": "Dinamik eşik %57.2; 43 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -3080,11 +3848,17 @@
           },
           "isApproved": false,
           "isMonitoring": false,
-          "hasComparableOdds": true
+          "hasComparableOdds": true,
+          "adaptive": {
+            "threshold": 0.572,
+            "n": 43,
+            "scope": "market",
+            "gap": 0.0222
+          }
         }
       ],
-      "calculatedAt": "2026-12-07T12:09:48Z",
-      "modelVersion": "1.7",
+      "calculatedAt": "2026-12-07T13:14:14Z",
+      "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
         "home": {
@@ -3154,6 +3928,40 @@
       },
       "sampleHome": 21.929888868601584,
       "sampleAway": 22.422619384650673,
+      "baselineModel": {
+        "U25": 0.4584632735502445,
+        "O25": 0.5415367264497555,
+        "BTTS_NO": 0.4159800128317768,
+        "BTTS_YES": 0.5840199871682232,
+        "HOME": 0.3558930776219957,
+        "DRAW": 0.28695460299186343,
+        "AWAY": 0.35715231938614084
+      },
+      "opusModel": {
+        "HOME": 0.3447096577005657,
+        "DRAW": 0.25703262731980475,
+        "AWAY": 0.3982577149796296,
+        "O25": 0.5092159236040055,
+        "U25": 0.49078407639599453,
+        "BTTS_YES": 0.5500771645896922,
+        "BTTS_NO": 0.44992283541030775
+      },
+      "methods": {
+        "result": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "goals": {
+          "system": "baseline",
+          "opus": "poisson"
+        },
+        "btts": {
+          "system": "baseline",
+          "opus": "poisson"
+        }
+      },
+      "adaptiveId": "6c66be70363bad29",
+      "opus": null,
       "enrichment": {
         "home": {
           "squad": {
@@ -3185,13 +3993,40 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-07T12:09:38Z",
+        "observedAt": "2026-12-07T13:14:05Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
         ]
       },
-      "firstAnalysisAt": "2026-12-04T14:43:11Z"
+      "selectionLocked": [
+        {
+          "id": "ea04f3e3c31ea74e",
+          "league": "T1",
+          "leagueName": "Türkiye Süper Lig",
+          "date": "07/12/2026",
+          "time": "17:00",
+          "home": "Kasimpasa",
+          "away": "Goztep",
+          "source": "system",
+          "modelVersion": "2.0",
+          "modelId": "fd8989c85bd0aee9",
+          "adaptiveId": "6c66be70363bad29",
+          "createdAt": "2026-12-07T13:14:14Z",
+          "kickoffAt": "2026-12-07T17:00:00Z",
+          "status": "PENDING",
+          "forwardTestEligible": true,
+          "won": null,
+          "hg": null,
+          "ag": null,
+          "market": "BTTS_YES",
+          "tier": "İZLEME",
+          "p": 0.5840199871682232,
+          "referenceOdds": null,
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem."
+        }
+      ],
+      "firstAnalysisAt": "2026-12-07T13:14:14Z"
     }
   ],
   "monitoring": [
@@ -3204,7 +4039,7 @@
       "home": "Hibernian",
       "away": "Rangers",
       "kickoffAt": "2026-12-07T20:00:00Z",
-      "calculatedAt": "2026-12-07T12:09:48Z",
+      "calculatedAt": "2026-12-07T13:14:14Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -3216,7 +4051,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 1.824591544621595,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem.",
           "evidence": {
             "eligible": false,
             "n": 42,
@@ -3228,7 +4063,13 @@
           },
           "isApproved": false,
           "isMonitoring": true,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         }
       ],
       "disclaimer": "Gözlem amaçlı; onaylı tahmin değildir."
@@ -3242,7 +4083,7 @@
       "home": "Cordoba",
       "away": "Las Palmas",
       "kickoffAt": "2026-12-07T17:30:00Z",
-      "calculatedAt": "2026-12-07T12:09:48Z",
+      "calculatedAt": "2026-12-07T13:14:14Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -3254,7 +4095,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 1.7990663520405725,
-          "reason": "Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem.",
           "evidence": {
             "eligible": false,
             "n": 107,
@@ -3266,7 +4107,13 @@
           },
           "isApproved": false,
           "isMonitoring": true,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         }
       ],
       "disclaimer": "Gözlem amaçlı; onaylı tahmin değildir."
@@ -3280,7 +4127,7 @@
       "home": "Kasimpasa",
       "away": "Goztep",
       "kickoffAt": "2026-12-07T17:00:00Z",
-      "calculatedAt": "2026-12-07T12:09:48Z",
+      "calculatedAt": "2026-12-07T13:14:14Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -3292,7 +4139,7 @@
           "expectedValue": null,
           "referenceOdds": null,
           "minimumOdds": 1.797883673624263,
-          "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Karşılaştırılabilir piyasa oranı yok",
+          "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem.",
           "evidence": {
             "eligible": false,
             "n": 65,
@@ -3304,7 +4151,13 @@
           },
           "isApproved": false,
           "isMonitoring": true,
-          "hasComparableOdds": false
+          "hasComparableOdds": false,
+          "adaptive": {
+            "threshold": 0.55,
+            "n": 148,
+            "scope": "market",
+            "gap": -0.0071
+          }
         }
       ],
       "disclaimer": "Gözlem amaçlı; onaylı tahmin değildir."
@@ -3487,7 +4340,7 @@
     }
   },
   "freshness": {
-    "checkedAt": "2026-12-07T12:09:49Z",
+    "checkedAt": "2026-12-07T13:14:16Z",
     "futureFixtureCount": 9,
     "fixtureLastDate": "2026-12-07T20:15:00Z",
     "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
@@ -6249,336 +7102,336 @@
       "ok": true,
       "source": "2627_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-      "checkedAt": "2026-12-07T12:08:25Z",
+      "checkedAt": "2026-12-07T13:13:18Z",
       "message": "63712 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
-      "checkedAt": "2026-12-07T12:08:27Z",
+      "checkedAt": "2026-12-07T13:13:19Z",
       "message": "203438 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
-      "checkedAt": "2026-12-07T12:08:28Z",
+      "checkedAt": "2026-12-07T13:13:21Z",
       "message": "197110 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
-      "checkedAt": "2026-12-07T12:08:30Z",
+      "checkedAt": "2026-12-07T13:13:22Z",
       "message": "105325 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
-      "checkedAt": "2026-12-07T12:08:31Z",
+      "checkedAt": "2026-12-07T13:13:23Z",
       "message": "294390 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/E1.csv",
-      "checkedAt": "2026-12-07T12:08:33Z",
+      "checkedAt": "2026-12-07T13:13:24Z",
       "message": "286983 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
-      "checkedAt": "2026-12-07T12:08:34Z",
+      "checkedAt": "2026-12-07T13:13:25Z",
       "message": "47583 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/D1.csv",
-      "checkedAt": "2026-12-07T12:08:36Z",
+      "checkedAt": "2026-12-07T13:13:26Z",
       "message": "159944 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/D1.csv",
-      "checkedAt": "2026-12-07T12:08:38Z",
+      "checkedAt": "2026-12-07T13:13:27Z",
       "message": "156414 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
-      "checkedAt": "2026-12-07T12:08:39Z",
+      "checkedAt": "2026-12-07T13:13:28Z",
       "message": "56505 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
-      "checkedAt": "2026-12-07T12:08:41Z",
+      "checkedAt": "2026-12-07T13:13:29Z",
       "message": "157989 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/D2.csv",
-      "checkedAt": "2026-12-07T12:08:42Z",
+      "checkedAt": "2026-12-07T13:13:30Z",
       "message": "157178 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
-      "checkedAt": "2026-12-07T12:08:44Z",
+      "checkedAt": "2026-12-07T13:13:31Z",
       "message": "61711 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/I1.csv",
-      "checkedAt": "2026-12-07T12:08:45Z",
+      "checkedAt": "2026-12-07T13:13:32Z",
       "message": "196217 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/I1.csv",
-      "checkedAt": "2026-12-07T12:08:47Z",
+      "checkedAt": "2026-12-07T13:13:33Z",
       "message": "191722 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
-      "checkedAt": "2026-12-07T12:08:48Z",
+      "checkedAt": "2026-12-07T13:13:34Z",
       "message": "66811 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/I2.csv",
-      "checkedAt": "2026-12-07T12:08:50Z",
+      "checkedAt": "2026-12-07T13:13:34Z",
       "message": "190966 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
-      "checkedAt": "2026-12-07T12:08:51Z",
+      "checkedAt": "2026-12-07T13:13:36Z",
       "message": "192674 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
-      "checkedAt": "2026-12-07T12:08:53Z",
+      "checkedAt": "2026-12-07T13:13:36Z",
       "message": "67173 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SP1.csv",
-      "checkedAt": "2026-12-07T12:08:54Z",
+      "checkedAt": "2026-12-07T13:13:37Z",
       "message": "197653 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SP1.csv",
-      "checkedAt": "2026-12-07T12:08:56Z",
+      "checkedAt": "2026-12-07T13:13:38Z",
       "message": "192863 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
-      "checkedAt": "2026-12-07T12:08:58Z",
+      "checkedAt": "2026-12-07T13:13:39Z",
       "message": "81796 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SP2.csv",
-      "checkedAt": "2026-12-07T12:08:59Z",
+      "checkedAt": "2026-12-07T13:13:40Z",
       "message": "237701 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SP2.csv",
-      "checkedAt": "2026-12-07T12:09:01Z",
+      "checkedAt": "2026-12-07T13:13:41Z",
       "message": "230032 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
-      "checkedAt": "2026-12-07T12:09:02Z",
+      "checkedAt": "2026-12-07T13:13:42Z",
       "message": "51532 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/F1.csv",
-      "checkedAt": "2026-12-07T12:09:04Z",
+      "checkedAt": "2026-12-07T13:13:43Z",
       "message": "158471 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/F1.csv",
-      "checkedAt": "2026-12-07T12:09:05Z",
+      "checkedAt": "2026-12-07T13:13:44Z",
       "message": "154703 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
-      "checkedAt": "2026-12-07T12:09:07Z",
+      "checkedAt": "2026-12-07T13:13:45Z",
       "message": "55772 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
-      "checkedAt": "2026-12-07T12:09:08Z",
+      "checkedAt": "2026-12-07T13:13:46Z",
       "message": "156238 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/F2.csv",
-      "checkedAt": "2026-12-07T12:09:10Z",
+      "checkedAt": "2026-12-07T13:13:47Z",
       "message": "155252 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
-      "checkedAt": "2026-12-07T12:09:11Z",
+      "checkedAt": "2026-12-07T13:13:48Z",
       "message": "59776 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/N1.csv",
-      "checkedAt": "2026-12-07T12:09:13Z",
+      "checkedAt": "2026-12-07T13:13:49Z",
       "message": "158364 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/N1.csv",
-      "checkedAt": "2026-12-07T12:09:14Z",
+      "checkedAt": "2026-12-07T13:13:50Z",
       "message": "155460 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
-      "checkedAt": "2026-12-07T12:09:16Z",
+      "checkedAt": "2026-12-07T13:13:51Z",
       "message": "56149 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/B1.csv",
-      "checkedAt": "2026-12-07T12:09:17Z",
+      "checkedAt": "2026-12-07T13:13:52Z",
       "message": "158888 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/B1.csv",
-      "checkedAt": "2026-12-07T12:09:19Z",
+      "checkedAt": "2026-12-07T13:13:53Z",
       "message": "158659 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
-      "checkedAt": "2026-12-07T12:09:20Z",
+      "checkedAt": "2026-12-07T13:13:53Z",
       "message": "50861 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/P1.csv",
-      "checkedAt": "2026-12-07T12:09:22Z",
+      "checkedAt": "2026-12-07T13:13:54Z",
       "message": "157715 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/P1.csv",
-      "checkedAt": "2026-12-07T12:09:23Z",
+      "checkedAt": "2026-12-07T13:13:55Z",
       "message": "153596 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
-      "checkedAt": "2026-12-07T12:09:25Z",
+      "checkedAt": "2026-12-07T13:13:56Z",
       "message": "55753 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/T1.csv",
-      "checkedAt": "2026-12-07T12:09:26Z",
+      "checkedAt": "2026-12-07T13:13:57Z",
       "message": "158392 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/T1.csv",
-      "checkedAt": "2026-12-07T12:09:28Z",
+      "checkedAt": "2026-12-07T13:13:58Z",
       "message": "173297 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
-      "checkedAt": "2026-12-07T12:09:29Z",
+      "checkedAt": "2026-12-07T13:13:59Z",
       "message": "46753 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SC0.csv",
-      "checkedAt": "2026-12-07T12:09:31Z",
+      "checkedAt": "2026-12-07T13:14:00Z",
       "message": "118594 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SC0.csv",
-      "checkedAt": "2026-12-07T12:09:33Z",
+      "checkedAt": "2026-12-07T13:14:01Z",
       "message": "118635 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SC1.csv",
-      "checkedAt": "2026-12-07T12:09:34Z",
+      "checkedAt": "2026-12-07T13:14:02Z",
       "message": "37871 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SC1.csv",
-      "checkedAt": "2026-12-07T12:09:35Z",
+      "checkedAt": "2026-12-07T13:14:02Z",
       "message": "94837 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SC1.csv",
-      "checkedAt": "2026-12-07T12:09:37Z",
+      "checkedAt": "2026-12-07T13:14:03Z",
       "message": "93788 bayt kontrol edildi"
     },
     {
@@ -7898,84 +8751,40 @@
     "modelId": "fd8989c85bd0aee9"
   },
   "forecastAudit": {
-    "version": "1.7",
-    "total": 447,
-    "settled": 308,
-    "pending": 139,
+    "version": "2.0",
+    "total": 9,
+    "settled": 0,
+    "pending": 9,
     "markets": {
       "U25": {
-        "n": 308,
-        "brier": 0.23187783507268156,
-        "predicted": 0.4220327476162846,
-        "observed": 0.41883116883116883
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
       },
       "O25": {
-        "n": 308,
-        "brier": 0.23187783507268156,
-        "predicted": 0.5779672523837154,
-        "observed": 0.5811688311688312
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
       },
       "BTTS_NO": {
-        "n": 308,
-        "brier": 0.24450110561038974,
-        "predicted": 0.45005302696739435,
-        "observed": 0.4577922077922078
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
       },
       "BTTS_YES": {
-        "n": 308,
-        "brier": 0.24450110561038974,
-        "predicted": 0.5499469730326056,
-        "observed": 0.5422077922077922
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
       },
       "HOME": {
-        "n": 308,
-        "brier": 0.21048055763091847,
-        "predicted": 0.4273810621168006,
-        "observed": 0.44805194805194803
-      },
-      "DRAW": {
-        "n": 308,
-        "brier": 0.17276640453812203,
-        "predicted": 0.24081273740219575,
-        "observed": 0.22077922077922077
-      },
-      "AWAY": {
-        "n": 308,
-        "brier": 0.19886361479304726,
-        "predicted": 0.3318062004810037,
-        "observed": 0.33116883116883117
-      }
-    },
-    "monitoringMarkets": {
-      "U25": {
-        "n": 1,
-        "brier": 0.30363285638802245,
-        "predicted": 0.551028907034851,
-        "observed": 0.0
-      },
-      "O25": {
-        "n": 36,
-        "brier": 0.23896996642989488,
-        "predicted": 0.5902789623476624,
-        "observed": 0.5555555555555556
-      },
-      "BTTS_NO": {
-        "n": 2,
-        "brier": 0.24586121057331284,
-        "predicted": 0.5694170957214962,
-        "observed": 0.5
-      },
-      "BTTS_YES": {
-        "n": 111,
-        "brier": 0.23228404952451076,
-        "predicted": 0.5860564500733351,
-        "observed": 0.6396396396396397
-      },
-      "HOME": {
-        "n": 24,
-        "brier": 0.1958859809475556,
-        "predicted": 0.6471134966502917,
-        "observed": 0.7916666666666666
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
       },
       "DRAW": {
         "n": 0,
@@ -7984,10 +8793,54 @@
         "observed": null
       },
       "AWAY": {
-        "n": 18,
-        "brier": 0.2188467833240476,
-        "predicted": 0.6278227963971478,
-        "observed": 0.6666666666666666
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
+      }
+    },
+    "monitoringMarkets": {
+      "U25": {
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
+      },
+      "O25": {
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
+      },
+      "BTTS_NO": {
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
+      },
+      "BTTS_YES": {
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
+      },
+      "HOME": {
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
+      },
+      "DRAW": {
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
+      },
+      "AWAY": {
+        "n": 0,
+        "brier": null,
+        "predicted": null,
+        "observed": null
       }
     }
   },
@@ -9353,9 +10206,215 @@
       }
     }
   },
-  "interfaceVersion": "1.8",
+  "interfaceVersion": "2.0",
+  "adaptivePolicy": {
+    "spec": "forward-policy-2.0.1",
+    "trainedAt": "2026-12-07T13:14:13Z",
+    "status": "insufficient",
+    "n": 308,
+    "descriptive": {
+      "result": {
+        "baseline": {
+          "n": 308,
+          "brier": 0.1940368589873626,
+          "logLoss": 0.982422380745308,
+          "accuracy": 0.538961038961039
+        },
+        "poisson": {
+          "n": 308,
+          "brier": 0.19785805047480953,
+          "logLoss": 0.9962944743621541,
+          "accuracy": 0.5292207792207793
+        },
+        "blend": {
+          "n": 308,
+          "brier": 0.19416399260196301,
+          "logLoss": 0.9814398751581347,
+          "accuracy": 0.551948051948052
+        }
+      },
+      "goals": {
+        "baseline": {
+          "n": 308,
+          "brier": 0.23187783507268156,
+          "logLoss": 0.6556882800797775,
+          "accuracy": 0.6071428571428571
+        },
+        "poisson": {
+          "n": 308,
+          "brier": 0.24100307001112645,
+          "logLoss": 0.6747805917786402,
+          "accuracy": 0.564935064935065
+        },
+        "blend": {
+          "n": 308,
+          "brier": 0.2339037887581977,
+          "logLoss": 0.6598643744956562,
+          "accuracy": 0.5974025974025974
+        }
+      },
+      "btts": {
+        "baseline": {
+          "n": 308,
+          "brier": 0.24450110561038974,
+          "logLoss": 0.681954443129941,
+          "accuracy": 0.5357142857142857
+        },
+        "poisson": {
+          "n": 308,
+          "brier": 0.24107811058436435,
+          "logLoss": 0.6749497023529896,
+          "accuracy": 0.5616883116883117
+        },
+        "blend": {
+          "n": 308,
+          "brier": 0.24161733872178548,
+          "logLoss": 0.6760676395171697,
+          "accuracy": 0.5974025974025974
+        }
+      }
+    },
+    "counts": {
+      "fit": 136,
+      "validation": 10,
+      "holdout": 68
+    },
+    "cutoffs": [
+      "2026-11-24T10:25:05Z",
+      "2026-11-27T19:01:05Z"
+    ],
+    "id": "6c66be70363bad29",
+    "families": {}
+  },
+  "selectionLedger": [
+    {
+      "id": "0ed9e901b0838851",
+      "league": "SC0",
+      "leagueName": "Scotland Premiership",
+      "date": "07/12/2026",
+      "time": "20:00",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "source": "system",
+      "modelVersion": "2.0",
+      "modelId": "fd8989c85bd0aee9",
+      "adaptiveId": "6c66be70363bad29",
+      "createdAt": "2026-12-07T13:14:14Z",
+      "kickoffAt": "2026-12-07T20:00:00Z",
+      "status": "PENDING",
+      "forwardTestEligible": true,
+      "won": null,
+      "hg": null,
+      "ag": null,
+      "market": "BTTS_YES",
+      "tier": "İZLEME",
+      "p": 0.5754712626478609,
+      "referenceOdds": null,
+      "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem."
+    },
+    {
+      "id": "0ed9e901b0838851",
+      "league": "SC0",
+      "leagueName": "Scotland Premiership",
+      "date": "07/12/2026",
+      "time": "20:00",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "source": "opus",
+      "modelVersion": "2.0",
+      "modelId": "fd8989c85bd0aee9",
+      "adaptiveId": "6c66be70363bad29",
+      "createdAt": "2026-12-07T13:14:14Z",
+      "kickoffAt": "2026-12-07T20:00:00Z",
+      "status": "PENDING",
+      "forwardTestEligible": true,
+      "won": null,
+      "hg": null,
+      "ag": null,
+      "market": "AWAY",
+      "tier": "OPUS",
+      "p": 0.6019635843298794,
+      "referenceOdds": 1.67,
+      "reason": "Bağımsız poisson modeli; 27 geçmiş gözlem."
+    },
+    {
+      "id": "ecf485d197f0b3f6",
+      "league": "SP2",
+      "leagueName": "La Liga 2",
+      "date": "07/12/2026",
+      "time": "17:30",
+      "home": "Cordoba",
+      "away": "Las Palmas",
+      "source": "system",
+      "modelVersion": "2.0",
+      "modelId": "fd8989c85bd0aee9",
+      "adaptiveId": "6c66be70363bad29",
+      "createdAt": "2026-12-07T13:14:14Z",
+      "kickoffAt": "2026-12-07T17:30:00Z",
+      "status": "PENDING",
+      "forwardTestEligible": true,
+      "won": null,
+      "hg": null,
+      "ag": null,
+      "market": "BTTS_YES",
+      "tier": "İZLEME",
+      "p": 0.5836360614543473,
+      "referenceOdds": null,
+      "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem."
+    },
+    {
+      "id": "ecf485d197f0b3f6",
+      "league": "SP2",
+      "leagueName": "La Liga 2",
+      "date": "07/12/2026",
+      "time": "17:30",
+      "home": "Cordoba",
+      "away": "Las Palmas",
+      "source": "opus",
+      "modelVersion": "2.0",
+      "modelId": "fd8989c85bd0aee9",
+      "adaptiveId": "6c66be70363bad29",
+      "createdAt": "2026-12-07T13:14:14Z",
+      "kickoffAt": "2026-12-07T17:30:00Z",
+      "status": "PENDING",
+      "forwardTestEligible": true,
+      "won": null,
+      "hg": null,
+      "ag": null,
+      "market": "BTTS_YES",
+      "tier": "OPUS",
+      "p": 0.6290229958941519,
+      "referenceOdds": null,
+      "reason": "Bağımsız poisson modeli; 138 geçmiş gözlem."
+    },
+    {
+      "id": "ea04f3e3c31ea74e",
+      "league": "T1",
+      "leagueName": "Türkiye Süper Lig",
+      "date": "07/12/2026",
+      "time": "17:00",
+      "home": "Kasimpasa",
+      "away": "Goztep",
+      "source": "system",
+      "modelVersion": "2.0",
+      "modelId": "fd8989c85bd0aee9",
+      "adaptiveId": "6c66be70363bad29",
+      "createdAt": "2026-12-07T13:14:14Z",
+      "kickoffAt": "2026-12-07T17:00:00Z",
+      "status": "PENDING",
+      "forwardTestEligible": true,
+      "won": null,
+      "hg": null,
+      "ag": null,
+      "market": "BTTS_YES",
+      "tier": "İZLEME",
+      "p": 0.5840199871682232,
+      "referenceOdds": null,
+      "reason": "Dinamik eşik %55.0; 148 geçmiş gözlem. Yalnız gözlem."
+    }
+  ],
   "enrichment": {
-    "updatedAt": "2026-12-07T12:09:49Z",
+    "updatedAt": "2026-12-07T13:14:16Z",
     "xgMatchedHistory": {
       "E0": 849,
       "E1": 0,
@@ -9379,206 +10438,206 @@
         "source": "xg_E0_2024",
         "url": "https://understat.com/getLeagueData/EPL/2024",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_E0_2025",
         "url": "https://understat.com/getLeagueData/EPL/2025",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_E0_2026",
         "url": "https://understat.com/getLeagueData/EPL/2026",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 51225,
+        "ageMinutes": 51290,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2024",
         "url": "https://understat.com/getLeagueData/Bundesliga/2024",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2025",
         "url": "https://understat.com/getLeagueData/Bundesliga/2025",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2026",
         "url": "https://understat.com/getLeagueData/Bundesliga/2026",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 51225,
+        "ageMinutes": 51290,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2024",
         "url": "https://understat.com/getLeagueData/Serie_A/2024",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2025",
         "url": "https://understat.com/getLeagueData/Serie_A/2025",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2026",
         "url": "https://understat.com/getLeagueData/Serie_A/2026",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 51225,
+        "ageMinutes": 51290,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2024",
         "url": "https://understat.com/getLeagueData/La_liga/2024",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2025",
         "url": "https://understat.com/getLeagueData/La_liga/2025",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2026",
         "url": "https://understat.com/getLeagueData/La_liga/2026",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 51225,
+        "ageMinutes": 51290,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2024",
         "url": "https://understat.com/getLeagueData/Ligue_1/2024",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2025",
         "url": "https://understat.com/getLeagueData/Ligue_1/2025",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 91969,
+        "ageMinutes": 92034,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2026",
         "url": "https://understat.com/getLeagueData/Ligue_1/2026",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 51225,
+        "ageMinutes": 51290,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "fpl",
         "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
         "status": "fresh",
-        "fetchedAt": "2026-12-07T12:09:38Z",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "fetchedAt": "2026-12-07T13:14:05Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "ageMinutes": 0
       },
       {
         "source": "events_F2",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard?dates=20261207-20261207&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-09-14T18:25:41Z",
-        "ageMinutes": 120584,
+        "ageMinutes": 120648,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_I1",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261207-20261207&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-09-14T18:25:41Z",
-        "ageMinutes": 120584,
+        "ageMinutes": 120648,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_P1",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261207-20261207&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-09-14T19:23:01Z",
-        "ageMinutes": 120527,
+        "ageMinutes": 120591,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_SC0",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261207-20261207&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-09-15T18:23:40Z",
-        "ageMinutes": 119146,
+        "ageMinutes": 119210,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_SP1",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261207-20261207&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-09-15T22:21:17Z",
-        "ageMinutes": 118908,
+        "ageMinutes": 118973,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_SP2",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261207-20261207&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-09-14T18:25:41Z",
-        "ageMinutes": 120584,
+        "ageMinutes": 120648,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_T1",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261207-20261207&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-07T12:09:38Z",
+        "checkedAt": "2026-12-07T13:14:05Z",
         "fetchedAt": "2026-09-14T16:22:42Z",
-        "ageMinutes": 120707,
+        "ageMinutes": 120771,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       }
     ],
