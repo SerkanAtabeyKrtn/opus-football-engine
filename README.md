@@ -1,4 +1,10 @@
-# OPUS V1.6
+# OPUS Football Engine V2.0
+
+V2.0 kaynak güncellemesi: [Kurulum ve bakım](V2_KURULUM.md) · [Test raporu](V2_TEST_RAPORU.md). Yeni dinamik karar katmanı, kontrollü eğitim ve bağımsız OPUS Öneriyor kayıtları mevcut V1.7 temel modelini ve geçmiş kayıtları korur.
+
+---
+
+# Önceki temel altyapı (V1.6–V1.7)
 
 Maç öncesi olasılık motoru ve değişmez test kaydı. [Canlı site](https://serkanatabeykrtn.github.io/opus-football-engine/).
 

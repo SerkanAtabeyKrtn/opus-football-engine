@@ -45,7 +45,7 @@ function render(){
   const current=ps.find(p=>p.id===selectedId);
   if(current)detail(current);else{$('detail').textContent='Bir maça tıklayın. Yedi pazarın olasılıklarını ve karar gerekçelerini burada görebilirsiniz.';selectedId=null}
   $('matrix').innerHTML=[...s].map(k=>{
-    return `<tr><td>${esc(D.leagues[k])}</td>${Object.keys(labels).map(x=>{const g=D.quality?.gates[k+'|'+x];return `<td title="${esc(g?.reason||'Model kontrolü yok')}">${g?.eligible?'İzleme adayı':'PAS'}</td>`}).join('')}</tr>`;
+    return `<tr><td>${esc(D.leagues[k])}</td>${Object.keys(labels).map(x=>{const g=D.quality?.gates[k+'|'+x];return `<td title="${esc(g?.reason||'Model kontrolü yok')}">${g?.eligible?'Onay kapısı açık':'PAS'}</td>`}).join('')}</tr>`;
   }).join('');
   const led=D.ledger.filter(x=>s.has(x.league)).slice().sort((a,b)=>Date.parse(b.auditedKickoffAt||b.createdAt)-Date.parse(a.auditedKickoffAt||a.createdAt));
   $('ledger').innerHTML=led.map(x=>{
@@ -56,7 +56,7 @@ function render(){
   }).join('');
   const excluded=led.filter(x=>!x.forwardTestEligible).length;
   $('audit').textContent=excluded+' kayıt maç öncesi tahmin testinin dışında. Eski kararlar ve sonuçlar saklanır; bu kayıtlar ileriye dönük başarı hesabına katılmaz.';
-  renderPerformance(D);
+  renderV2(D);
   renderQuality(D);
   $('log').textContent=D.log.map(x=>`${x.ok?'OK':'HATA'} ${x.source}: ${x.message}${x.stale?' [ÖNBELLEK]':''}`).join('\n');
 }
@@ -71,7 +71,7 @@ function detail(p){
     ${p.firstAnalysisAt?`<p>Yedi olasılığın ilk test kaydı: ${date(p.firstAnalysisAt)}. Sonradan değişen analiz ilk kaydı değiştirmez.</p>`:''}
     <div style="overflow:auto"><table><thead><tr><th>Pazar</th><th>Ham model</th><th>Düzeltilmiş</th><th>Piyasa</th></tr></thead><tbody>${Object.keys(labels).map(k=>{
       const c=(p.candidates||[]).find(x=>x.market===k);
-      return `<tr><td>${labels[k]}</td><td>${pct(p.rawModel?.[k])}</td><td>${pct(p.model[k])}</td><td>${pct(p.market[k])}</td></tr><tr><td colspan="4" class="note">${esc(c?.tier||'PAS')}: ${esc(c?.reason||'Gerekçe için veri güncellemesi bekleniyor')}<br>Referans oran ${c?.referenceOdds?.toFixed(2)??'—'} · %5 hesaplanan değer için en az ${c?.minimumOdds?.toFixed(2)??'—'}. Referansın bahis sitesinde hâlâ mevcut olduğu doğrulanmış değildir.</td></tr>`;
+      return `<tr><td>${labels[k]}</td><td>${pct(p.rawModel?.[k])}</td><td>${pct(p.model[k])}</td><td>${pct(p.market[k])}</td></tr><tr><td colspan="4" class="note">${esc(c?.tier||'PAS')}: ${esc(c?.reason||'Gerekçe için veri güncellemesi bekleniyor')}<br>Referans oran ${c?.referenceOdds?.toFixed(2)??'—'} · %5 hesaplanan değer için en az ${c?.minimumOdds?.toFixed(2)??'—'}${c?.adaptive?` · Dinamik eşik ${pct(c.adaptive.threshold)} (${c.adaptive.n} gözlem)`:''}. Referansın bahis sitesinde hâlâ mevcut olduğu doğrulanmış değildir.</td></tr>`;
     }).join('')}</tbody></table></div><p>KG piyasa oranı mevcut kaynakta yok. Köşe vuruşu, kart, ilk yarı ve diğer gol çizgileri hesaplanmıyor.</p>`;
 }
 $('league').onchange=()=>D&&render();$('refresh').onclick=load;
