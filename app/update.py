@@ -6,7 +6,9 @@ from engine import predict, backtest, normalize_match
 from lifecycle import audit_and_settle, eligibility, kickoff, iso, register_prediction, record_id
 import forecast_audit
 import external_data
-from quality_model import VERSION, ensure_model, predict as calibrated_predict
+from quality_model import ensure_model, predict as calibrated_predict
+import adaptive
+VERSION=adaptive.VERSION
 
 ROOT=Path(__file__).resolve().parents[1]; DATA=ROOT/'data'; RAW=ROOT/'raw'; DATA.mkdir(exist_ok=True); RAW.mkdir(exist_ok=True)
 LEAGUES={'E0':'Premier League','E1':'Championship','D1':'Bundesliga','D2':'Bundesliga 2','I1':'Serie A','I2':'Serie B','SP1':'La Liga','SP2':'La Liga 2','F1':'Ligue 1','F2':'Ligue 2','N1':'Eredivisie','B1':'Belgium 1','P1':'Portugal 1','T1':'Türkiye Süper Lig','SC0':'Scotland Premiership','SC1':'Scotland Championship'}
@@ -319,7 +321,17 @@ def main():
     artifact=ensure_model(histories,DATA/'model.json')
     forecast_audit.settle(forecasts,histories,datetime.now(timezone.utc))
     results=audit_and_settle(records,histories,datetime.now(timezone.utc),fixtures)
+    policy_path=DATA/'adaptive-model.json'
+    policy, evidence_rows=adaptive.ensure(forecasts, json.loads(policy_path.read_text(encoding='utf-8')) if policy_path.exists() else {}, datetime.now(timezone.utc))
+    selection_path=DATA/'selection-ledger.json'
+    selections=load_ledger(selection_path)['predictions']
+    adaptive.settle(selections,histories,datetime.now(timezone.utc))
+    # Match form can only contain completed results from days before prediction creation.
+    from engine import parse_date
+    today=datetime.now(timezone.utc).date()
+    known_histories={code:[r for r in rows if parse_date(r.get('Date') or r.get('date')) and parse_date(r.get('Date') or r.get('date')).date()<today] for code,rows in histories.items()}
     predictions=[]; skipped=[]; monitoring=[]; funnel={code:{'fixtureRows':0,'eligible':0,'modelOk':0,'approved':0,'monitoring':0,'pas':0,'skippedReasons':{}} for code in LEAGUES}
+    seen_fixtures=set()
     for row in fixtures:
         code=(row.get('Div') or row.get('League') or '').strip()
         if code not in LEAGUES:continue
@@ -335,13 +347,18 @@ def main():
             funnel[code]['skippedReasons'][reason]=funnel[code]['skippedReasons'].get(reason,0)+1
             skipped.append({'league':code,'date':f['date'],'home':f['home'],'away':f['away'],'reason':reason})
             continue
+        mid=record_id(code,f)
+        if mid in seen_fixtures:continue
+        seen_fixtures.add(mid)
         funnel[code]['eligible']+=1
-        pr=calibrated_predict(artifact,code,histories.get(code,[]),f)
+        pr=calibrated_predict(artifact,code,known_histories.get(code,[]),f)
         if not pr['ok']:
             funnel[code]['skippedReasons'][pr['reason']]=funnel[code]['skippedReasons'].get(pr['reason'],0)+1
             skipped.append({'league':code,'date':f['date'],'home':f['home'],'away':f['away'],'reason':pr['reason']}); continue
         funnel[code]['modelOk']+=1
+        pr=adaptive.apply(pr,code,policy,evidence_rows,datetime.now(timezone.utc))
         if fixture_stale or code in stale_leagues:
+            pr['opus']=None
             for candidate in pr['decision']['candidates']:
                 candidate.update(tier='PAS',score=0,isApproved=False,isMonitoring=False,reason='Kaynak kontrolü başarısız; eski veriyle aday oluşturulmaz. '+candidate['reason'])
             pr['decision']['best']={'market':None,'tier':'PAS','p':None,'marketP':None,'edge':None,'score':0,
@@ -365,12 +382,18 @@ def main():
         rec.update(kickoffAt=iso(kickoff(f)),candidates=pr['decision']['candidates'],calculatedAt=iso(created))
         rec.update(modelVersion=VERSION,modelId=pr['modelId'],context=pr['context'],rawModel=pr['rawModel'],
                    sampleHome=pr['strengths']['nH'],sampleAway=pr['strengths']['nA'])
+        rec.update(baselineModel=pr['baselineModel'],opusModel=pr['opusModel'],methods=pr['methods'],adaptiveId=pr['adaptiveId'],opus=pr['opus'])
         rec['enrichment']=contexts.get(mid,{'home':{},'away':{},'notes':['Ek veri henüz alınamadı.']})
         for field in ('injuries','suspensions'):
             rec['context']['availability'][field]=all(rec['enrichment'].get(s,{}).get('availability',{}).get('status') in ('fresh','cached') for s in ('home','away'))
         rec['context']['availability']['lineups']=all(rec['enrichment'].get(s,{}).get('lineup',{}).get('status')=='confirmed' for s in ('home','away'))
         external_data.register_context(context_records,code,f,rec['enrichment'],created)
-        observed=forecast_audit.register(forecasts,rec,created)
+        # Stale sources remain visible as analysis only, never locked as V2 forecasts.
+        observed=forecast_audit.register(forecasts,rec,created) if not (fixture_stale or code in stale_leagues) else None
+        if observed:
+            adaptive.register(selections,rec,created)
+        rec['selectionLocked']=[r for r in selections if r['id']==mid]
+        if fixture_stale or code in stale_leagues:rec['selectionLocked']=[]
         if observed:
             rec['firstAnalysisAt']=observed['createdAt']
         locked=register_prediction(records,rec,created)
@@ -381,6 +404,9 @@ def main():
     audit_and_settle(records,histories,datetime.now(timezone.utc),fixtures)
     ledger={'updatedAt':nowiso(),'predictions':sorted(records,key=lambda x:(x.get('auditedKickoffAt') or x['createdAt'],x['league'],x['home']))}
     atomic_json(ledger_path,ledger)
+    adaptive.settle(selections,histories,datetime.now(timezone.utc))
+    atomic_json(selection_path,{'updatedAt':nowiso(),'predictions':selections})
+    atomic_json(policy_path,policy)
     forecast_audit.settle(forecasts,histories,datetime.now(timezone.utc))
     atomic_json(forecast_path,{'updatedAt':nowiso(),'predictions':forecasts})
     atomic_json(DATA/'model.json',artifact)
@@ -438,7 +464,7 @@ def main():
     freshness['analysisReadyCount']=len(predictions)
     freshness['analysisCoverageWarning']=('Gelecek fikstür var ancak analiz üretilemedi; skipped ve funnel alanlarını inceleyin.' if future_fixtures and not predictions else None)
     dashboard={'version':VERSION,'updatedAt':iso(finished),'dataMode':'validated cache-first server-side','refreshIntervalMinutes':30,'sourceTimezone':'Europe/London','staleSources':stale_sources,'health':health,'leagues':LEAGUES,'predictions':predictions,'monitoring':monitoring,'funnel':funnel,'freshness':freshness,'skipped':skipped,'matrix':{},'ledger':ledger['predictions'],'liveSummary':live_summary,'log':log,
-               'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'observationEvidence':forecast_audit.evidence(forecasts,finished),'interfaceVersion':'1.8','enrichment':enrichment}
+               'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'observationEvidence':forecast_audit.evidence(forecasts,finished),'interfaceVersion':'2.0','adaptivePolicy':{k:v for k,v in policy.items() if k!='families'} | {'families':{f:{k:v for k,v in m.items() if k!='ridge'} for f,m in policy.get('families',{}).items()}},'selectionLedger':selections,'enrichment':enrichment}
     atomic_json(DATA/'dashboard.json',dashboard)
     atomic_json(DATA/'coverage-audit.json',{
         'updatedAt':iso(finished),
