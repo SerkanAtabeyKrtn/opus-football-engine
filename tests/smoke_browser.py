@@ -28,6 +28,18 @@ def main():
             page.set_viewport_size({'width':width,'height':844})
             for nav in ('predictions','performance','quality'):
                 page.locator('#view-'+nav).click();page.wait_for_timeout(100);size=page.evaluate('({width:innerWidth,scroll:document.documentElement.scrollWidth})');assert size['scroll']<=size['width']+1,(nav,width,size)
+        page.locator('#view-predictions').click()
+        if any(r['status']=='PENDING' and r['league'] in ('SP2','T1') for r in d['selectionLedger']):
+            count=page.locator('#v2-system tr').count();assert count>0
+            d['updatedAt']=(now-timedelta(minutes=66)).isoformat()
+            page.evaluate("""([dashboard,archive])=>{window.fetch=async(url)=>({ok:true,json:async()=>String(url).includes('forecast-ledger')?archive:dashboard});}""",[d,archive]);page.locator('#refresh').click()
+            page.wait_for_function("document.querySelector('#v2-dashboard-status').textContent.includes('bekleniyor')")
+            assert page.locator('#v2-system tr').count()==count
+            assert 'GÜNCELLEME BEKLENİYOR' in page.locator('#v2-system').inner_text()
+            assert 'GÜNCELLEME BEKLENİYOR' in page.locator('#v2-watch').inner_text()
+            assert 'GÜNCELLEME BEKLENİYOR' in page.locator('#v2-opus').inner_text()
+            assert 'İZLEME' in page.locator('#v2-history').inner_text()
+            print('BROWSER PASS: 66-minute stale data retains watch, system and OPUS; history visible')
         assert not errors,errors;print('BROWSER PASS: desktop, 390px and 360px; card click, source/date filters, last 10, model state, no page errors or horizontal page overflow')
         browser.close()
 if __name__=='__main__':main()
