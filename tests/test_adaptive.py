@@ -59,6 +59,14 @@ class AdaptiveTests(unittest.TestCase):
         adaptive.register(r,p,now);self.assertEqual(len(r),2);old=copy.deepcopy(r);p['opus']['p']=.99;p['candidates'][0]['p']=.99;adaptive.register(r,p,now+timedelta(minutes=1));self.assertEqual(r,old)
         adaptive.register(r,p,now+timedelta(days=1));self.assertEqual(r,old)
         hist={'E0':[dict(Date=p['date'],HomeTeam=p['home'],AwayTeam=p['away'],FTHG=2,FTAG=1)]};adaptive.settle(r,hist,now+timedelta(days=1));self.assertTrue(all(x['status']=='SETTLED' and x['won'] for x in r));self.assertEqual(r[1]['p'],.75)
+    def test_market_comparison_is_metadata_not_selection_gate(self):
+        p=prediction();p['candidates'][0].update(marketP=.50,referenceOdds=2)
+        pr={'model':PROBS.copy(),'rawModel':PROBS.copy(),'strengths':{'nH':12,'nA':12},'decision':{'candidates':p['candidates']}}
+        adaptive.apply(pr,'E0',{},[],BASE)
+        self.assertEqual(pr['opus']['market'],'HOME');self.assertAlmostEqual(pr['opus']['edge'],.15)
+        self.assertEqual(pr['opus']['marketP'],.50)
+        p['opus']=pr['opus'];rows=[];adaptive.register(rows,p,BASE+timedelta(days=1))
+        self.assertEqual(len(rows),2);self.assertTrue(all(r['marketP']==.50 for r in rows));self.assertTrue(all(abs(r['edge']-.15)<1e-9 for r in rows))
     def test_pas_is_not_selection_but_is_forecast(self):
         p=prediction();r=[];now=BASE+timedelta(days=1);adaptive.register(r,p,now);self.assertEqual(r,[])
         first=forecast_audit.register(r,p,now);self.assertEqual(first['baselineModel'],PROBS);self.assertEqual(len(r),1)
