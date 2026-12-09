@@ -141,7 +141,7 @@ def apply(pr, league, artifact, rows, now):
         c.update(p=p,edge=p-mp if mp is not None else None,expectedValue=ev,minimumOdds=1.05/max(p,.001),tier=tier,score=ev if approved else 0,isApproved=bool(approved),isMonitoring=bool(watch),reason=reason,adaptive=e)
         oe=evidence(rows,league,k,'raw',now); op=opus_probs[k]
         if sufficient and op>=max(.60,oe['threshold']):
-            eligible.append({'market':k,'p':op,'tier':'OPUS','referenceOdds':odds,'threshold':max(.60,oe['threshold']),'reason':f'Bağımsız {methods[family]["opus"]} modeli; {oe["n"]} geçmiş gözlem.'})
+            eligible.append({'market':k,'p':op,'tier':'OPUS','referenceOdds':odds,'marketP':mp,'edge':op-mp if mp is not None else None,'threshold':max(.60,oe['threshold']),'reason':f'Bağımsız {methods[family]["opus"]} modeli; {oe["n"]} geçmiş gözlem.'})
     cs=pr['decision']['candidates']; active=[c for c in cs if c['tier']=='ADAY']
     pr['decision']['best']=max(active,key=lambda c:c['score']) if active else {'market':None,'tier':'PAS','p':None,'marketP':None,'edge':None,'score':0,'reason':'Onaylı aday yok; izleme ayrı değerlendirilir.'}
     pr['opus']=max(eligible,key=lambda c:c['p']) if eligible else None
@@ -159,7 +159,7 @@ def register(records, prediction, now):
         if not c or any(r['source']==source and identity(r['league'],r)==key for r in records):continue
         item={k:prediction[k] for k in ('id','league','leagueName','date','time','home','away')}
         item.update(source=source,modelVersion=VERSION,modelId=prediction.get('modelId'),adaptiveId=prediction.get('adaptiveId'),createdAt=iso(now),kickoffAt=iso(start),status='PENDING',forwardTestEligible=True,won=None,hg=None,ag=None)
-        item.update({k:deepcopy(c.get(k)) for k in ('market','tier','p','referenceOdds','reason')})
+        item.update({k:deepcopy(c.get(k)) for k in ('market','tier','p','referenceOdds','marketP','edge','reason')})
         records.append(item)
 
 

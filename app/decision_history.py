@@ -11,10 +11,10 @@ def record(events, p, when, source, c, origin='live'):
     old=next((e for e in reversed(events) if e['key']==key and e['source']==source and e['market']==market),None)
     if old and parse_date(old['at'])>=when: return
     if not old and c['tier'] not in ('ADAY','İZLEME','OPUS'): return
-    state=(c['tier'],c.get('p'),c.get('reason'))
-    if old and state==(old['tier'],old['p'],old['reason']): return
+    state=(c['tier'],c.get('p'),c.get('reason'),c.get('marketP'),c.get('referenceOdds'))
+    if old and state==(old['tier'],old['p'],old['reason'],old.get('marketP'),old.get('referenceOdds')): return
     event={k:p.get(k) for k in ('id','league','leagueName','date','time','home','away')}
-    event.update(key=key,source=source,market=market,tier=state[0],p=state[1],reason=state[2],at=iso(when),kickoffAt=iso(start),origin=origin)
+    event.update(key=key,source=source,market=market,tier=state[0],p=state[1],reason=state[2],at=iso(when),kickoffAt=iso(start),origin=origin,marketP=state[3],referenceOdds=state[4],edge=(state[1]-state[3] if state[1] is not None and state[3] is not None else None))
     events.append(event)
 
 

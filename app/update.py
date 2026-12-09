@@ -472,7 +472,7 @@ def main():
     freshness['analysisReadyCount']=len(predictions)
     freshness['analysisCoverageWarning']=('Gelecek fikstür var ancak analiz üretilemedi; skipped ve funnel alanlarını inceleyin.' if future_fixtures and not predictions else None)
     dashboard={'version':VERSION,'updatedAt':iso(finished),'dataMode':'validated cache-first server-side','refreshIntervalMinutes':30,'sourceTimezone':'Europe/London','staleSources':stale_sources,'health':health,'leagues':LEAGUES,'predictions':predictions,'monitoring':monitoring,'funnel':funnel,'freshness':freshness,'skipped':skipped,'matrix':{},'ledger':ledger['predictions'],'liveSummary':live_summary,'log':log,
-               'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'observationEvidence':forecast_audit.evidence(forecasts,finished),'interfaceVersion':'2.0.1','decisionHistory':decision_events,'adaptivePolicy':{k:v for k,v in policy.items() if k!='families'} | {'families':{f:{k:v for k,v in m.items() if k!='ridge'} for f,m in policy.get('families',{}).items()}},'selectionLedger':selections,'enrichment':enrichment}
+               'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'observationEvidence':forecast_audit.evidence(forecasts,finished),'interfaceVersion':'2.0.2','decisionHistory':decision_events,'adaptivePolicy':{k:v for k,v in policy.items() if k!='families'} | {'families':{f:{k:v for k,v in m.items() if k!='ridge'} for f,m in policy.get('families',{}).items()}},'selectionLedger':selections,'enrichment':enrichment}
     atomic_json(DATA/'dashboard.json',dashboard)
     atomic_json(DATA/'coverage-audit.json',{
         'updatedAt':iso(finished),
