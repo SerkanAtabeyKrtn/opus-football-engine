@@ -10,6 +10,7 @@ on:
       - 'app/**'
       - 'index.html'
       - 'dashboard.js'
+      - 'home-dashboard.js'
       - 'performance.js'
       - 'performance-v19.js'
       - 'performance-v2.js'
@@ -47,6 +48,7 @@ jobs:
         run: |
           node tests/test_performance.js
           node tests/test_performance_v2.js
+          node tests/test_home_dashboard.js
           python -m unittest discover -s tests -p 'test_adaptive.py' -v
           python -m unittest discover -s tests -p 'test_integration_v2.py' -v
           python -m unittest discover -s tests -p 'test_decision_history.py' -v
