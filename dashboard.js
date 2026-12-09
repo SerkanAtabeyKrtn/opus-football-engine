@@ -57,6 +57,7 @@ function render(){
   const excluded=led.filter(x=>!x.forwardTestEligible).length;
   $('audit').textContent=excluded+' kayıt maç öncesi tahmin testinin dışında. Eski kararlar ve sonuçlar saklanır; bu kayıtlar ileriye dönük başarı hesabına katılmaz.';
   renderV2(D);
+  renderHomeDashboard(D);
   renderQuality(D);
   $('log').textContent=D.log.map(x=>`${x.ok?'OK':'HATA'} ${x.source}: ${x.message}${x.stale?' [ÖNBELLEK]':''}`).join('\n');
 }
@@ -88,13 +89,9 @@ setInterval(()=>{if(D&&!document.hidden)render()},30*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 
 function switchView(){
-  const performance=location.hash==='#basari',quality=location.hash==='#model';
-  $('performance-view').hidden=!performance;$('predictions-view').hidden=performance||quality;$('quality-view').hidden=!quality;
-  $('view-performance').setAttribute('aria-pressed',String(performance));
-  $('view-predictions').setAttribute('aria-pressed',String(!performance&&!quality));
-  $('view-quality').setAttribute('aria-pressed',String(quality));
+ const views={predictions:'tahminler',performance:'basari',quality:'model',history:'gecmis',diagnostics:'teknik'};
+ const active=Object.keys(views).find(k=>location.hash==='#'+views[k])||'predictions';
+ for(const [k,v] of Object.entries(views)){$(k+'-view').hidden=k!==active;$('view-'+k).setAttribute('aria-pressed',String(k===active));}
 }
-$('view-performance').onclick=()=>{location.hash='basari'};
-$('view-predictions').onclick=()=>{location.hash='tahminler'};
-$('view-quality').onclick=()=>{location.hash='model'};
+for(const [k,v] of Object.entries({predictions:'tahminler',performance:'basari',quality:'model',history:'gecmis',diagnostics:'teknik'}))$('view-'+k).onclick=()=>{location.hash=v;window.scrollTo(0,0);};
 window.addEventListener('hashchange',switchView);switchView();
