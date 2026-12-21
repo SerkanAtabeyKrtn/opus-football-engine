@@ -1,4 +1,8 @@
-# OPUS Football Engine V2.0
+# OPUS Football Engine V2.2
+
+[V2.2 Sürpriz Radarı: kurulum, gerçek arşiv ve test notları](V2.2_SURPRIZ_RADARI.md)
+
+## Ana motor (V2.0)
 
 V2.0 kaynak güncellemesi: [Kurulum ve bakım](V2_KURULUM.md) · [Test raporu](V2_TEST_RAPORU.md). Yeni dinamik karar katmanı, kontrollü eğitim ve bağımsız OPUS Öneriyor kayıtları mevcut V1.7 temel modelini ve geçmiş kayıtları korur.
 
