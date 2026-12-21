@@ -9,6 +9,7 @@ import external_data
 from quality_model import ensure_model, predict as calibrated_predict
 import adaptive
 import decision_history
+import surprise_radar
 VERSION=adaptive.VERSION
 
 ROOT=Path(__file__).resolve().parents[1]; DATA=ROOT/'data'; RAW=ROOT/'raw'; DATA.mkdir(exist_ok=True); RAW.mkdir(exist_ok=True)
@@ -473,6 +474,21 @@ def main():
     freshness['analysisCoverageWarning']=('Gelecek fikstür var ancak analiz üretilemedi; skipped ve funnel alanlarını inceleyin.' if future_fixtures and not predictions else None)
     dashboard={'version':VERSION,'updatedAt':iso(finished),'dataMode':'validated cache-first server-side','refreshIntervalMinutes':30,'sourceTimezone':'Europe/London','staleSources':stale_sources,'health':health,'leagues':LEAGUES,'predictions':predictions,'monitoring':monitoring,'funnel':funnel,'freshness':freshness,'skipped':skipped,'matrix':{},'ledger':ledger['predictions'],'liveSummary':live_summary,'log':log,
                'quality':artifact['report'],'forecastAudit':forecast_audit.summary(forecasts,VERSION),'observationEvidence':forecast_audit.evidence(forecasts,finished),'interfaceVersion':'2.0.2','decisionHistory':decision_events,'adaptivePolicy':{k:v for k,v in policy.items() if k!='families'} | {'families':{f:{k:v for k,v in m.items() if k!='ridge'} for f,m in policy.get('families',{}).items()}},'selectionLedger':selections,'enrichment':enrichment}
+    radar_path=DATA/'surprise-ledger.json'
+    try:
+        radar_records=load_ledger(radar_path)['predictions']
+        radar_now=datetime.now(timezone.utc)
+        radar=surprise_radar.run(histories,fixtures,LEAGUES,radar_records,radar_now,fixture_stale,stale_leagues,clock=lambda:datetime.now(timezone.utc))
+        atomic_json(radar_path,{'updatedAt':nowiso(),'predictions':radar_records})
+        dashboard['surpriseRadar']=radar
+    except Exception as exc:
+        # A radar error must never erase its ledger or block the main engine.
+        # Preserve the last published radar snapshot, explicitly mark it stale.
+        log.append({'ok':False,'source':'surprise_radar','message':str(exc)})
+        dashboard['surpriseRadarError']='Radar güncellenemedi; son kayıt korunuyor.'
+        if previous.get('surpriseRadar'):
+            dashboard['surpriseRadar']={**previous['surpriseRadar'],'fixtureStale':True}
+    dashboard['interfaceVersion']='2.2'
     atomic_json(DATA/'dashboard.json',dashboard)
     atomic_json(DATA/'coverage-audit.json',{
         'updatedAt':iso(finished),
