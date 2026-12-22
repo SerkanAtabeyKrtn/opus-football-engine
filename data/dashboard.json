@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-22T02:07:13Z",
+  "updatedAt": "2026-12-22T08:50:07Z",
   "dataMode": "validated cache-first server-side",
   "refreshIntervalMinutes": 30,
   "sourceTimezone": "Europe/London",
@@ -108,7 +108,7 @@
     "backupUsed": true,
     "backupDiagnostics": {
       "matched": 2,
-      "unmatched": 0,
+      "unmatched": 2,
       "failedLeagues": 0,
       "emptyLeagues": 15,
       "noHistoryLeagues": 0,
@@ -335,7 +335,7 @@
           "status": "no_matching_future_events",
           "events": 2,
           "matched": 0,
-          "unmatched": 0,
+          "unmatched": 2,
           "attempts": [
             {
               "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261222-20270105&limit=500",
@@ -473,8 +473,8 @@
         "AWAY": 0.3454903552163663,
         "U25": 0.4760557907526334,
         "O25": 0.5239442092473666,
-        "BTTS_YES": 0.609956188455826,
-        "BTTS_NO": 0.390043811544174
+        "BTTS_YES": 0.5358895269409665,
+        "BTTS_NO": 0.4641104730590336
       },
       "market": {},
       "decision": {
@@ -550,14 +550,14 @@
         },
         {
           "market": "BTTS_NO",
-          "p": 0.390043811544174,
+          "p": 0.4641104730590336,
           "marketP": null,
           "edge": null,
           "tier": "PAS",
           "score": 0,
           "expectedValue": null,
           "referenceOdds": null,
-          "minimumOdds": 2.692005279722489,
+          "minimumOdds": 2.2623923848976424,
           "reason": "Dinamik eşik %55.0; 7 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
@@ -580,15 +580,15 @@
         },
         {
           "market": "BTTS_YES",
-          "p": 0.609956188455826,
+          "p": 0.5358895269409665,
           "marketP": null,
           "edge": null,
-          "tier": "İZLEME",
+          "tier": "PAS",
           "score": 0,
           "expectedValue": null,
           "referenceOdds": null,
-          "minimumOdds": 1.7214351126729206,
-          "reason": "Dinamik eşik %55.0; 402 geçmiş gözlem. Yalnız gözlem.",
+          "minimumOdds": 1.9593590604275197,
+          "reason": "Dinamik eşik %55.0; 402 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
             "n": 27,
@@ -599,7 +599,7 @@
             "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
           },
           "isApproved": false,
-          "isMonitoring": true,
+          "isMonitoring": false,
           "hasComparableOdds": false,
           "adaptive": {
             "threshold": 0.55,
@@ -699,7 +699,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-22T02:07:11Z",
+      "calculatedAt": "2026-12-22T08:50:05Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -785,8 +785,8 @@
         "AWAY": 0.3810226408180398,
         "O25": 0.6809975695442833,
         "U25": 0.31900243045571675,
-        "BTTS_YES": 0.6244622386903349,
-        "BTTS_NO": 0.3755377613096651
+        "BTTS_YES": 0.6840228499706855,
+        "BTTS_NO": 0.3159771500293145
       },
       "methods": {
         "result": {
@@ -798,20 +798,20 @@
           "opus": "poisson"
         },
         "btts": {
-          "system": "blend",
-          "opus": "ridge"
+          "system": "baseline",
+          "opus": "poisson"
         }
       },
-      "adaptiveId": "5087cbd8475f0c77",
+      "adaptiveId": "1b4b1e1213b2fdd7",
       "opus": {
-        "market": "O25",
-        "p": 0.6809975695442833,
+        "market": "BTTS_YES",
+        "p": 0.6840228499706855,
         "tier": "OPUS",
         "referenceOdds": null,
         "marketP": null,
         "edge": null,
         "threshold": 0.6,
-        "reason": "Bağımsız poisson modeli; 336 geçmiş gözlem."
+        "reason": "Bağımsız poisson modeli; 324 geçmiş gözlem."
       },
       "enrichment": {
         "home": {
@@ -844,7 +844,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-22T02:07:03Z",
+        "observedAt": "2026-12-22T08:49:55Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -948,8 +948,8 @@
         "AWAY": 0.2308353610304439,
         "U25": 0.5190942351150232,
         "O25": 0.4809057648849768,
-        "BTTS_YES": 0.5279544638837257,
-        "BTTS_NO": 0.4720455361162743
+        "BTTS_YES": 0.4949667818037321,
+        "BTTS_NO": 0.5050332181962679
       },
       "market": {},
       "decision": {
@@ -1025,14 +1025,14 @@
         },
         {
           "market": "BTTS_NO",
-          "p": 0.4720455361162743,
+          "p": 0.5050332181962679,
           "marketP": null,
           "edge": null,
           "tier": "PAS",
           "score": 0,
           "expectedValue": null,
           "referenceOdds": null,
-          "minimumOdds": 2.224361676288289,
+          "minimumOdds": 2.079071162388263,
           "reason": "Dinamik eşik %55.0; 7 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
@@ -1055,14 +1055,14 @@
         },
         {
           "market": "BTTS_YES",
-          "p": 0.5279544638837257,
+          "p": 0.4949667818037321,
           "marketP": null,
           "edge": null,
           "tier": "PAS",
           "score": 0,
           "expectedValue": null,
           "referenceOdds": null,
-          "minimumOdds": 1.9888078836875738,
+          "minimumOdds": 2.12135447993832,
           "reason": "Dinamik eşik %55.0; 402 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
           "evidence": {
             "eligible": false,
@@ -1174,7 +1174,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-22T02:07:11Z",
+      "calculatedAt": "2026-12-22T08:50:05Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -1260,8 +1260,8 @@
         "AWAY": 0.2655324805215,
         "O25": 0.5422830271651697,
         "U25": 0.4577169728348302,
-        "BTTS_YES": 0.5428799493015269,
-        "BTTS_NO": 0.45712005069847306
+        "BTTS_YES": 0.5609421459637193,
+        "BTTS_NO": 0.4390578540362807
       },
       "methods": {
         "result": {
@@ -1273,11 +1273,11 @@
           "opus": "poisson"
         },
         "btts": {
-          "system": "blend",
-          "opus": "ridge"
+          "system": "baseline",
+          "opus": "poisson"
         }
       },
-      "adaptiveId": "5087cbd8475f0c77",
+      "adaptiveId": "1b4b1e1213b2fdd7",
       "opus": null,
       "enrichment": {
         "home": {
@@ -1310,7 +1310,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-22T02:07:03Z",
+        "observedAt": "2026-12-22T08:49:55Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -1321,52 +1321,7 @@
       "firstAnalysisAt": "2026-12-22T02:07:11Z"
     }
   ],
-  "monitoring": [
-    {
-      "id": "534b173391a415f6",
-      "league": "SC1",
-      "leagueName": "Scotland Championship",
-      "date": "23/12/2026",
-      "time": "19:30",
-      "home": "Arbroath",
-      "away": "Inverness C",
-      "kickoffAt": "2026-12-23T19:30:00Z",
-      "calculatedAt": "2026-12-22T02:07:11Z",
-      "candidates": [
-        {
-          "market": "BTTS_YES",
-          "p": 0.609956188455826,
-          "marketP": null,
-          "edge": null,
-          "tier": "İZLEME",
-          "score": 0,
-          "expectedValue": null,
-          "referenceOdds": null,
-          "minimumOdds": 1.7214351126729206,
-          "reason": "Dinamik eşik %55.0; 402 geçmiş gözlem. Yalnız gözlem.",
-          "evidence": {
-            "eligible": false,
-            "n": 27,
-            "candidateN": 0,
-            "brier": 0.2472894124789464,
-            "referenceBrier": 0.2556108810265114,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": true,
-          "hasComparableOdds": false,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 402,
-            "scope": "market",
-            "gap": -0.0124
-          }
-        }
-      ],
-      "disclaimer": "Gözlem amaçlı; onaylı tahmin değildir."
-    }
-  ],
+  "monitoring": [],
   "funnel": {
     "E0": {
       "fixtureRows": 10,
@@ -1534,7 +1489,7 @@
       "eligible": 2,
       "modelOk": 2,
       "approved": 0,
-      "monitoring": 1,
+      "monitoring": 0,
       "pas": 2,
       "skippedReasons": {
         "Sonucu mevcut; yeni tahmin üretilmez": 5
@@ -1542,7 +1497,7 @@
     }
   },
   "freshness": {
-    "checkedAt": "2026-12-22T02:07:13Z",
+    "checkedAt": "2026-12-22T08:50:07Z",
     "futureFixtureCount": 2,
     "fixtureLastDate": "2026-12-23T19:45:00Z",
     "fixtureSource": "football-data.co.uk + ESPN (future fixture fallback)",
@@ -4351,336 +4306,336 @@
       "ok": true,
       "source": "2627_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-      "checkedAt": "2026-12-22T02:05:07Z",
+      "checkedAt": "2026-12-22T08:47:56Z",
       "message": "78241 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
-      "checkedAt": "2026-12-22T02:05:08Z",
+      "checkedAt": "2026-12-22T08:47:57Z",
       "message": "203438 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
-      "checkedAt": "2026-12-22T02:05:09Z",
+      "checkedAt": "2026-12-22T08:47:58Z",
       "message": "197110 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
-      "checkedAt": "2026-12-22T02:05:10Z",
+      "checkedAt": "2026-12-22T08:47:59Z",
       "message": "128584 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
-      "checkedAt": "2026-12-22T02:05:11Z",
+      "checkedAt": "2026-12-22T08:48:01Z",
       "message": "294390 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/E1.csv",
-      "checkedAt": "2026-12-22T02:05:12Z",
+      "checkedAt": "2026-12-22T08:48:02Z",
       "message": "286983 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
-      "checkedAt": "2026-12-22T02:05:13Z",
+      "checkedAt": "2026-12-22T08:48:03Z",
       "message": "60344 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/D1.csv",
-      "checkedAt": "2026-12-22T02:05:14Z",
+      "checkedAt": "2026-12-22T08:48:04Z",
       "message": "159944 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/D1.csv",
-      "checkedAt": "2026-12-22T02:05:15Z",
+      "checkedAt": "2026-12-22T08:48:05Z",
       "message": "156414 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
-      "checkedAt": "2026-12-22T02:05:16Z",
+      "checkedAt": "2026-12-22T08:48:06Z",
       "message": "69443 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
-      "checkedAt": "2026-12-22T02:05:17Z",
+      "checkedAt": "2026-12-22T08:48:07Z",
       "message": "157989 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/D2.csv",
-      "checkedAt": "2026-12-22T02:05:18Z",
+      "checkedAt": "2026-12-22T08:48:09Z",
       "message": "157178 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
-      "checkedAt": "2026-12-22T02:05:19Z",
+      "checkedAt": "2026-12-22T08:48:10Z",
       "message": "75848 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/I1.csv",
-      "checkedAt": "2026-12-22T02:05:20Z",
+      "checkedAt": "2026-12-22T08:48:12Z",
       "message": "196217 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/I1.csv",
-      "checkedAt": "2026-12-22T02:05:21Z",
+      "checkedAt": "2026-12-22T08:48:13Z",
       "message": "191722 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
-      "checkedAt": "2026-12-22T02:05:22Z",
+      "checkedAt": "2026-12-22T08:48:14Z",
       "message": "85794 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/I2.csv",
-      "checkedAt": "2026-12-22T02:05:23Z",
+      "checkedAt": "2026-12-22T08:48:15Z",
       "message": "190966 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
-      "checkedAt": "2026-12-22T02:05:24Z",
+      "checkedAt": "2026-12-22T08:48:16Z",
       "message": "192674 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
-      "checkedAt": "2026-12-22T02:05:25Z",
+      "checkedAt": "2026-12-22T08:48:17Z",
       "message": "81753 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SP1.csv",
-      "checkedAt": "2026-12-22T02:05:26Z",
+      "checkedAt": "2026-12-22T08:48:19Z",
       "message": "197653 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SP1.csv",
-      "checkedAt": "2026-12-22T02:05:27Z",
+      "checkedAt": "2026-12-22T08:48:20Z",
       "message": "192863 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
-      "checkedAt": "2026-12-22T02:05:28Z",
+      "checkedAt": "2026-12-22T08:48:21Z",
       "message": "98793 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SP2.csv",
-      "checkedAt": "2026-12-22T02:05:29Z",
+      "checkedAt": "2026-12-22T08:48:22Z",
       "message": "237701 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SP2.csv",
-      "checkedAt": "2026-12-22T02:05:30Z",
+      "checkedAt": "2026-12-22T08:48:23Z",
       "message": "230032 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
-      "checkedAt": "2026-12-22T02:05:31Z",
+      "checkedAt": "2026-12-22T08:48:24Z",
       "message": "59999 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/F1.csv",
-      "checkedAt": "2026-12-22T02:05:32Z",
+      "checkedAt": "2026-12-22T08:48:26Z",
       "message": "158471 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/F1.csv",
-      "checkedAt": "2026-12-22T02:05:33Z",
+      "checkedAt": "2026-12-22T08:48:27Z",
       "message": "154703 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
-      "checkedAt": "2026-12-22T02:05:34Z",
+      "checkedAt": "2026-12-22T08:48:28Z",
       "message": "64281 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
-      "checkedAt": "2026-12-22T02:05:35Z",
+      "checkedAt": "2026-12-22T08:48:29Z",
       "message": "156238 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/F2.csv",
-      "checkedAt": "2026-12-22T02:05:36Z",
+      "checkedAt": "2026-12-22T08:48:30Z",
       "message": "155252 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
-      "checkedAt": "2026-12-22T02:05:37Z",
+      "checkedAt": "2026-12-22T08:48:31Z",
       "message": "71571 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/N1.csv",
-      "checkedAt": "2026-12-22T02:05:38Z",
+      "checkedAt": "2026-12-22T08:48:32Z",
       "message": "158364 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/N1.csv",
-      "checkedAt": "2026-12-22T02:05:39Z",
+      "checkedAt": "2026-12-22T08:48:33Z",
       "message": "155460 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
-      "checkedAt": "2026-12-22T02:05:40Z",
+      "checkedAt": "2026-12-22T08:48:34Z",
       "message": "64781 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/B1.csv",
-      "checkedAt": "2026-12-22T02:05:41Z",
+      "checkedAt": "2026-12-22T08:48:36Z",
       "message": "158888 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/B1.csv",
-      "checkedAt": "2026-12-22T02:05:42Z",
+      "checkedAt": "2026-12-22T08:48:37Z",
       "message": "158659 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
-      "checkedAt": "2026-12-22T02:05:43Z",
+      "checkedAt": "2026-12-22T08:48:38Z",
       "message": "62555 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/P1.csv",
-      "checkedAt": "2026-12-22T02:05:44Z",
+      "checkedAt": "2026-12-22T08:48:39Z",
       "message": "157715 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/P1.csv",
-      "checkedAt": "2026-12-22T02:05:45Z",
+      "checkedAt": "2026-12-22T08:48:40Z",
       "message": "153596 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
-      "checkedAt": "2026-12-22T02:05:46Z",
+      "checkedAt": "2026-12-22T08:48:41Z",
       "message": "68481 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/T1.csv",
-      "checkedAt": "2026-12-22T02:05:47Z",
+      "checkedAt": "2026-12-22T08:48:42Z",
       "message": "158392 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/T1.csv",
-      "checkedAt": "2026-12-22T02:05:48Z",
+      "checkedAt": "2026-12-22T08:48:44Z",
       "message": "173297 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
-      "checkedAt": "2026-12-22T02:05:49Z",
+      "checkedAt": "2026-12-22T08:48:45Z",
       "message": "54531 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SC0.csv",
-      "checkedAt": "2026-12-22T02:05:50Z",
+      "checkedAt": "2026-12-22T08:48:46Z",
       "message": "118594 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SC0.csv",
-      "checkedAt": "2026-12-22T02:05:51Z",
+      "checkedAt": "2026-12-22T08:48:47Z",
       "message": "118635 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SC1.csv",
-      "checkedAt": "2026-12-22T02:05:52Z",
+      "checkedAt": "2026-12-22T08:48:48Z",
       "message": "45486 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SC1.csv",
-      "checkedAt": "2026-12-22T02:05:53Z",
+      "checkedAt": "2026-12-22T08:48:49Z",
       "message": "94837 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SC1.csv",
-      "checkedAt": "2026-12-22T02:05:53Z",
+      "checkedAt": "2026-12-22T08:48:50Z",
       "message": "93788 bayt kontrol edildi"
     },
     {
@@ -4765,7 +4720,7 @@
       "ok": true,
       "source": "espn_fixture",
       "league": "P1",
-      "message": "events=2 matched=0 unmatched=0"
+      "message": "events=2 matched=0 unmatched=2"
     },
     {
       "ok": true,
@@ -14127,139 +14082,202 @@
       "marketP": null,
       "referenceOdds": null,
       "edge": null
+    },
+    {
+      "id": "534b173391a415f6",
+      "league": "SC1",
+      "leagueName": "Scotland Championship",
+      "date": "23/12/2026",
+      "time": "19:30",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "key": "SC1|2026-12-23|arbroath|inverness c",
+      "source": "system",
+      "market": "BTTS_YES",
+      "tier": "PAS",
+      "p": 0.5358895269409665,
+      "reason": "Dinamik eşik %55.0; 402 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
+      "at": "2026-12-22T08:50:05Z",
+      "kickoffAt": "2026-12-23T19:30:00Z",
+      "origin": "live",
+      "marketP": null,
+      "referenceOdds": null,
+      "edge": null
+    },
+    {
+      "id": "534b173391a415f6",
+      "league": "SC1",
+      "leagueName": "Scotland Championship",
+      "date": "23/12/2026",
+      "time": "19:30",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "key": "SC1|2026-12-23|arbroath|inverness c",
+      "source": "opus",
+      "market": "O25",
+      "tier": "PAS",
+      "p": 0.6809975695442833,
+      "reason": "Bağımsız OPUS seçimi artık bu pazarda değil.",
+      "at": "2026-12-22T08:50:05Z",
+      "kickoffAt": "2026-12-23T19:30:00Z",
+      "origin": "live",
+      "marketP": null,
+      "referenceOdds": null,
+      "edge": null
+    },
+    {
+      "id": "534b173391a415f6",
+      "league": "SC1",
+      "leagueName": "Scotland Championship",
+      "date": "23/12/2026",
+      "time": "19:30",
+      "home": "Arbroath",
+      "away": "Inverness C",
+      "key": "SC1|2026-12-23|arbroath|inverness c",
+      "source": "opus",
+      "market": "BTTS_YES",
+      "tier": "OPUS",
+      "p": 0.6840228499706855,
+      "reason": "Bağımsız poisson modeli; 324 geçmiş gözlem.",
+      "at": "2026-12-22T08:50:05Z",
+      "kickoffAt": "2026-12-23T19:30:00Z",
+      "origin": "live",
+      "marketP": null,
+      "referenceOdds": null,
+      "edge": null
     }
   ],
   "adaptivePolicy": {
     "spec": "forward-policy-2.0.1",
-    "trainedAt": "2026-12-15T06:33:48Z",
+    "trainedAt": "2026-12-22T08:50:05Z",
     "status": "evaluated",
-    "n": 606,
+    "n": 731,
     "descriptive": {
       "result": {
         "baseline": {
-          "n": 606,
-          "brier": 0.2010941420569916,
-          "logLoss": 1.0103676509711073,
-          "accuracy": 0.5
+          "n": 731,
+          "brier": 0.1990568523337727,
+          "logLoss": 1.0006245401556972,
+          "accuracy": 0.49794801641586867
         },
         "poisson": {
-          "n": 606,
-          "brier": 0.20545957623413796,
-          "logLoss": 1.0275511536546593,
-          "accuracy": 0.4884488448844885
+          "n": 731,
+          "brier": 0.2034986344903422,
+          "logLoss": 1.018717720725585,
+          "accuracy": 0.5006839945280438
         },
         "blend": {
-          "n": 606,
-          "brier": 0.201536719382897,
-          "logLoss": 1.0108270275132945,
-          "accuracy": 0.5066006600660066
+          "n": 731,
+          "brier": 0.19956847378758746,
+          "logLoss": 1.0017552269225847,
+          "accuracy": 0.5088919288645691
         }
       },
       "goals": {
         "baseline": {
-          "n": 606,
-          "brier": 0.23393080982628528,
-          "logLoss": 0.6596762184463165,
-          "accuracy": 0.6006600660066007
+          "n": 731,
+          "brier": 0.2334674444800236,
+          "logLoss": 0.6588554481887324,
+          "accuracy": 0.5991792065663475
         },
         "poisson": {
-          "n": 606,
-          "brier": 0.2400532211972767,
-          "logLoss": 0.6729981875850256,
-          "accuracy": 0.5693069306930693
+          "n": 731,
+          "brier": 0.24086785389656565,
+          "logLoss": 0.674938420441189,
+          "accuracy": 0.5745554035567716
         },
         "blend": {
-          "n": 606,
-          "brier": 0.2345585658507831,
-          "logLoss": 0.6611104614971993,
-          "accuracy": 0.5858085808580858
+          "n": 731,
+          "brier": 0.23469142814472654,
+          "logLoss": 0.6616164511604368,
+          "accuracy": 0.5937072503419972
         }
       },
       "btts": {
         "baseline": {
-          "n": 606,
-          "brier": 0.24504261352598491,
-          "logLoss": 0.6831127603896573,
-          "accuracy": 0.5462046204620462
+          "n": 731,
+          "brier": 0.24477217451093083,
+          "logLoss": 0.6826222682529561,
+          "accuracy": 0.5526675786593708
         },
         "poisson": {
-          "n": 606,
-          "brier": 0.2433708545769534,
-          "logLoss": 0.6796364908646053,
-          "accuracy": 0.5544554455445545
+          "n": 731,
+          "brier": 0.24321674398097634,
+          "logLoss": 0.6793723859414662,
+          "accuracy": 0.560875512995896
         },
         "blend": {
-          "n": 606,
-          "brier": 0.24303382383926514,
-          "logLoss": 0.6789728470119685,
-          "accuracy": 0.5759075907590759
+          "n": 731,
+          "brier": 0.24279421587482306,
+          "logLoss": 0.678543604513855,
+          "accuracy": 0.5841313269493844
         }
       }
     },
     "counts": {
-      "fit": 280,
-      "validation": 178,
-      "holdout": 129
+      "fit": 308,
+      "validation": 130,
+      "holdout": 125
     },
     "cutoffs": [
-      "2026-12-01T07:17:01Z",
-      "2026-12-09T23:25:20Z"
+      "2026-12-04T14:43:10Z",
+      "2026-12-15T06:33:48Z"
     ],
-    "id": "5087cbd8475f0c77",
+    "id": "1b4b1e1213b2fdd7",
     "families": {
       "result": {
         "system": "baseline",
         "opus": "poisson",
         "validation": {
           "baseline": {
-            "n": 178,
-            "brier": 0.20771084616529403,
-            "logLoss": 1.034681190382514,
-            "accuracy": 0.47191011235955055
+            "n": 130,
+            "brier": 0.21055405916643113,
+            "logLoss": 1.0465427928517077,
+            "accuracy": 0.47692307692307695
           },
           "poisson": {
-            "n": 178,
-            "brier": 0.21211194519311616,
-            "logLoss": 1.0551498928093666,
-            "accuracy": 0.42696629213483145
+            "n": 130,
+            "brier": 0.2159301631946951,
+            "logLoss": 1.070410422894997,
+            "accuracy": 0.4230769230769231
           },
           "blend": {
-            "n": 178,
-            "brier": 0.2082613547214145,
-            "logLoss": 1.0378753542465144,
-            "accuracy": 0.4887640449438202
+            "n": 130,
+            "brier": 0.21165551123023557,
+            "logLoss": 1.0517693214903703,
+            "accuracy": 0.49230769230769234
           },
           "ridge": {
-            "n": 178,
-            "brier": 0.21745490154643568,
-            "logLoss": 1.093147793150454,
-            "accuracy": 0.4606741573033708
+            "n": 130,
+            "brier": 0.21579795231039317,
+            "logLoss": 1.0816608341769511,
+            "accuracy": 0.46153846153846156
           }
         },
         "holdout": {
           "baseline": {
-            "n": 129,
-            "brier": 0.20087096255142947,
-            "logLoss": 1.007882924093148,
-            "accuracy": 0.4728682170542636
+            "n": 125,
+            "brier": 0.18918007175560755,
+            "logLoss": 0.9533899389225892,
+            "accuracy": 0.488
           },
           "poisson": {
-            "n": 129,
-            "brier": 0.20437135268093143,
-            "logLoss": 1.0222218380220525,
-            "accuracy": 0.5116279069767442
+            "n": 125,
+            "brier": 0.19399198891642006,
+            "logLoss": 0.9758932378854324,
+            "accuracy": 0.56
           },
           "blend": {
-            "n": 129,
-            "brier": 0.20069535990550863,
-            "logLoss": 1.0053339365368295,
-            "accuracy": 0.46511627906976744
+            "n": 125,
+            "brier": 0.19002641914152696,
+            "logLoss": 0.9577751376588232,
+            "accuracy": 0.52
           },
           "ridge": {
-            "n": 129,
-            "brier": 0.2084095583615863,
-            "logLoss": 1.0512045112684034,
-            "accuracy": 0.5116279069767442
+            "n": 125,
+            "brier": 0.19838670601202513,
+            "logLoss": 1.002217249513545,
+            "accuracy": 0.576
           }
         },
         "challenger": "baseline"
@@ -14269,114 +14287,114 @@
         "opus": "poisson",
         "validation": {
           "baseline": {
-            "n": 178,
-            "brier": 0.24041102659039426,
-            "logLoss": 0.6724746129762353,
-            "accuracy": 0.5730337078651685
+            "n": 130,
+            "brier": 0.24189889816490162,
+            "logLoss": 0.6753824395883301,
+            "accuracy": 0.5769230769230769
           },
           "poisson": {
-            "n": 178,
-            "brier": 0.24484515556765382,
-            "logLoss": 0.6838162240404806,
-            "accuracy": 0.5561797752808989
+            "n": 130,
+            "brier": 0.25307608146928806,
+            "logLoss": 0.7012064020662941,
+            "accuracy": 0.5230769230769231
           },
           "blend": {
-            "n": 178,
-            "brier": 0.24027788678808615,
-            "logLoss": 0.6728261940974022,
-            "accuracy": 0.5337078651685393
+            "n": 130,
+            "brier": 0.24518759515314556,
+            "logLoss": 0.6828710832535007,
+            "accuracy": 0.49230769230769234
           },
           "ridge": {
-            "n": 178,
-            "brier": 0.24662015572122786,
-            "logLoss": 0.686236435109548,
-            "accuracy": 0.5280898876404494
+            "n": 130,
+            "brier": 0.24817150759693934,
+            "logLoss": 0.6895146509596257,
+            "accuracy": 0.5461538461538461
           }
         },
         "holdout": {
           "baseline": {
-            "n": 129,
-            "brier": 0.22552925059201576,
-            "logLoss": 0.6421154412308314,
-            "accuracy": 0.6434108527131783
+            "n": 125,
+            "brier": 0.23122104928134665,
+            "logLoss": 0.6548763539799654,
+            "accuracy": 0.592
           },
           "poisson": {
-            "n": 129,
-            "brier": 0.22531670103152335,
-            "logLoss": 0.6415597739347783,
-            "accuracy": 0.6124031007751938
+            "n": 125,
+            "brier": 0.24481719322271853,
+            "logLoss": 0.6843446693278689,
+            "accuracy": 0.6
           },
           "blend": {
-            "n": 129,
-            "brier": 0.22300653108410803,
-            "logLoss": 0.6368545342773854,
-            "accuracy": 0.6434108527131783
+            "n": 125,
+            "brier": 0.23533554454576444,
+            "logLoss": 0.6640694890478122,
+            "accuracy": 0.632
           },
           "ridge": {
-            "n": 129,
-            "brier": 0.23180016084313165,
-            "logLoss": 0.6559080558163465,
-            "accuracy": 0.5968992248062015
+            "n": 125,
+            "brier": 0.24301315458517891,
+            "logLoss": 0.6793031362725237,
+            "accuracy": 0.584
           }
         },
         "challenger": "baseline"
       },
       "btts": {
-        "system": "blend",
-        "opus": "ridge",
+        "system": "baseline",
+        "opus": "poisson",
         "validation": {
           "baseline": {
-            "n": 178,
-            "brier": 0.24421800219966383,
-            "logLoss": 0.6814611543882927,
-            "accuracy": 0.550561797752809
+            "n": 130,
+            "brier": 0.24430681512284533,
+            "logLoss": 0.6815011421147155,
+            "accuracy": 0.5230769230769231
           },
           "poisson": {
-            "n": 178,
-            "brier": 0.24578928984430484,
-            "logLoss": 0.6843502186502692,
-            "accuracy": 0.5224719101123596
+            "n": 130,
+            "brier": 0.2474828495243043,
+            "logLoss": 0.6875633810603892,
+            "accuracy": 0.5153846153846153
           },
           "blend": {
-            "n": 178,
-            "brier": 0.24379988358630356,
-            "logLoss": 0.6804683207295724,
-            "accuracy": 0.5674157303370787
+            "n": 130,
+            "brier": 0.2447247742173307,
+            "logLoss": 0.6822385061391466,
+            "accuracy": 0.5461538461538461
           },
           "ridge": {
-            "n": 178,
-            "brier": 0.24455059212394348,
-            "logLoss": 0.6820187183729423,
-            "accuracy": 0.5449438202247191
+            "n": 130,
+            "brier": 0.24488645123708883,
+            "logLoss": 0.6825883525576726,
+            "accuracy": 0.5538461538461539
           }
         },
         "holdout": {
           "baseline": {
-            "n": 129,
-            "brier": 0.24671762540959385,
-            "logLoss": 0.6866467330692848,
-            "accuracy": 0.5813953488372093
+            "n": 125,
+            "brier": 0.24346108616594875,
+            "logLoss": 0.6802443623742287,
+            "accuracy": 0.584
           },
           "poisson": {
-            "n": 129,
-            "brier": 0.24497373399742364,
-            "logLoss": 0.6833421648985285,
-            "accuracy": 0.5813953488372093
+            "n": 125,
+            "brier": 0.24246961581167953,
+            "logLoss": 0.678092005274088,
+            "accuracy": 0.592
           },
           "blend": {
-            "n": 129,
-            "brier": 0.24467142170803166,
-            "logLoss": 0.6824613466453459,
-            "accuracy": 0.5503875968992248
+            "n": 125,
+            "brier": 0.2416325964632077,
+            "logLoss": 0.6764626368830017,
+            "accuracy": 0.624
           },
           "ridge": {
-            "n": 129,
-            "brier": 0.24450408741847213,
-            "logLoss": 0.6821130387219052,
-            "accuracy": 0.5813953488372093
+            "n": 125,
+            "brier": 0.24064072596422328,
+            "logLoss": 0.6742594662243862,
+            "accuracy": 0.576
           }
         },
-        "challenger": "blend"
+        "challenger": "baseline"
       }
     }
   },
@@ -21465,7 +21483,7 @@
     }
   ],
   "enrichment": {
-    "updatedAt": "2026-12-22T02:07:13Z",
+    "updatedAt": "2026-12-22T08:50:07Z",
     "xgMatchedHistory": {
       "E0": 849,
       "E1": 0,
@@ -21489,152 +21507,152 @@
         "source": "xg_E0_2024",
         "url": "https://understat.com/getLeagueData/EPL/2024",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_E0_2025",
         "url": "https://understat.com/getLeagueData/EPL/2025",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_E0_2026",
         "url": "https://understat.com/getLeagueData/EPL/2026",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 72223,
+        "ageMinutes": 72626,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2024",
         "url": "https://understat.com/getLeagueData/Bundesliga/2024",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2025",
         "url": "https://understat.com/getLeagueData/Bundesliga/2025",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2026",
         "url": "https://understat.com/getLeagueData/Bundesliga/2026",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 72223,
+        "ageMinutes": 72626,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2024",
         "url": "https://understat.com/getLeagueData/Serie_A/2024",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2025",
         "url": "https://understat.com/getLeagueData/Serie_A/2025",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2026",
         "url": "https://understat.com/getLeagueData/Serie_A/2026",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 72223,
+        "ageMinutes": 72626,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2024",
         "url": "https://understat.com/getLeagueData/La_liga/2024",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2025",
         "url": "https://understat.com/getLeagueData/La_liga/2025",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2026",
         "url": "https://understat.com/getLeagueData/La_liga/2026",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 72223,
+        "ageMinutes": 72626,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2024",
         "url": "https://understat.com/getLeagueData/Ligue_1/2024",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2025",
         "url": "https://understat.com/getLeagueData/Ligue_1/2025",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 112967,
+        "ageMinutes": 113370,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2026",
         "url": "https://understat.com/getLeagueData/Ligue_1/2026",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 72223,
+        "ageMinutes": 72626,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "fpl",
         "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
         "status": "fresh",
-        "fetchedAt": "2026-12-22T02:07:03Z",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "fetchedAt": "2026-12-22T08:49:55Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "ageMinutes": 0
       },
       {
         "source": "events_SC1",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.2/scoreboard?dates=20261222-20261223&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-22T02:07:03Z",
+        "checkedAt": "2026-12-22T08:49:55Z",
         "fetchedAt": "2026-09-15T18:23:40Z",
-        "ageMinutes": 140143,
+        "ageMinutes": 140546,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       }
     ],
@@ -21755,7 +21773,7 @@
   },
   "surpriseRadar": {
     "version": "radar-1.0",
-    "updatedAt": "2026-12-22T02:07:14Z",
+    "updatedAt": "2026-12-22T08:50:07Z",
     "historical": {
       "n": 13266,
       "firstDate": "2024-07-26",
