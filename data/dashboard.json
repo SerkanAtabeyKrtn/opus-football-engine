@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "updatedAt": "2026-12-26T19:42:16Z",
+  "updatedAt": "2026-12-26T23:39:14Z",
   "dataMode": "validated cache-first server-side",
   "refreshIntervalMinutes": 30,
   "sourceTimezone": "Europe/London",
@@ -114,14 +114,14 @@
       "leagueDiagnostics": {}
     },
     "evaluatedFixtures": 54,
-    "predictions": 24,
-    "skipped": 30,
+    "predictions": 21,
+    "skipped": 33,
     "ledger": 73,
     "excludedFromForwardTest": 43,
     "awaitingResults": 0,
     "fixtureFirstDate": "2026-12-26T12:30:00Z",
     "fixtureLastDate": "2026-12-28T20:45:00Z",
-    "futureFixtureCount": 24
+    "futureFixtureCount": 21
   },
   "leagues": {
     "E0": "Premier League",
@@ -142,840 +142,6 @@
     "SC1": "Scotland Championship"
   },
   "predictions": [
-    {
-      "id": "4f374ba11c01589e",
-      "league": "B1",
-      "leagueName": "Belgium 1",
-      "date": "26/12/2026",
-      "time": "19:45",
-      "home": "RAAL La Louviere",
-      "away": "Beveren",
-      "lambdaH": 1.8197282856610457,
-      "lambdaA": 1.1556316817582724,
-      "reliability": 0.4839222782170866,
-      "topScores": [
-        {
-          "score": "1-1",
-          "p": 0.10731315767428636
-        },
-        {
-          "score": "2-1",
-          "p": 0.09764039422175129
-        },
-        {
-          "score": "1-0",
-          "p": 0.09286103813890889
-        },
-        {
-          "score": "2-0",
-          "p": 0.08449092886861083
-        },
-        {
-          "score": "1-2",
-          "p": 0.0620072424389631
-        }
-      ],
-      "model": {
-        "HOME": 0.3094536896551881,
-        "DRAW": 0.33798237645740137,
-        "AWAY": 0.35256393388741053,
-        "U25": 0.5302612060847574,
-        "O25": 0.46973879391524276,
-        "BTTS_YES": 0.5570051890439505,
-        "BTTS_NO": 0.44299481095604964
-      },
-      "market": {
-        "HOME": 0.33830334190231365,
-        "DRAW": 0.26580976863753214,
-        "AWAY": 0.39588688946015427,
-        "O25": 0.5263157894736842,
-        "U25": 0.47368421052631576
-      },
-      "decision": {
-        "market": null,
-        "tier": "PAS",
-        "p": null,
-        "marketP": null,
-        "edge": null,
-        "score": 0,
-        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
-      },
-      "kickoffAt": "2026-12-26T19:45:00Z",
-      "candidates": [
-        {
-          "market": "U25",
-          "p": 0.5302612060847574,
-          "marketP": 0.47368421052631576,
-          "edge": 0.05657699555844159,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": 0.060522412169514705,
-          "referenceOdds": 2.0,
-          "minimumOdds": 1.9801561719983098,
-          "reason": "Dinamik eşik %55.0; 29 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.24294053867127854,
-            "referenceBrier": 0.24199604816484174,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 29,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "O25",
-          "p": 0.46973879391524276,
-          "marketP": 0.5263157894736842,
-          "edge": -0.05657699555844142,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.154470170952563,
-          "referenceOdds": 1.8,
-          "minimumOdds": 2.2352848297844794,
-          "reason": "Dinamik eşik %55.0; 411 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.24294053867127854,
-            "referenceBrier": 0.24199604816484174,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 411,
-            "scope": "market",
-            "gap": -0.0074
-          }
-        },
-        {
-          "market": "BTTS_NO",
-          "p": 0.44299481095604964,
-          "marketP": null,
-          "edge": null,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": null,
-          "referenceOdds": null,
-          "minimumOdds": 2.3702309237752504,
-          "reason": "Dinamik eşik %55.0; 7 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.2507707226869573,
-            "referenceBrier": 0.2487663791744363,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": false,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 7,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "BTTS_YES",
-          "p": 0.5570051890439505,
-          "marketP": null,
-          "edge": null,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": null,
-          "referenceOdds": null,
-          "minimumOdds": 1.885081181743084,
-          "reason": "Dinamik eşik %55.0; 402 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.2507707226869573,
-            "referenceBrier": 0.2487663791744363,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": false,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 402,
-            "scope": "market",
-            "gap": -0.0124
-          }
-        },
-        {
-          "market": "HOME",
-          "p": 0.3094536896551881,
-          "marketP": 0.33830334190231365,
-          "edge": -0.028849652247125546,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.14900235344823276,
-          "referenceOdds": 2.75,
-          "minimumOdds": 3.393076363607017,
-          "reason": "Dinamik eşik %55.0; 187 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.20720429242861968,
-            "referenceBrier": 0.2078856237973205,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 187,
-            "scope": "market",
-            "gap": -0.0376
-          }
-        },
-        {
-          "market": "DRAW",
-          "p": 0.33798237645740137,
-          "marketP": 0.26580976863753214,
-          "edge": 0.07217260781986923,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": 0.18293831760090473,
-          "referenceOdds": 3.5,
-          "minimumOdds": 3.106670859604243,
-          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.17987588576100497,
-            "referenceBrier": 0.17862551151783473,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 0,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "AWAY",
-          "p": 0.35256393388741053,
-          "marketP": 0.39588688946015427,
-          "edge": -0.04332295557274374,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.17147475536458523,
-          "referenceOdds": 2.35,
-          "minimumOdds": 2.978183243029368,
-          "reason": "Dinamik eşik %59.0; 75 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.20543181547644296,
-            "referenceBrier": 0.20731710108678653,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.59,
-            "n": 75,
-            "scope": "market",
-            "gap": 0.0401
-          }
-        }
-      ],
-      "calculatedAt": "2026-12-26T19:42:13Z",
-      "modelVersion": "2.0",
-      "modelId": "fd8989c85bd0aee9",
-      "context": {
-        "home": {
-          "restDays": 7.0,
-          "matchesLast14Days": 2,
-          "shotsMatches": 8,
-          "shotsOnTargetFor": 4.12,
-          "shotsOnTargetAgainst": 5.5,
-          "xg": {
-            "matches": 0,
-            "for": null,
-            "against": null,
-            "source": null
-          }
-        },
-        "away": {
-          "restDays": 7.0,
-          "matchesLast14Days": 2,
-          "shotsMatches": 8,
-          "shotsOnTargetFor": 5.62,
-          "shotsOnTargetAgainst": 4.62,
-          "xg": {
-            "matches": 0,
-            "for": null,
-            "against": null,
-            "source": null
-          }
-        },
-        "scope": "Yalnız mevcut lig geçmişi; kupa, milli takım ve diğer organizasyonlar dahil değil.",
-        "availability": {
-          "injuries": false,
-          "suspensions": false,
-          "lineups": false,
-          "xg": false
-        }
-      },
-      "rawModel": {
-        "HOME": 0.5291559746222984,
-        "DRAW": 0.2298314097270218,
-        "AWAY": 0.24101261565067947,
-        "U25": 0.428742369794758,
-        "O25": 0.571257630205242,
-        "BTTS_YES": 0.5740982292297275,
-        "BTTS_NO": 0.42590177077027247,
-        "scores": [
-          {
-            "score": "1-1",
-            "p": 0.10731315767428636
-          },
-          {
-            "score": "2-1",
-            "p": 0.09764039422175129
-          },
-          {
-            "score": "1-0",
-            "p": 0.09286103813890889
-          },
-          {
-            "score": "2-0",
-            "p": 0.08449092886861083
-          },
-          {
-            "score": "1-2",
-            "p": 0.0620072424389631
-          }
-        ]
-      },
-      "sampleHome": 18.123481445061852,
-      "sampleAway": 6.839222782170866,
-      "baselineModel": {
-        "U25": 0.5302612060847574,
-        "O25": 0.46973879391524276,
-        "BTTS_NO": 0.44299481095604964,
-        "BTTS_YES": 0.5570051890439505,
-        "HOME": 0.3094536896551881,
-        "DRAW": 0.33798237645740137,
-        "AWAY": 0.35256393388741053
-      },
-      "opusModel": {
-        "HOME": 0.5291559746222984,
-        "DRAW": 0.2298314097270218,
-        "AWAY": 0.24101261565067947,
-        "O25": 0.571257630205242,
-        "U25": 0.428742369794758,
-        "BTTS_YES": 0.5740982292297275,
-        "BTTS_NO": 0.42590177077027247
-      },
-      "methods": {
-        "result": {
-          "system": "baseline",
-          "opus": "poisson"
-        },
-        "goals": {
-          "system": "baseline",
-          "opus": "poisson"
-        },
-        "btts": {
-          "system": "baseline",
-          "opus": "poisson"
-        }
-      },
-      "adaptiveId": "1b4b1e1213b2fdd7",
-      "opus": null,
-      "enrichment": {
-        "home": {
-          "squad": {
-            "status": "unavailable",
-            "players": []
-          },
-          "availability": {
-            "status": "unsupported",
-            "players": [],
-            "source": null
-          },
-          "lineup": {
-            "status": "not_published",
-            "players": []
-          }
-        },
-        "away": {
-          "squad": {
-            "status": "unavailable",
-            "players": []
-          },
-          "availability": {
-            "status": "unsupported",
-            "players": [],
-            "source": null
-          },
-          "lineup": {
-            "status": "not_published",
-            "players": []
-          }
-        },
-        "observedAt": "2026-12-26T19:42:05Z",
-        "notes": [
-          "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
-          "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
-        ]
-      },
-      "sourceReliable": true,
-      "selectionLocked": [],
-      "firstAnalysisAt": "2026-12-24T16:26:31Z"
-    },
-    {
-      "id": "f3a0ba36078f0695",
-      "league": "B1",
-      "leagueName": "Belgium 1",
-      "date": "26/12/2026",
-      "time": "19:45",
-      "home": "Standard",
-      "away": "St. Gilloise",
-      "lambdaH": 0.7335274047577743,
-      "lambdaA": 1.5933611544205348,
-      "reliability": 1,
-      "topScores": [
-        {
-          "score": "0-1",
-          "p": 0.15551144608342216
-        },
-        {
-          "score": "0-2",
-          "p": 0.12389294862854414
-        },
-        {
-          "score": "1-1",
-          "p": 0.11407190745570121
-        },
-        {
-          "score": "0-0",
-          "p": 0.09759962181328423
-        },
-        {
-          "score": "1-2",
-          "p": 0.09087887307528424
-        }
-      ],
-      "model": {
-        "HOME": 0.12499517419180547,
-        "DRAW": 0.22109693721483628,
-        "AWAY": 0.6539078885933582,
-        "U25": 0.4512882719928172,
-        "O25": 0.5487117280071827,
-        "BTTS_YES": 0.549461373798589,
-        "BTTS_NO": 0.450538626201411
-      },
-      "market": {
-        "HOME": 0.16122840690978887,
-        "DRAW": 0.22072936660268713,
-        "AWAY": 0.6180422264875239,
-        "O25": 0.5714285714285715,
-        "U25": 0.4285714285714286
-      },
-      "decision": {
-        "market": null,
-        "tier": "PAS",
-        "p": null,
-        "marketP": null,
-        "edge": null,
-        "score": 0,
-        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
-      },
-      "kickoffAt": "2026-12-26T19:45:00Z",
-      "candidates": [
-        {
-          "market": "U25",
-          "p": 0.4512882719928172,
-          "marketP": 0.4285714285714286,
-          "edge": 0.022716843421388577,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.007165801615802159,
-          "referenceOdds": 2.2,
-          "minimumOdds": 2.326672473369111,
-          "reason": "Dinamik eşik %55.0; 29 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.24294053867127854,
-            "referenceBrier": 0.24199604816484174,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 29,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "O25",
-          "p": 0.5487117280071827,
-          "marketP": 0.5714285714285715,
-          "edge": -0.0227168434213888,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.09462564878814861,
-          "referenceOdds": 1.65,
-          "minimumOdds": 1.9135730956825028,
-          "reason": "Dinamik eşik %55.0; 411 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.24294053867127854,
-            "referenceBrier": 0.24199604816484174,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 411,
-            "scope": "market",
-            "gap": -0.0074
-          }
-        },
-        {
-          "market": "BTTS_NO",
-          "p": 0.450538626201411,
-          "marketP": null,
-          "edge": null,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": null,
-          "referenceOdds": null,
-          "minimumOdds": 2.3305437956624897,
-          "reason": "Dinamik eşik %55.0; 7 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.2507707226869573,
-            "referenceBrier": 0.2487663791744363,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": false,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 7,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "BTTS_YES",
-          "p": 0.549461373798589,
-          "marketP": null,
-          "edge": null,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": null,
-          "referenceOdds": null,
-          "minimumOdds": 1.9109623534426807,
-          "reason": "Dinamik eşik %55.0; 402 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.2507707226869573,
-            "referenceBrier": 0.2487663791744363,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": false,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 402,
-            "scope": "market",
-            "gap": -0.0124
-          }
-        },
-        {
-          "market": "HOME",
-          "p": 0.12499517419180547,
-          "marketP": 0.16122840690978887,
-          "edge": -0.0362332327179834,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.2812777483971185,
-          "referenceOdds": 5.75,
-          "minimumOdds": 8.400324306831013,
-          "reason": "Dinamik eşik %55.0; 187 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.20720429242861968,
-            "referenceBrier": 0.2078856237973205,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 187,
-            "scope": "market",
-            "gap": -0.0376
-          }
-        },
-        {
-          "market": "DRAW",
-          "p": 0.22109693721483628,
-          "marketP": 0.22072936660268713,
-          "edge": 0.00036757061214914843,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.0713928636976876,
-          "referenceOdds": 4.2,
-          "minimumOdds": 4.749048147056565,
-          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.17987588576100497,
-            "referenceBrier": 0.17862551151783473,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 0,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "AWAY",
-          "p": 0.6539078885933582,
-          "marketP": 0.6180422264875239,
-          "edge": 0.035865662105834306,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.019138167109962634,
-          "referenceOdds": 1.5,
-          "minimumOdds": 1.6057307432988581,
-          "reason": "Dinamik eşik %59.0; 75 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.20543181547644296,
-            "referenceBrier": 0.20731710108678653,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.59,
-            "n": 75,
-            "scope": "market",
-            "gap": 0.0401
-          }
-        }
-      ],
-      "calculatedAt": "2026-12-26T19:42:13Z",
-      "modelVersion": "2.0",
-      "modelId": "fd8989c85bd0aee9",
-      "context": {
-        "home": {
-          "restDays": 6.0,
-          "matchesLast14Days": 2,
-          "shotsMatches": 8,
-          "shotsOnTargetFor": 4.0,
-          "shotsOnTargetAgainst": 5.38,
-          "xg": {
-            "matches": 0,
-            "for": null,
-            "against": null,
-            "source": null
-          }
-        },
-        "away": {
-          "restDays": 6.0,
-          "matchesLast14Days": 2,
-          "shotsMatches": 8,
-          "shotsOnTargetFor": 5.88,
-          "shotsOnTargetAgainst": 2.0,
-          "xg": {
-            "matches": 0,
-            "for": null,
-            "against": null,
-            "source": null
-          }
-        },
-        "scope": "Yalnız mevcut lig geçmişi; kupa, milli takım ve diğer organizasyonlar dahil değil.",
-        "availability": {
-          "injuries": false,
-          "suspensions": false,
-          "lineups": false,
-          "xg": false
-        }
-      },
-      "rawModel": {
-        "HOME": 0.17077313698267096,
-        "DRAW": 0.24966256402454312,
-        "AWAY": 0.5795642989927858,
-        "U25": 0.5889252672632512,
-        "O25": 0.41107473273674877,
-        "BTTS_YES": 0.41414478444408676,
-        "BTTS_NO": 0.5858552155559132,
-        "scores": [
-          {
-            "score": "0-1",
-            "p": 0.15551144608342216
-          },
-          {
-            "score": "0-2",
-            "p": 0.12389294862854414
-          },
-          {
-            "score": "1-1",
-            "p": 0.11407190745570121
-          },
-          {
-            "score": "0-0",
-            "p": 0.09759962181328423
-          },
-          {
-            "score": "1-2",
-            "p": 0.09087887307528424
-          }
-        ]
-      },
-      "sampleHome": 25.04013944217813,
-      "sampleAway": 24.545658517269416,
-      "baselineModel": {
-        "U25": 0.4512882719928172,
-        "O25": 0.5487117280071827,
-        "BTTS_NO": 0.450538626201411,
-        "BTTS_YES": 0.549461373798589,
-        "HOME": 0.12499517419180547,
-        "DRAW": 0.22109693721483628,
-        "AWAY": 0.6539078885933582
-      },
-      "opusModel": {
-        "HOME": 0.17077313698267096,
-        "DRAW": 0.24966256402454312,
-        "AWAY": 0.5795642989927858,
-        "O25": 0.41107473273674877,
-        "U25": 0.5889252672632512,
-        "BTTS_YES": 0.41414478444408676,
-        "BTTS_NO": 0.5858552155559132
-      },
-      "methods": {
-        "result": {
-          "system": "baseline",
-          "opus": "poisson"
-        },
-        "goals": {
-          "system": "baseline",
-          "opus": "poisson"
-        },
-        "btts": {
-          "system": "baseline",
-          "opus": "poisson"
-        }
-      },
-      "adaptiveId": "1b4b1e1213b2fdd7",
-      "opus": null,
-      "enrichment": {
-        "home": {
-          "squad": {
-            "status": "unavailable",
-            "players": []
-          },
-          "availability": {
-            "status": "unsupported",
-            "players": [],
-            "source": null
-          },
-          "lineup": {
-            "status": "not_published",
-            "players": []
-          }
-        },
-        "away": {
-          "squad": {
-            "status": "unavailable",
-            "players": []
-          },
-          "availability": {
-            "status": "unsupported",
-            "players": [],
-            "source": null
-          },
-          "lineup": {
-            "status": "not_published",
-            "players": []
-          }
-        },
-        "observedAt": "2026-12-26T19:42:05Z",
-        "notes": [
-          "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
-          "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
-        ]
-      },
-      "sourceReliable": true,
-      "selectionLocked": [],
-      "firstAnalysisAt": "2026-12-24T16:26:31Z"
-    },
     {
       "id": "b79100c6420fd6e5",
       "league": "B1",
@@ -1247,7 +413,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:13Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -1392,7 +558,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -1728,7 +894,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -1864,7 +1030,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -2145,7 +1311,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -2281,7 +1447,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -2562,7 +1728,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -2707,7 +1873,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -2771,1495 +1937,6 @@
         }
       ],
       "firstAnalysisAt": "2026-12-24T16:26:31Z"
-    },
-    {
-      "id": "3cb4861076ba5246",
-      "league": "E0",
-      "leagueName": "Premier League",
-      "date": "26/12/2026",
-      "time": "20:00",
-      "home": "Newcastle",
-      "away": "Man City",
-      "lambdaH": 1.3875978135751408,
-      "lambdaA": 1.7039935124577097,
-      "reliability": 1,
-      "topScores": [
-        {
-          "score": "1-1",
-          "p": 0.10741791000232118
-        },
-        {
-          "score": "1-2",
-          "p": 0.0915197108828607
-        },
-        {
-          "score": "0-1",
-          "p": 0.07741285619754569
-        },
-        {
-          "score": "2-1",
-          "p": 0.07452642852901607
-        },
-        {
-          "score": "0-2",
-          "p": 0.06595550237071973
-        }
-      ],
-      "model": {
-        "HOME": 0.24298548318142857,
-        "DRAW": 0.23300196295386796,
-        "AWAY": 0.5240125538647035,
-        "U25": 0.3746585810353845,
-        "O25": 0.6253414189646155,
-        "BTTS_YES": 0.5751965896402991,
-        "BTTS_NO": 0.424803410359701
-      },
-      "market": {
-        "HOME": 0.24342105263157898,
-        "DRAW": 0.24342105263157898,
-        "AWAY": 0.513157894736842,
-        "O25": 0.6203473945409429,
-        "U25": 0.3796526054590571
-      },
-      "decision": {
-        "market": null,
-        "tier": "PAS",
-        "p": null,
-        "marketP": null,
-        "edge": null,
-        "score": 0,
-        "reason": "Onaylı aday yok; izleme ayrı değerlendirilir."
-      },
-      "kickoffAt": "2026-12-26T20:00:00Z",
-      "candidates": [
-        {
-          "market": "U25",
-          "p": 0.3746585810353845,
-          "marketP": 0.3796526054590571,
-          "edge": -0.004994024423672583,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.06335354741153876,
-          "referenceOdds": 2.5,
-          "minimumOdds": 2.8025515846942075,
-          "reason": "Dinamik eşik %55.0; 29 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.2462755300444379,
-            "referenceBrier": 0.24675591458126578,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 29,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "O25",
-          "p": 0.6253414189646155,
-          "marketP": 0.6203473945409429,
-          "edge": 0.004994024423672583,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.043227628984138344,
-          "referenceOdds": 1.53,
-          "minimumOdds": 1.679082766880365,
-          "reason": "Dinamik eşik %56.9; 39 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.2462755300444379,
-            "referenceBrier": 0.24675591458126578,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.569,
-            "n": 39,
-            "scope": "league",
-            "gap": 0.0188
-          }
-        },
-        {
-          "market": "BTTS_NO",
-          "p": 0.424803410359701,
-          "marketP": null,
-          "edge": null,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": null,
-          "referenceOdds": null,
-          "minimumOdds": 2.471731568988384,
-          "reason": "Dinamik eşik %55.0; 7 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.245714136328024,
-            "referenceBrier": 0.2455801455536427,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": false,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 7,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "BTTS_YES",
-          "p": 0.5751965896402991,
-          "marketP": null,
-          "edge": null,
-          "tier": "İZLEME",
-          "score": 0,
-          "expectedValue": null,
-          "referenceOdds": null,
-          "minimumOdds": 1.8254628398555366,
-          "reason": "Dinamik eşik %55.0; 44 geçmiş gözlem. Yalnız gözlem.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.245714136328024,
-            "referenceBrier": 0.2455801455536427,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": true,
-          "hasComparableOdds": false,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 44,
-            "scope": "league",
-            "gap": -0.0153
-          }
-        },
-        {
-          "market": "HOME",
-          "p": 0.24298548318142857,
-          "marketP": 0.24342105263157898,
-          "edge": -0.0004355694501504137,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.05235661559242866,
-          "referenceOdds": 3.9,
-          "minimumOdds": 4.321245805520006,
-          "reason": "Dinamik eşik %55.0; 187 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.20625779386480386,
-            "referenceBrier": 0.20710067427282386,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 187,
-            "scope": "market",
-            "gap": -0.0376
-          }
-        },
-        {
-          "market": "DRAW",
-          "p": 0.23300196295386796,
-          "marketP": 0.24342105263157898,
-          "edge": -0.010419089677711019,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.09129234447991497,
-          "referenceOdds": 3.9,
-          "minimumOdds": 4.50639980319775,
-          "reason": "Dinamik eşik %55.0; 0 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.19700614137800485,
-            "referenceBrier": 0.19759960120351377,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 0,
-            "scope": "market",
-            "gap": 0
-          }
-        },
-        {
-          "market": "AWAY",
-          "p": 0.5240125538647035,
-          "marketP": 0.513157894736842,
-          "edge": 0.010854659127861432,
-          "tier": "PAS",
-          "score": 0,
-          "expectedValue": -0.03057677535029857,
-          "referenceOdds": 1.85,
-          "minimumOdds": 2.003768788087285,
-          "reason": "Dinamik eşik %59.0; 75 geçmiş gözlem. Olasılık, örneklem veya değer koşulu sağlanmadı.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 10,
-            "brier": 0.2066227814222669,
-            "referenceBrier": 0.18935666629822331,
-            "calibrationGap": 0.2419329075869737,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı; Olasılık ile gerçekleşen sonuç farkı yüksek"
-          },
-          "isApproved": false,
-          "isMonitoring": false,
-          "hasComparableOdds": true,
-          "adaptive": {
-            "threshold": 0.59,
-            "n": 75,
-            "scope": "market",
-            "gap": 0.0401
-          }
-        }
-      ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
-      "modelVersion": "2.0",
-      "modelId": "fd8989c85bd0aee9",
-      "context": {
-        "home": {
-          "restDays": 7.0,
-          "matchesLast14Days": 2,
-          "shotsMatches": 8,
-          "shotsOnTargetFor": 4.25,
-          "shotsOnTargetAgainst": 4.12,
-          "xg": {
-            "matches": 0,
-            "for": null,
-            "against": null,
-            "source": null
-          }
-        },
-        "away": {
-          "restDays": 7.0,
-          "matchesLast14Days": 2,
-          "shotsMatches": 8,
-          "shotsOnTargetFor": 4.88,
-          "shotsOnTargetAgainst": 3.62,
-          "xg": {
-            "matches": 1,
-            "for": 2.65713,
-            "against": 1.56582,
-            "source": "Understat"
-          }
-        },
-        "scope": "Yalnız mevcut lig geçmişi; kupa, milli takım ve diğer organizasyonlar dahil değil.",
-        "availability": {
-          "injuries": true,
-          "suspensions": true,
-          "lineups": false,
-          "xg": false
-        }
-      },
-      "rawModel": {
-        "HOME": 0.31374846381154475,
-        "DRAW": 0.23574043640203576,
-        "AWAY": 0.45051109978641923,
-        "U25": 0.40299177453803947,
-        "O25": 0.5970082254619605,
-        "BTTS_YES": 0.6137977321604692,
-        "BTTS_NO": 0.3862022678395308,
-        "scores": [
-          {
-            "score": "1-1",
-            "p": 0.10741791000232118
-          },
-          {
-            "score": "1-2",
-            "p": 0.0915197108828607
-          },
-          {
-            "score": "0-1",
-            "p": 0.07741285619754569
-          },
-          {
-            "score": "2-1",
-            "p": 0.07452642852901607
-          },
-          {
-            "score": "0-2",
-            "p": 0.06595550237071973
-          }
-        ]
-      },
-      "sampleHome": 24.194612698534375,
-      "sampleAway": 23.440692465937445,
-      "baselineModel": {
-        "U25": 0.3746585810353845,
-        "O25": 0.6253414189646155,
-        "BTTS_NO": 0.424803410359701,
-        "BTTS_YES": 0.5751965896402991,
-        "HOME": 0.24298548318142857,
-        "DRAW": 0.23300196295386796,
-        "AWAY": 0.5240125538647035
-      },
-      "opusModel": {
-        "HOME": 0.31374846381154475,
-        "DRAW": 0.23574043640203576,
-        "AWAY": 0.45051109978641923,
-        "O25": 0.5970082254619605,
-        "U25": 0.40299177453803947,
-        "BTTS_YES": 0.6137977321604692,
-        "BTTS_NO": 0.3862022678395308
-      },
-      "methods": {
-        "result": {
-          "system": "baseline",
-          "opus": "poisson"
-        },
-        "goals": {
-          "system": "baseline",
-          "opus": "poisson"
-        },
-        "btts": {
-          "system": "baseline",
-          "opus": "poisson"
-        }
-      },
-      "adaptiveId": "1b4b1e1213b2fdd7",
-      "opus": {
-        "market": "BTTS_YES",
-        "p": 0.6137977321604692,
-        "tier": "OPUS",
-        "referenceOdds": null,
-        "marketP": null,
-        "edge": null,
-        "threshold": 0.6,
-        "reason": "Bağımsız poisson modeli; 328 geçmiş gözlem."
-      },
-      "enrichment": {
-        "home": {
-          "squad": {
-            "status": "fresh",
-            "source": "FPL",
-            "fetchedAt": "2026-12-26T19:42:05Z",
-            "players": [
-              {
-                "id": "405",
-                "team": "Newcastle",
-                "name": "Nico González Iglesias",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-09-14T21:30:07.343728Z",
-                "chanceNextRound": 100,
-                "minutes": 757.0,
-                "seasonXg": 0.05
-              },
-              {
-                "id": "442",
-                "team": "Newcastle",
-                "name": "Nick Pope",
-                "position": "Kaleci",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "443",
-                "team": "Newcastle",
-                "name": "Mark Gillespie",
-                "position": "Kaleci",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "444",
-                "team": "Newcastle",
-                "name": "Ewen Jaouen",
-                "position": "Kaleci",
-                "status": "i",
-                "news": "Hamstring injury - Unknown return date",
-                "reportedAt": "2026-09-10T16:00:09.127466Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "445",
-                "team": "Newcastle",
-                "name": "Malick Thiaw",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1255.0,
-                "seasonXg": 0.6
-              },
-              {
-                "id": "446",
-                "team": "Newcastle",
-                "name": "Fabian Schär",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-08-15T16:30:07.209742Z",
-                "chanceNextRound": 100,
-                "minutes": 210.0,
-                "seasonXg": 0.12
-              },
-              {
-                "id": "447",
-                "team": "Newcastle",
-                "name": "Sven Botman",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-12-19T15:00:06.672160Z",
-                "chanceNextRound": 100,
-                "minutes": 664.0,
-                "seasonXg": 0.24
-              },
-              {
-                "id": "448",
-                "team": "Newcastle",
-                "name": "Dan Burn",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-12-19T14:00:06.777294Z",
-                "chanceNextRound": 100,
-                "minutes": 777.0,
-                "seasonXg": 0.51
-              },
-              {
-                "id": "449",
-                "team": "Newcastle",
-                "name": "Lewis Hall",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-21T19:30:06.216627Z",
-                "chanceNextRound": 100,
-                "minutes": 1439.0,
-                "seasonXg": 0.78
-              },
-              {
-                "id": "450",
-                "team": "Newcastle",
-                "name": "Tino Livramento",
-                "position": "Defans",
-                "status": "i",
-                "news": "Hamstring injury - Unknown return date",
-                "reportedAt": "2026-12-06T14:30:06.617747Z",
-                "chanceNextRound": 0,
-                "minutes": 183.0,
-                "seasonXg": 0.02
-              },
-              {
-                "id": "451",
-                "team": "Newcastle",
-                "name": "Alex Murphy",
-                "position": "Defans",
-                "status": "u",
-                "news": "Has joined FC Kaiserslautern on loan for the rest of the season",
-                "reportedAt": "2026-08-12T14:05:29.224600Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "453",
-                "team": "Newcastle",
-                "name": "Harvey Barnes",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1411.0,
-                "seasonXg": 5.2
-              },
-              {
-                "id": "454",
-                "team": "Newcastle",
-                "name": "Anthony Elanga",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-12-12T21:00:05.776843Z",
-                "chanceNextRound": 100,
-                "minutes": 636.0,
-                "seasonXg": 1.21
-              },
-              {
-                "id": "456",
-                "team": "Newcastle",
-                "name": "Jacob Ramsey",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-02T22:00:09.813234Z",
-                "chanceNextRound": 100,
-                "minutes": 545.0,
-                "seasonXg": 0.46
-              },
-              {
-                "id": "457",
-                "team": "Newcastle",
-                "name": "Jacob Murphy",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 703.0,
-                "seasonXg": 0.63
-              },
-              {
-                "id": "458",
-                "team": "Newcastle",
-                "name": "Joelinton Cássio Apolinário de Lira",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-05T16:57:40.468946Z",
-                "chanceNextRound": 100,
-                "minutes": 423.0,
-                "seasonXg": 0.4
-              },
-              {
-                "id": "459",
-                "team": "Newcastle",
-                "name": "Lewis Miley",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-10-27T16:00:07.981816Z",
-                "chanceNextRound": 100,
-                "minutes": 1113.0,
-                "seasonXg": 0.56
-              },
-              {
-                "id": "460",
-                "team": "Newcastle",
-                "name": "Joe Willock",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-12-12T21:00:05.788155Z",
-                "chanceNextRound": 100,
-                "minutes": 875.0,
-                "seasonXg": 2.8
-              },
-              {
-                "id": "461",
-                "team": "Newcastle",
-                "name": "Bazoumana Touré",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-10-12T21:30:09.043536Z",
-                "chanceNextRound": 100,
-                "minutes": 132.0,
-                "seasonXg": 0.37
-              },
-              {
-                "id": "462",
-                "team": "Newcastle",
-                "name": "Sean Steur",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-29T14:30:05.969253Z",
-                "chanceNextRound": 100,
-                "minutes": 372.0,
-                "seasonXg": 0.06
-              },
-              {
-                "id": "463",
-                "team": "Newcastle",
-                "name": "Nick Woltemade",
-                "position": "Forvet",
-                "status": "u",
-                "news": "Has joined Juventus on loan for the rest of the season",
-                "reportedAt": "2026-09-02T16:07:16.549304Z",
-                "chanceNextRound": 0,
-                "minutes": 19.0,
-                "seasonXg": 0.02
-              },
-              {
-                "id": "464",
-                "team": "Newcastle",
-                "name": "Yoane Wissa",
-                "position": "Forvet",
-                "status": "s",
-                "news": "Suspended until 30 Dec",
-                "reportedAt": "2026-12-19T15:30:06.535492Z",
-                "chanceNextRound": 0,
-                "minutes": 776.0,
-                "seasonXg": 3.51
-              },
-              {
-                "id": "465",
-                "team": "Newcastle",
-                "name": "William Osula",
-                "position": "Forvet",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-10-29T23:00:08.575179Z",
-                "chanceNextRound": 100,
-                "minutes": 665.0,
-                "seasonXg": 0.91
-              },
-              {
-                "id": "466",
-                "team": "Newcastle",
-                "name": "Sean Neave",
-                "position": "Forvet",
-                "status": "u",
-                "news": "Has joined Wolves on loan for the rest of the season",
-                "reportedAt": "2026-09-04T12:37:43.515176Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "559",
-                "team": "Newcastle",
-                "name": "Aladji Bamba",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 77.0,
-                "seasonXg": 0.05
-              },
-              {
-                "id": "567",
-                "team": "Newcastle",
-                "name": "Lukás Hornícek",
-                "position": "Kaleci",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1440.0,
-                "seasonXg": 0.03
-              },
-              {
-                "id": "593",
-                "team": "Newcastle",
-                "name": "Amar Dedic",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-12-19T21:30:07.421023Z",
-                "chanceNextRound": 100,
-                "minutes": 794.0,
-                "seasonXg": 0.18
-              },
-              {
-                "id": "609",
-                "team": "Newcastle",
-                "name": "Leo Shahar",
-                "position": "Defans",
-                "status": "u",
-                "news": "has joined Arouca on loan for the rest of the seaon.",
-                "reportedAt": "2026-09-11T14:41:57.406766Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "634",
-                "team": "Newcastle",
-                "name": "Matias Fernandez-Pardo",
-                "position": "Forvet",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-29T14:30:06.094566Z",
-                "chanceNextRound": 100,
-                "minutes": 479.0,
-                "seasonXg": 1.55
-              },
-              {
-                "id": "659",
-                "team": "Newcastle",
-                "name": "Mason Miley",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "663",
-                "team": "Newcastle",
-                "name": "Miodrag Pivas",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "664",
-                "team": "Newcastle",
-                "name": "Vakhtang Salia",
-                "position": "Forvet",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "665",
-                "team": "Newcastle",
-                "name": "Michael Mills",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "666",
-                "team": "Newcastle",
-                "name": "Kyran Thompson",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "681",
-                "team": "Newcastle",
-                "name": "Afner Bernardinho Cá",
-                "position": "Forvet",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              }
-            ]
-          },
-          "availability": {
-            "status": "fresh",
-            "source": "FPL",
-            "url": "https://fantasy.premierleague.com/statistics",
-            "fetchedAt": "2026-12-26T19:42:05Z",
-            "players": [
-              {
-                "id": "444",
-                "team": "Newcastle",
-                "name": "Ewen Jaouen",
-                "position": "Kaleci",
-                "status": "i",
-                "news": "Hamstring injury - Unknown return date",
-                "reportedAt": "2026-09-10T16:00:09.127466Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "450",
-                "team": "Newcastle",
-                "name": "Tino Livramento",
-                "position": "Defans",
-                "status": "i",
-                "news": "Hamstring injury - Unknown return date",
-                "reportedAt": "2026-12-06T14:30:06.617747Z",
-                "chanceNextRound": 0,
-                "minutes": 183.0,
-                "seasonXg": 0.02
-              },
-              {
-                "id": "451",
-                "team": "Newcastle",
-                "name": "Alex Murphy",
-                "position": "Defans",
-                "status": "u",
-                "news": "Has joined FC Kaiserslautern on loan for the rest of the season",
-                "reportedAt": "2026-08-12T14:05:29.224600Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "463",
-                "team": "Newcastle",
-                "name": "Nick Woltemade",
-                "position": "Forvet",
-                "status": "u",
-                "news": "Has joined Juventus on loan for the rest of the season",
-                "reportedAt": "2026-09-02T16:07:16.549304Z",
-                "chanceNextRound": 0,
-                "minutes": 19.0,
-                "seasonXg": 0.02
-              },
-              {
-                "id": "464",
-                "team": "Newcastle",
-                "name": "Yoane Wissa",
-                "position": "Forvet",
-                "status": "s",
-                "news": "Suspended until 30 Dec",
-                "reportedAt": "2026-12-19T15:30:06.535492Z",
-                "chanceNextRound": 0,
-                "minutes": 776.0,
-                "seasonXg": 3.51
-              },
-              {
-                "id": "466",
-                "team": "Newcastle",
-                "name": "Sean Neave",
-                "position": "Forvet",
-                "status": "u",
-                "news": "Has joined Wolves on loan for the rest of the season",
-                "reportedAt": "2026-09-04T12:37:43.515176Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "609",
-                "team": "Newcastle",
-                "name": "Leo Shahar",
-                "position": "Defans",
-                "status": "u",
-                "news": "has joined Arouca on loan for the rest of the seaon.",
-                "reportedAt": "2026-09-11T14:41:57.406766Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              }
-            ]
-          },
-          "lineup": {
-            "status": "not_published",
-            "players": []
-          }
-        },
-        "away": {
-          "squad": {
-            "status": "fresh",
-            "source": "FPL",
-            "fetchedAt": "2026-12-26T19:42:05Z",
-            "players": [
-              {
-                "id": "155",
-                "team": "Man City",
-                "name": "Enzo Fernández",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1004.0,
-                "seasonXg": 2.61
-              },
-              {
-                "id": "237",
-                "team": "Man City",
-                "name": "Iliman Ndiaye",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1156.0,
-                "seasonXg": 3.42
-              },
-              {
-                "id": "384",
-                "team": "Man City",
-                "name": "Gianluigi Donnarumma",
-                "position": "Kaleci",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1440.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "386",
-                "team": "Man City",
-                "name": "Marcus Bettinelli",
-                "position": "Kaleci",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "387",
-                "team": "Man City",
-                "name": "Nico O'Reilly",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-10-19T15:30:09.078291Z",
-                "chanceNextRound": 100,
-                "minutes": 555.0,
-                "seasonXg": 1.56
-              },
-              {
-                "id": "388",
-                "team": "Man City",
-                "name": "Marc Guéhi",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-07T21:30:08.741792Z",
-                "chanceNextRound": 100,
-                "minutes": 1260.0,
-                "seasonXg": 0.95
-              },
-              {
-                "id": "389",
-                "team": "Man City",
-                "name": "Matheus Nunes",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-20T15:30:06.460505Z",
-                "chanceNextRound": 100,
-                "minutes": 790.0,
-                "seasonXg": 0.15
-              },
-              {
-                "id": "390",
-                "team": "Man City",
-                "name": "Rúben dos Santos Gato Alves Dias",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1252.0,
-                "seasonXg": 0.92
-              },
-              {
-                "id": "391",
-                "team": "Man City",
-                "name": "Joško Gvardiol",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-07T21:30:08.752464Z",
-                "chanceNextRound": 100,
-                "minutes": 1096.0,
-                "seasonXg": 1.31
-              },
-              {
-                "id": "392",
-                "team": "Man City",
-                "name": "Rayan Aït-Nouri",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "393",
-                "team": "Man City",
-                "name": "Abdukodir Khusanov",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-11-20T15:30:06.486420Z",
-                "chanceNextRound": 100,
-                "minutes": 1002.0,
-                "seasonXg": 0.16
-              },
-              {
-                "id": "394",
-                "team": "Man City",
-                "name": "Max Alleyne",
-                "position": "Defans",
-                "status": "u",
-                "news": "Has joined Burnley on loan for the rest of the season",
-                "reportedAt": "2026-08-18T14:11:56.324656Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "395",
-                "team": "Man City",
-                "name": "Rico Lewis",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 101.0,
-                "seasonXg": 0.17
-              },
-              {
-                "id": "396",
-                "team": "Man City",
-                "name": "Vitor de Oliveira Nunes dos Reis",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "397",
-                "team": "Man City",
-                "name": "Antoine Semenyo",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-10-17T17:30:09.977110Z",
-                "chanceNextRound": 100,
-                "minutes": 703.0,
-                "seasonXg": 1.12
-              },
-              {
-                "id": "398",
-                "team": "Man City",
-                "name": "Phil Foden",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-09-13T17:00:09.433455Z",
-                "chanceNextRound": 100,
-                "minutes": 494.0,
-                "seasonXg": 2.53
-              },
-              {
-                "id": "399",
-                "team": "Man City",
-                "name": "Rayan Cherki",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 686.0,
-                "seasonXg": 2.21
-              },
-              {
-                "id": "400",
-                "team": "Man City",
-                "name": "Jérémy Doku",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-08-18T17:00:08.385597Z",
-                "chanceNextRound": 100,
-                "minutes": 836.0,
-                "seasonXg": 1.05
-              },
-              {
-                "id": "402",
-                "team": "Man City",
-                "name": "Rodrigo 'Rodri' Hernandez Cascante",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Barcelona permanently",
-                "reportedAt": "2026-07-23T12:01:23.675537Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "404",
-                "team": "Man City",
-                "name": "Tijjani Reijnders",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Al Qadsiah permanently",
-                "reportedAt": "2026-08-20T14:02:58.154273Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "406",
-                "team": "Man City",
-                "name": "Mateo Kovačić",
-                "position": "Orta saha",
-                "status": "i",
-                "news": "Unspecified injury - Unknown return date",
-                "reportedAt": "2026-12-05T21:30:05.970410Z",
-                "chanceNextRound": 0,
-                "minutes": 173.0,
-                "seasonXg": 0.24
-              },
-              {
-                "id": "407",
-                "team": "Man City",
-                "name": "Claudio Echeverri",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Benfica on loan for the rest of the season",
-                "reportedAt": "2026-09-03T15:41:24.710479Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "408",
-                "team": "Man City",
-                "name": "Kalvin Phillips",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Sheffield United on loan for the rest of the season",
-                "reportedAt": "2026-08-18T14:11:56.348781Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "409",
-                "team": "Man City",
-                "name": "Divine Mukasa",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "has joined West Ham on loan for the rest of the seaon.",
-                "reportedAt": "2026-09-03T10:34:10.733520Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "410",
-                "team": "Man City",
-                "name": "Jeremy Monga",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Swansea City on loan for the rest of the season",
-                "reportedAt": "2026-09-02T16:02:01.136760Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "411",
-                "team": "Man City",
-                "name": "Erling Haaland",
-                "position": "Forvet",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-10-19T13:00:10.543876Z",
-                "chanceNextRound": 100,
-                "minutes": 1429.0,
-                "seasonXg": 12.68
-              },
-              {
-                "id": "481",
-                "team": "Man City",
-                "name": "Elliot Anderson",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": "2026-12-02T21:30:06.372340Z",
-                "chanceNextRound": 100,
-                "minutes": 1302.0,
-                "seasonXg": 0.67
-              },
-              {
-                "id": "587",
-                "team": "Man City",
-                "name": "Gerónimo Rulli",
-                "position": "Kaleci",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "616",
-                "team": "Man City",
-                "name": "Ayyoub Bouaddi",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 563.0,
-                "seasonXg": 0.23
-              },
-              {
-                "id": "621",
-                "team": "Man City",
-                "name": "Ryan McAidoo",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 32.0,
-                "seasonXg": 0.1
-              },
-              {
-                "id": "622",
-                "team": "Man City",
-                "name": "Kaden Braithwaite",
-                "position": "Defans",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 1.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "628",
-                "team": "Man City",
-                "name": "Allan Andrade Elias",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 41.0,
-                "seasonXg": 0.02
-              },
-              {
-                "id": "653",
-                "team": "Man City",
-                "name": "Floyd Samba",
-                "position": "Orta saha",
-                "status": "a",
-                "news": "",
-                "reportedAt": null,
-                "chanceNextRound": null,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              }
-            ]
-          },
-          "availability": {
-            "status": "fresh",
-            "source": "FPL",
-            "url": "https://fantasy.premierleague.com/statistics",
-            "fetchedAt": "2026-12-26T19:42:05Z",
-            "players": [
-              {
-                "id": "394",
-                "team": "Man City",
-                "name": "Max Alleyne",
-                "position": "Defans",
-                "status": "u",
-                "news": "Has joined Burnley on loan for the rest of the season",
-                "reportedAt": "2026-08-18T14:11:56.324656Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "402",
-                "team": "Man City",
-                "name": "Rodrigo 'Rodri' Hernandez Cascante",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Barcelona permanently",
-                "reportedAt": "2026-07-23T12:01:23.675537Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "404",
-                "team": "Man City",
-                "name": "Tijjani Reijnders",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Al Qadsiah permanently",
-                "reportedAt": "2026-08-20T14:02:58.154273Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "406",
-                "team": "Man City",
-                "name": "Mateo Kovačić",
-                "position": "Orta saha",
-                "status": "i",
-                "news": "Unspecified injury - Unknown return date",
-                "reportedAt": "2026-12-05T21:30:05.970410Z",
-                "chanceNextRound": 0,
-                "minutes": 173.0,
-                "seasonXg": 0.24
-              },
-              {
-                "id": "407",
-                "team": "Man City",
-                "name": "Claudio Echeverri",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Benfica on loan for the rest of the season",
-                "reportedAt": "2026-09-03T15:41:24.710479Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "408",
-                "team": "Man City",
-                "name": "Kalvin Phillips",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Sheffield United on loan for the rest of the season",
-                "reportedAt": "2026-08-18T14:11:56.348781Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "409",
-                "team": "Man City",
-                "name": "Divine Mukasa",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "has joined West Ham on loan for the rest of the seaon.",
-                "reportedAt": "2026-09-03T10:34:10.733520Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              },
-              {
-                "id": "410",
-                "team": "Man City",
-                "name": "Jeremy Monga",
-                "position": "Orta saha",
-                "status": "u",
-                "news": "Has joined Swansea City on loan for the rest of the season",
-                "reportedAt": "2026-09-02T16:02:01.136760Z",
-                "chanceNextRound": 0,
-                "minutes": 0.0,
-                "seasonXg": 0.0
-              }
-            ]
-          },
-          "lineup": {
-            "status": "not_published",
-            "players": []
-          }
-        },
-        "observedAt": "2026-12-26T19:42:05Z",
-        "notes": [
-          "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
-          "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
-        ]
-      },
-      "sourceReliable": true,
-      "selectionLocked": [
-        {
-          "id": "3cb4861076ba5246",
-          "league": "E0",
-          "leagueName": "Premier League",
-          "date": "26/12/2026",
-          "time": "20:00",
-          "home": "Newcastle",
-          "away": "Man City",
-          "source": "system",
-          "modelVersion": "2.0",
-          "modelId": "fd8989c85bd0aee9",
-          "adaptiveId": "1b4b1e1213b2fdd7",
-          "createdAt": "2026-12-23T21:34:56Z",
-          "kickoffAt": "2026-12-26T20:00:00Z",
-          "status": "PENDING",
-          "forwardTestEligible": true,
-          "won": null,
-          "hg": null,
-          "ag": null,
-          "market": "BTTS_YES",
-          "tier": "İZLEME",
-          "p": 0.5751965896402991,
-          "referenceOdds": null,
-          "marketP": null,
-          "edge": null,
-          "reason": "Dinamik eşik %55.0; 44 geçmiş gözlem. Yalnız gözlem."
-        },
-        {
-          "id": "3cb4861076ba5246",
-          "league": "E0",
-          "leagueName": "Premier League",
-          "date": "26/12/2026",
-          "time": "20:00",
-          "home": "Newcastle",
-          "away": "Man City",
-          "source": "opus",
-          "modelVersion": "2.0",
-          "modelId": "fd8989c85bd0aee9",
-          "adaptiveId": "1b4b1e1213b2fdd7",
-          "createdAt": "2026-12-23T21:34:56Z",
-          "kickoffAt": "2026-12-26T20:00:00Z",
-          "status": "PENDING",
-          "forwardTestEligible": true,
-          "won": null,
-          "hg": null,
-          "ag": null,
-          "market": "BTTS_YES",
-          "tier": "OPUS",
-          "p": 0.6137977321604692,
-          "referenceOdds": null,
-          "marketP": null,
-          "edge": null,
-          "reason": "Bağımsız poisson modeli; 324 geçmiş gözlem."
-        }
-      ],
-      "firstAnalysisAt": "2026-12-23T21:34:56Z"
     },
     {
       "id": "812f8cfa600bcdd9",
@@ -4532,7 +2209,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -4642,7 +2319,7 @@
           "squad": {
             "status": "fresh",
             "source": "FPL",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "91",
@@ -5094,7 +2771,7 @@
             "status": "fresh",
             "source": "FPL",
             "url": "https://fantasy.premierleague.com/statistics",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "171",
@@ -5251,7 +2928,7 @@
           "squad": {
             "status": "fresh",
             "source": "FPL",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "28",
@@ -5691,7 +3368,7 @@
             "status": "fresh",
             "source": "FPL",
             "url": "https://fantasy.premierleague.com/statistics",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "140",
@@ -5856,7 +3533,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -6137,7 +3814,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -6256,7 +3933,7 @@
           "squad": {
             "status": "fresh",
             "source": "FPL",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "43",
@@ -6696,7 +4373,7 @@
             "status": "fresh",
             "source": "FPL",
             "url": "https://fantasy.premierleague.com/statistics",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "131",
@@ -6829,7 +4506,7 @@
           "squad": {
             "status": "fresh",
             "source": "FPL",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "167",
@@ -7209,7 +4886,7 @@
             "status": "fresh",
             "source": "FPL",
             "url": "https://fantasy.premierleague.com/statistics",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "470",
@@ -7326,7 +5003,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -7662,7 +5339,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -7781,7 +5458,7 @@
           "squad": {
             "status": "fresh",
             "source": "FPL",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "42",
@@ -8233,7 +5910,7 @@
             "status": "fresh",
             "source": "FPL",
             "url": "https://fantasy.premierleague.com/statistics",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "204",
@@ -8438,7 +6115,7 @@
           "squad": {
             "status": "fresh",
             "source": "FPL",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "1",
@@ -8794,7 +6471,7 @@
             "status": "fresh",
             "source": "FPL",
             "url": "https://fantasy.premierleague.com/statistics",
-            "fetchedAt": "2026-12-26T19:42:05Z",
+            "fetchedAt": "2026-12-26T23:39:02Z",
             "players": [
               {
                 "id": "12",
@@ -8875,7 +6552,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -9211,7 +6888,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -9347,7 +7024,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -9656,7 +7333,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -9792,7 +7469,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -10073,7 +7750,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -10218,7 +7895,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -10554,7 +8231,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -10690,7 +8367,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -10971,7 +8648,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -11107,7 +8784,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -11416,7 +9093,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -11561,7 +9238,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -11870,7 +9547,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -12006,7 +9683,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -12287,7 +9964,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -12423,7 +10100,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -12732,7 +10409,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -12868,7 +10545,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -13149,7 +10826,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -13285,7 +10962,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -13566,7 +11243,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -13702,7 +11379,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -13983,7 +11660,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -14128,7 +11805,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -14437,7 +12114,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -14582,7 +12259,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -14891,7 +12568,7 @@
           }
         }
       ],
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "modelVersion": "2.0",
       "modelId": "fd8989c85bd0aee9",
       "context": {
@@ -15036,7 +12713,7 @@
             "players": []
           }
         },
-        "observedAt": "2026-12-26T19:42:05Z",
+        "observedAt": "2026-12-26T23:39:02Z",
         "notes": [
           "Maç iki takım ve başlama saatiyle ESPN kaydına eşleştirilemedi; başka maçın kadrosu kullanılmadı.",
           "Sakatlık ve oyuncu listeleri zaman damgalı ek bilgidir. Geçmiş maç öncesi arşivi oluşmadan olasılıklara rastgele yüzde etkisi eklenmez."
@@ -15085,7 +12762,7 @@
       "home": "Anderlecht",
       "away": "St Truiden",
       "kickoffAt": "2026-12-27T12:30:00Z",
-      "calculatedAt": "2026-12-26T19:42:13Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -15129,7 +12806,7 @@
       "home": "Mechelen",
       "away": "Waregem",
       "kickoffAt": "2026-12-27T18:15:00Z",
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -15165,50 +12842,6 @@
       "disclaimer": "Gözlem amaçlı; onaylı tahmin değildir."
     },
     {
-      "id": "3cb4861076ba5246",
-      "league": "E0",
-      "leagueName": "Premier League",
-      "date": "26/12/2026",
-      "time": "20:00",
-      "home": "Newcastle",
-      "away": "Man City",
-      "kickoffAt": "2026-12-26T20:00:00Z",
-      "calculatedAt": "2026-12-26T19:42:14Z",
-      "candidates": [
-        {
-          "market": "BTTS_YES",
-          "p": 0.5751965896402991,
-          "marketP": null,
-          "edge": null,
-          "tier": "İZLEME",
-          "score": 0,
-          "expectedValue": null,
-          "referenceOdds": null,
-          "minimumOdds": 1.8254628398555366,
-          "reason": "Dinamik eşik %55.0; 44 geçmiş gözlem. Yalnız gözlem.",
-          "evidence": {
-            "eligible": false,
-            "n": 71,
-            "candidateN": 0,
-            "brier": 0.245714136328024,
-            "referenceBrier": 0.2455801455536427,
-            "calibrationGap": null,
-            "reason": "Bağımsız testte en az 80 maç yok; Benzer aday kararlarda en az 30 sonuç yok; Piyasa / referans doğruluğu aşılmadı"
-          },
-          "isApproved": false,
-          "isMonitoring": true,
-          "hasComparableOdds": false,
-          "adaptive": {
-            "threshold": 0.55,
-            "n": 44,
-            "scope": "league",
-            "gap": -0.0153
-          }
-        }
-      ],
-      "disclaimer": "Gözlem amaçlı; onaylı tahmin değildir."
-    },
-    {
       "id": "834a99165b891746",
       "league": "E0",
       "leagueName": "Premier League",
@@ -15217,7 +12850,7 @@
       "home": "Man United",
       "away": "Nott'm Forest",
       "kickoffAt": "2026-12-27T16:30:00Z",
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -15261,7 +12894,7 @@
       "home": "Crystal Palace",
       "away": "Arsenal",
       "kickoffAt": "2026-12-27T19:00:00Z",
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -15335,7 +12968,7 @@
       "home": "Modena",
       "away": "Palermo",
       "kickoffAt": "2026-12-27T11:30:00Z",
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "candidates": [
         {
           "market": "O25",
@@ -15409,7 +13042,7 @@
       "home": "Catanzaro",
       "away": "Empoli",
       "kickoffAt": "2026-12-27T14:00:00Z",
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -15453,7 +13086,7 @@
       "home": "Mantova",
       "away": "Padova",
       "kickoffAt": "2026-12-27T14:00:00Z",
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "candidates": [
         {
           "market": "O25",
@@ -15527,7 +13160,7 @@
       "home": "Cesena",
       "away": "Pisa",
       "kickoffAt": "2026-12-27T16:15:00Z",
-      "calculatedAt": "2026-12-26T19:42:14Z",
+      "calculatedAt": "2026-12-26T23:39:12Z",
       "candidates": [
         {
           "market": "BTTS_YES",
@@ -15566,13 +13199,13 @@
   "funnel": {
     "E0": {
       "fixtureRows": 10,
-      "eligible": 4,
-      "modelOk": 4,
+      "eligible": 3,
+      "modelOk": 3,
       "approved": 0,
-      "monitoring": 4,
-      "pas": 4,
+      "monitoring": 3,
+      "pas": 3,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 6
+        "Başlama saati geçti; sonuç kaynağı bekleniyor": 7
       }
     },
     "E1": {
@@ -15671,13 +13304,13 @@
     },
     "B1": {
       "fixtureRows": 9,
-      "eligible": 6,
-      "modelOk": 6,
+      "eligible": 4,
+      "modelOk": 4,
       "approved": 0,
       "monitoring": 2,
-      "pas": 6,
+      "pas": 4,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 3
+        "Başlama saati geçti; sonuç kaynağı bekleniyor": 5
       }
     },
     "P1": {
@@ -15722,13 +13355,13 @@
     }
   },
   "freshness": {
-    "checkedAt": "2026-12-26T19:42:16Z",
-    "futureFixtureCount": 24,
+    "checkedAt": "2026-12-26T23:39:14Z",
+    "futureFixtureCount": 21,
     "fixtureLastDate": "2026-12-28T20:45:00Z",
     "fixtureSource": "https://www.football-data.co.uk/fixtures.csv",
     "fixtureStale": false,
     "warning": null,
-    "analysisReadyCount": 24,
+    "analysisReadyCount": 21,
     "analysisCoverageWarning": null
   },
   "skipped": [
@@ -15751,6 +13384,20 @@
       "date": "26/12/2026",
       "home": "Oud-Heverlee Leuven",
       "away": "Westerlo",
+      "reason": "Başlama saati geçti; sonuç kaynağı bekleniyor"
+    },
+    {
+      "league": "B1",
+      "date": "26/12/2026",
+      "home": "RAAL La Louviere",
+      "away": "Beveren",
+      "reason": "Başlama saati geçti; sonuç kaynağı bekleniyor"
+    },
+    {
+      "league": "B1",
+      "date": "26/12/2026",
+      "home": "Standard",
+      "away": "St. Gilloise",
       "reason": "Başlama saati geçti; sonuç kaynağı bekleniyor"
     },
     {
@@ -15793,6 +13440,13 @@
       "date": "26/12/2026",
       "home": "Hull",
       "away": "Liverpool",
+      "reason": "Başlama saati geçti; sonuç kaynağı bekleniyor"
+    },
+    {
+      "league": "E0",
+      "date": "26/12/2026",
+      "home": "Newcastle",
+      "away": "Man City",
       "reason": "Başlama saati geçti; sonuç kaynağı bekleniyor"
     },
     {
@@ -17859,336 +15513,336 @@
       "ok": true,
       "source": "2627_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-      "checkedAt": "2026-12-26T19:41:18Z",
+      "checkedAt": "2026-12-26T23:37:43Z",
       "message": "78241 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
-      "checkedAt": "2026-12-26T19:41:19Z",
+      "checkedAt": "2026-12-26T23:37:44Z",
       "message": "203438 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_E0",
       "url": "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
-      "checkedAt": "2026-12-26T19:41:20Z",
+      "checkedAt": "2026-12-26T23:37:46Z",
       "message": "197110 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
-      "checkedAt": "2026-12-26T19:41:21Z",
+      "checkedAt": "2026-12-26T23:37:48Z",
       "message": "128584 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
-      "checkedAt": "2026-12-26T19:41:22Z",
+      "checkedAt": "2026-12-26T23:37:50Z",
       "message": "294390 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_E1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/E1.csv",
-      "checkedAt": "2026-12-26T19:41:23Z",
+      "checkedAt": "2026-12-26T23:37:51Z",
       "message": "286983 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
-      "checkedAt": "2026-12-26T19:41:24Z",
+      "checkedAt": "2026-12-26T23:37:53Z",
       "message": "60344 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/D1.csv",
-      "checkedAt": "2026-12-26T19:41:25Z",
+      "checkedAt": "2026-12-26T23:37:55Z",
       "message": "159944 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_D1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/D1.csv",
-      "checkedAt": "2026-12-26T19:41:26Z",
+      "checkedAt": "2026-12-26T23:37:56Z",
       "message": "156414 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
-      "checkedAt": "2026-12-26T19:41:27Z",
+      "checkedAt": "2026-12-26T23:37:58Z",
       "message": "69443 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
-      "checkedAt": "2026-12-26T19:41:28Z",
+      "checkedAt": "2026-12-26T23:37:59Z",
       "message": "157989 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_D2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/D2.csv",
-      "checkedAt": "2026-12-26T19:41:29Z",
+      "checkedAt": "2026-12-26T23:38:01Z",
       "message": "157178 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
-      "checkedAt": "2026-12-26T19:41:30Z",
+      "checkedAt": "2026-12-26T23:38:03Z",
       "message": "75848 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/I1.csv",
-      "checkedAt": "2026-12-26T19:41:31Z",
+      "checkedAt": "2026-12-26T23:38:04Z",
       "message": "196217 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_I1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/I1.csv",
-      "checkedAt": "2026-12-26T19:41:32Z",
+      "checkedAt": "2026-12-26T23:38:06Z",
       "message": "191722 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
-      "checkedAt": "2026-12-26T19:41:33Z",
+      "checkedAt": "2026-12-26T23:38:07Z",
       "message": "85794 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/I2.csv",
-      "checkedAt": "2026-12-26T19:41:34Z",
+      "checkedAt": "2026-12-26T23:38:09Z",
       "message": "190966 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_I2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/I2.csv",
-      "checkedAt": "2026-12-26T19:41:35Z",
+      "checkedAt": "2026-12-26T23:38:11Z",
       "message": "192674 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
-      "checkedAt": "2026-12-26T19:41:36Z",
+      "checkedAt": "2026-12-26T23:38:12Z",
       "message": "81753 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SP1.csv",
-      "checkedAt": "2026-12-26T19:41:37Z",
+      "checkedAt": "2026-12-26T23:38:14Z",
       "message": "197653 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SP1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SP1.csv",
-      "checkedAt": "2026-12-26T19:41:38Z",
+      "checkedAt": "2026-12-26T23:38:16Z",
       "message": "192863 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
-      "checkedAt": "2026-12-26T19:41:39Z",
+      "checkedAt": "2026-12-26T23:38:17Z",
       "message": "98793 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SP2.csv",
-      "checkedAt": "2026-12-26T19:41:40Z",
+      "checkedAt": "2026-12-26T23:38:19Z",
       "message": "237701 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SP2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SP2.csv",
-      "checkedAt": "2026-12-26T19:41:41Z",
+      "checkedAt": "2026-12-26T23:38:21Z",
       "message": "230032 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
-      "checkedAt": "2026-12-26T19:41:42Z",
+      "checkedAt": "2026-12-26T23:38:22Z",
       "message": "59999 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/F1.csv",
-      "checkedAt": "2026-12-26T19:41:43Z",
+      "checkedAt": "2026-12-26T23:38:24Z",
       "message": "158471 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_F1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/F1.csv",
-      "checkedAt": "2026-12-26T19:41:44Z",
+      "checkedAt": "2026-12-26T23:38:26Z",
       "message": "154703 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
-      "checkedAt": "2026-12-26T19:41:45Z",
+      "checkedAt": "2026-12-26T23:38:27Z",
       "message": "64281 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
-      "checkedAt": "2026-12-26T19:41:46Z",
+      "checkedAt": "2026-12-26T23:38:29Z",
       "message": "156238 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_F2",
       "url": "https://www.football-data.co.uk/mmz4281/2425/F2.csv",
-      "checkedAt": "2026-12-26T19:41:47Z",
+      "checkedAt": "2026-12-26T23:38:31Z",
       "message": "155252 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
-      "checkedAt": "2026-12-26T19:41:47Z",
+      "checkedAt": "2026-12-26T23:38:32Z",
       "message": "71571 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/N1.csv",
-      "checkedAt": "2026-12-26T19:41:48Z",
+      "checkedAt": "2026-12-26T23:38:34Z",
       "message": "158364 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_N1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/N1.csv",
-      "checkedAt": "2026-12-26T19:41:50Z",
+      "checkedAt": "2026-12-26T23:38:35Z",
       "message": "155460 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
-      "checkedAt": "2026-12-26T19:41:51Z",
+      "checkedAt": "2026-12-26T23:38:37Z",
       "message": "64781 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/B1.csv",
-      "checkedAt": "2026-12-26T19:41:52Z",
+      "checkedAt": "2026-12-26T23:38:38Z",
       "message": "158888 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_B1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/B1.csv",
-      "checkedAt": "2026-12-26T19:41:53Z",
+      "checkedAt": "2026-12-26T23:38:40Z",
       "message": "158659 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
-      "checkedAt": "2026-12-26T19:41:54Z",
+      "checkedAt": "2026-12-26T23:38:42Z",
       "message": "63490 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/P1.csv",
-      "checkedAt": "2026-12-26T19:41:55Z",
+      "checkedAt": "2026-12-26T23:38:43Z",
       "message": "157715 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_P1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/P1.csv",
-      "checkedAt": "2026-12-26T19:41:56Z",
+      "checkedAt": "2026-12-26T23:38:45Z",
       "message": "153596 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
-      "checkedAt": "2026-12-26T19:41:57Z",
+      "checkedAt": "2026-12-26T23:38:47Z",
       "message": "68481 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/T1.csv",
-      "checkedAt": "2026-12-26T19:41:58Z",
+      "checkedAt": "2026-12-26T23:38:49Z",
       "message": "158392 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_T1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/T1.csv",
-      "checkedAt": "2026-12-26T19:41:59Z",
+      "checkedAt": "2026-12-26T23:38:51Z",
       "message": "173297 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
-      "checkedAt": "2026-12-26T19:41:59Z",
+      "checkedAt": "2026-12-26T23:38:53Z",
       "message": "54531 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SC0.csv",
-      "checkedAt": "2026-12-26T19:42:00Z",
+      "checkedAt": "2026-12-26T23:38:55Z",
       "message": "118594 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SC0",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SC0.csv",
-      "checkedAt": "2026-12-26T19:42:01Z",
+      "checkedAt": "2026-12-26T23:38:56Z",
       "message": "118635 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2627_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2627/SC1.csv",
-      "checkedAt": "2026-12-26T19:42:02Z",
+      "checkedAt": "2026-12-26T23:38:58Z",
       "message": "46437 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2526_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2526/SC1.csv",
-      "checkedAt": "2026-12-26T19:42:03Z",
+      "checkedAt": "2026-12-26T23:38:59Z",
       "message": "94837 bayt kontrol edildi"
     },
     {
       "ok": true,
       "source": "2425_SC1",
       "url": "https://www.football-data.co.uk/mmz4281/2425/SC1.csv",
-      "checkedAt": "2026-12-26T19:42:04Z",
+      "checkedAt": "2026-12-26T23:39:01Z",
       "message": "93788 bayt kontrol edildi"
     },
     {
@@ -38661,7 +36315,7 @@
     }
   ],
   "enrichment": {
-    "updatedAt": "2026-12-26T19:42:16Z",
+    "updatedAt": "2026-12-26T23:39:14Z",
     "xgMatchedHistory": {
       "E0": 849,
       "E1": 0,
@@ -38685,197 +36339,197 @@
         "source": "xg_E0_2024",
         "url": "https://understat.com/getLeagueData/EPL/2024",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_E0_2025",
         "url": "https://understat.com/getLeagueData/EPL/2025",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_E0_2026",
         "url": "https://understat.com/getLeagueData/EPL/2026",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 79038,
+        "ageMinutes": 79275,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2024",
         "url": "https://understat.com/getLeagueData/Bundesliga/2024",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2025",
         "url": "https://understat.com/getLeagueData/Bundesliga/2025",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_D1_2026",
         "url": "https://understat.com/getLeagueData/Bundesliga/2026",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 79038,
+        "ageMinutes": 79275,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2024",
         "url": "https://understat.com/getLeagueData/Serie_A/2024",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2025",
         "url": "https://understat.com/getLeagueData/Serie_A/2025",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_I1_2026",
         "url": "https://understat.com/getLeagueData/Serie_A/2026",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 79038,
+        "ageMinutes": 79275,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2024",
         "url": "https://understat.com/getLeagueData/La_liga/2024",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2025",
         "url": "https://understat.com/getLeagueData/La_liga/2025",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_SP1_2026",
         "url": "https://understat.com/getLeagueData/La_liga/2026",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 79038,
+        "ageMinutes": 79275,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2024",
         "url": "https://understat.com/getLeagueData/Ligue_1/2024",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2025",
         "url": "https://understat.com/getLeagueData/Ligue_1/2025",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-10-04T15:20:20Z",
-        "ageMinutes": 119782,
+        "ageMinutes": 120019,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "xg_F1_2026",
         "url": "https://understat.com/getLeagueData/Ligue_1/2026",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-11-01T22:24:17Z",
-        "ageMinutes": 79038,
+        "ageMinutes": 79275,
         "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       },
       {
         "source": "fpl",
         "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
         "status": "fresh",
-        "fetchedAt": "2026-12-26T19:42:05Z",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "fetchedAt": "2026-12-26T23:39:02Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "ageMinutes": 0
       },
       {
         "source": "events_B1",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=20261226-20261228&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-09-13T16:26:45Z",
-        "ageMinutes": 149955,
+        "ageMinutes": 150192,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_E0",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261226-20261228&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-09-14T18:25:41Z",
-        "ageMinutes": 148396,
+        "ageMinutes": 148633,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_I2",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261226-20261228&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-09-13T14:20:39Z",
-        "ageMinutes": 150081,
+        "ageMinutes": 150318,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_P1",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261226-20261228&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-09-14T19:23:01Z",
-        "ageMinutes": 148339,
+        "ageMinutes": 148576,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       },
       {
         "source": "events_SC0",
         "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=20261226-20261228&limit=100",
         "status": "stale",
-        "checkedAt": "2026-12-26T19:42:05Z",
+        "checkedAt": "2026-12-26T23:39:02Z",
         "fetchedAt": "2026-09-15T18:23:40Z",
-        "ageMinutes": 146958,
+        "ageMinutes": 147195,
         "message": "HTTPError: HTTP Error 400: Bad Request"
       }
     ],
     "coverage": {
       "E0": {
-        "fixtures": 4,
+        "fixtures": 3,
         "xg": 0,
-        "injuries": 4,
-        "squads": 4,
+        "injuries": 3,
+        "squads": 3,
         "lineups": 0
       },
       "E1": {
@@ -38949,7 +36603,7 @@
         "lineups": 0
       },
       "B1": {
-        "fixtures": 6,
+        "fixtures": 4,
         "xg": 0,
         "injuries": 0,
         "squads": 0,
@@ -38987,7 +36641,7 @@
   },
   "surpriseRadar": {
     "version": "radar-1.0",
-    "updatedAt": "2026-12-26T19:42:16Z",
+    "updatedAt": "2026-12-26T23:39:14Z",
     "historical": {
       "n": 13270,
       "firstDate": "2024-07-26",
@@ -56546,22 +54200,16 @@
       ]
     },
     "coverage": {
-      "eligible": 24,
-      "evaluated": 21,
+      "eligible": 21,
+      "evaluated": 19,
       "qualified": 6,
-      "insufficient": 3,
-      "noSignal": 15,
+      "insufficient": 2,
+      "noSignal": 13,
       "unreliable": 0
     },
     "fixtureStale": false,
     "staleLeagues": [],
     "checks": {
-      "4f374ba11c01589e": {
-        "state": "insufficient"
-      },
-      "f3a0ba36078f0695": {
-        "state": "noSignal"
-      },
       "b79100c6420fd6e5": {
         "state": "noSignal"
       },
@@ -56575,9 +54223,6 @@
         "state": "candidate",
         "market": "1/2",
         "p": 0.03346084452449906
-      },
-      "3cb4861076ba5246": {
-        "state": "noSignal"
       },
       "812f8cfa600bcdd9": {
         "state": "noSignal"
