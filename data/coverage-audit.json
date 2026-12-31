@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-31T03:42:44Z",
+  "updatedAt": "2026-12-31T12:14:19Z",
   "funnel": {
     "E0": {
-      "fixtureRows": 10,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 11,
+      "eligible": 1,
+      "modelOk": 1,
       "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
+      "monitoring": 1,
+      "pas": 1,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 10
+        "Sonucu mevcut; yeni tahmin üretilmez": 10
       }
     },
     "E1": {
@@ -20,7 +20,7 @@
       "monitoring": 7,
       "pas": 11,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 12
+        "Sonucu mevcut; yeni tahmin üretilmez": 12
       }
     },
     "D1": {
@@ -91,7 +91,7 @@
       "eligible": 4,
       "modelOk": 4,
       "approved": 0,
-      "monitoring": 1,
+      "monitoring": 0,
       "pas": 4,
       "skippedReasons": {}
     },
@@ -121,7 +121,7 @@
       "monitoring": 0,
       "pas": 0,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 3
+        "Sonucu mevcut; yeni tahmin üretilmez": 3
       }
     },
     "T1": {
@@ -134,14 +134,14 @@
       "skippedReasons": {}
     },
     "SC0": {
-      "fixtureRows": 6,
-      "eligible": 0,
-      "modelOk": 0,
+      "fixtureRows": 10,
+      "eligible": 4,
+      "modelOk": 4,
       "approved": 0,
-      "monitoring": 0,
-      "pas": 0,
+      "monitoring": 5,
+      "pas": 4,
       "skippedReasons": {
-        "Başlama saati geçti; sonuç kaynağı bekleniyor": 6
+        "Sonucu mevcut; yeni tahmin üretilmez": 6
       }
     },
     "SC1": {
@@ -155,29 +155,29 @@
     }
   },
   "freshness": {
-    "checkedAt": "2026-12-31T03:42:44Z",
-    "futureFixtureCount": 34,
+    "checkedAt": "2026-12-31T12:14:19Z",
+    "futureFixtureCount": 39,
     "fixtureLastDate": "2027-01-08T19:30:00Z",
     "fixtureSource": "football-data.co.uk + ESPN (future fixture fallback)",
     "fixtureStale": false,
     "warning": null,
-    "analysisReadyCount": 34,
+    "analysisReadyCount": 39,
     "analysisCoverageWarning": null
   },
   "backupUsed": true,
   "backupDiagnostics": {
-    "matched": 34,
-    "unmatched": 9,
+    "matched": 39,
+    "unmatched": 10,
     "failedLeagues": 0,
-    "emptyLeagues": 8,
+    "emptyLeagues": 6,
     "noHistoryLeagues": 0,
-    "eventsSeen": 74,
+    "eventsSeen": 66,
     "attemptedLeagues": 16,
     "leagueDiagnostics": {
       "E0": {
-        "status": "no_matching_future_events",
-        "events": 7,
-        "matched": 0,
+        "status": "matched",
+        "events": 1,
+        "matched": 1,
         "unmatched": 0,
         "attempts": [
           {
@@ -394,7 +394,7 @@
         "status": "no_matching_future_events",
         "events": 1,
         "matched": 0,
-        "unmatched": 0,
+        "unmatched": 1,
         "attempts": [
           {
             "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261231-20270114&limit=500",
@@ -427,9 +427,9 @@
         "error": null
       },
       "SC0": {
-        "status": "no_matching_future_events",
-        "events": 6,
-        "matched": 0,
+        "status": "matched",
+        "events": 4,
+        "matched": 4,
         "unmatched": 0,
         "attempts": [
           {
@@ -464,6 +464,6 @@
       }
     }
   },
-  "fixtureRows": 92,
-  "recognizedFixtures": 65
+  "fixtureRows": 97,
+  "recognizedFixtures": 70
 }
